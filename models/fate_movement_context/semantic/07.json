@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-5",
+  "beats": [
+    {
+      "text": "Saber原本计划明早去教会，看看那里的结界有没有被人动过。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "仓库外一个拾荒的老人嘟囔着，说森林里最近总有人走动。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "第二天清早她摇了摇头，决定不去了，教会的事交给别人处理。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    }
+  ]
+}

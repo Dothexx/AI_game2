@@ -1,0 +1,92 @@
+{
+  "rows": [
+    {
+      "text": "我接受契约",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "我们约在教会会合",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "我独自前往教会，Saber 留在仓库",
+      "ok": false,
+      "mismatch": [
+        {
+          "path": "knowledge.saber",
+          "pred": [
+            "bell"
+          ],
+          "gold": []
+        },
+        {
+          "path": "knowledge.shirou",
+          "pred": [],
+          "gold": [
+            "bell"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "我在这里等她",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "转述给 Saber 钟响的事",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "问问神父地下室为什么锁上",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "我来保护入口",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "派剑士去教会，我留下",
+      "ok": false,
+      "mismatch": [
+        {
+          "path": "promise",
+          "pred": {
+            "from": "saber",
+            "to": "shirou",
+            "place": "church",
+            "status": "kept"
+          },
+          "gold": {
+            "from": "saber",
+            "to": "shirou",
+            "place": "church",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "text": "我走到教会",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "向神父问钟声",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "把门打开",
+      "ok": true,
+      "mismatch": []
+    }
+  ],
+  "exact": "9/11",
+  "weights_sha256": "8008dfe493425db9564c3f32bcecc9f6883dc7b90f45ab064555e3ca08e3111c"
+}

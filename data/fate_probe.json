@@ -1,0 +1,56 @@
+{
+  "player": "先确认Saber的伤势，再问她刚才那一击是谁打过来的。",
+  "terms": {
+    "status": ["待命", "行动", "交谈", "观察", "战斗", "休息", "离场"],
+    "motive": ["援助", "调查", "等待", "完成", "照料", "掩护", "撤离", "守护", "求胜", "试探"],
+    "emotion": ["平静", "警惕", "焦虑", "愤怒", "悲伤", "安心", "惊讶", "坚定"],
+    "health": ["正常", "轻伤", "重伤", "失能"],
+    "energy": ["充沛", "一般", "疲惫", "耗尽"]
+  },
+  "places": {
+    "warehouse": "卫宫宅仓库",
+    "church": "冬木教会",
+    "night_town": "冬木街头",
+    "cavern": "地下空洞",
+    "outside": "城外",
+    "school_gate": "学校门口",
+    "shirou_house": "卫宫宅",
+    "shopping_street": "商店街",
+    "riverside": "河岸",
+    "forest": "森林"
+  },
+  "peopleNames": {
+    "shirou": "士郎",
+    "saber": "Saber",
+    "rin": "远坂凛",
+    "lancer": "Lancer",
+    "kotomine": "言峰绮礼"
+  },
+  "initial": {
+    "tick": 3,
+    "people": {
+      "shirou": {"place": "warehouse", "status": "观察", "motive": "守护", "emotion": "警惕", "health": "轻伤", "energy": "一般"},
+      "saber": {"place": "warehouse", "status": "交谈", "motive": "守护", "emotion": "警惕", "health": "正常", "energy": "一般"},
+      "lancer": {"place": "night_town", "status": "观察", "motive": "试探", "emotion": "平静", "health": "正常", "energy": "充沛"},
+      "rin": {"place": "school_gate", "status": "调查", "motive": "调查", "emotion": "焦虑", "health": "正常", "energy": "一般"},
+      "kotomine": {"place": "church", "status": "待命", "motive": "等待", "emotion": "平静", "health": "正常", "energy": "充沛"}
+    },
+    "place": "warehouse",
+    "present": ["shirou", "saber"],
+    "chapter": 1,
+    "trust": {"saber": 2},
+    "clues": ["院门上的三个枪孔"],
+    "rescued": [],
+    "contract": null,
+    "ended": false,
+    "events": []
+  },
+  "history": [
+    ["narrator", "仓库地面的光纹渐渐熄灭。一名持剑的少女从阵中抬起头。"],
+    ["saber", "回应召唤而来。你愿意与我一同作战吗？"],
+    ["narrator", "门上多出三个枪孔。院中，蓝衣的从者收回长枪。"],
+    ["lancer", "原来如此。刚才那道光，是你的剑啊。"]
+  ],
+  "nextEvent": null,
+  "requiredArrival": null
+}

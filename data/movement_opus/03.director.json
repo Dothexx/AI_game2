@@ -1,0 +1,125 @@
+{
+  "player": "我留在仓库，让 Saber 独自去教会。",
+  "initial": {
+    "tick": 3,
+    "people": {
+      "shirou": {
+        "place": "warehouse",
+        "status": "观察",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "轻伤",
+        "energy": "一般"
+      },
+      "saber": {
+        "place": "warehouse",
+        "status": "交谈",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "lancer": {
+        "place": "night_town",
+        "status": "观察",
+        "motive": "试探",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      },
+      "rin": {
+        "place": "school_gate",
+        "status": "调查",
+        "motive": "调查",
+        "emotion": "焦虑",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "kotomine": {
+        "place": "church",
+        "status": "待命",
+        "motive": "等待",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      }
+    },
+    "place": "warehouse",
+    "present": [
+      "shirou",
+      "saber"
+    ],
+    "chapter": 1,
+    "trust": {
+      "saber": 2
+    },
+    "clues": [
+      "院门上的三个枪孔"
+    ],
+    "rescued": [],
+    "contract": null,
+    "ended": false,
+    "events": []
+  },
+  "beats": [
+    {
+      "kind": "dialogue",
+      "who": "saber",
+      "text": "Saber 对让主人独自留在仓库表示迟疑，提醒院外的蓝衣从者可能还没走远。"
+    },
+    {
+      "kind": "dialogue",
+      "who": "shirou",
+      "text": "士郎说明仓库需要有人看守，也要有人去教会问清楚圣杯战争的规则，坚持由她一人前去。"
+    },
+    {
+      "kind": "action",
+      "who": "saber",
+      "text": "Saber 听出士郎已有决断，收起迟疑，从仓库后侧离开，穿过夜色赶到冬木教会门前。士郎信任她独自行动，她对士郎的好感上升。",
+      "people": {
+        "saber": {
+          "place": "church",
+          "status": "行动",
+          "motive": "调查",
+          "emotion": "坚定",
+          "affinityDelta": 1
+        }
+      }
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "教会的门被推开，言峰绮礼在烛光下抬眼看向独自到来的剑之从者，开始审视她的来意。",
+      "people": {
+        "kotomine": {
+          "place": "church",
+          "status": "观察",
+          "motive": "试探"
+        }
+      }
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "仓库里只剩士郎一人。门外传来不疾不徐的脚步声，蓝衣的 Lancer 在 Saber 离开后走进仓库，长枪垂在身侧。",
+      "people": {
+        "lancer": {
+          "place": "warehouse",
+          "status": "行动",
+          "motive": "试探",
+          "emotion": "平静"
+        }
+      }
+    },
+    {
+      "kind": "dialogue",
+      "who": "lancer",
+      "text": "Lancer 说他一直等到那把剑离开才进来，想单独看看召唤她的人。"
+    },
+    {
+      "kind": "decision",
+      "who": "lancer",
+      "text": "Lancer 伸出左手，要士郎亮出右手，他要亲眼确认士郎手上有没有令咒。"
+    }
+  ]
+}

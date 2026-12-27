@@ -1,0 +1,143 @@
+{
+  "player": "请 Saber 先去学校门口找凛，我留下等她的消息。",
+  "initial": {
+    "tick": 3,
+    "people": {
+      "shirou": {
+        "place": "warehouse",
+        "status": "观察",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "轻伤",
+        "energy": "一般"
+      },
+      "saber": {
+        "place": "warehouse",
+        "status": "交谈",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "lancer": {
+        "place": "night_town",
+        "status": "观察",
+        "motive": "试探",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      },
+      "rin": {
+        "place": "school_gate",
+        "status": "调查",
+        "motive": "调查",
+        "emotion": "焦虑",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "kotomine": {
+        "place": "church",
+        "status": "待命",
+        "motive": "等待",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      }
+    },
+    "place": "warehouse",
+    "present": [
+      "shirou",
+      "saber"
+    ],
+    "chapter": 1,
+    "trust": {
+      "saber": 2
+    },
+    "clues": [
+      "院门上的三个枪孔"
+    ],
+    "rescued": [],
+    "contract": null,
+    "ended": false,
+    "events": []
+  },
+  "beats": [
+    {
+      "kind": "dialogue",
+      "who": "saber",
+      "text": "Saber 接下士郎托付的差事，叮嘱他留在仓库里，不要走进院子，然后转身出门。",
+      "people": {
+        "saber": {
+          "place": "warehouse",
+          "status": "行动",
+          "motive": "援助",
+          "emotion": "坚定",
+          "affinityDelta": 1
+        },
+        "shirou": {
+          "place": "warehouse",
+          "status": "待命",
+          "motive": "等待"
+        }
+      }
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "Saber 穿过留有三个枪孔的院门，走进夜色里的街道。Lancer 在街边看见她独自离开，没有拦路，目光转向了卫宫宅。",
+      "people": {
+        "saber": {
+          "place": "night_town",
+          "status": "行动"
+        }
+      }
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "Saber 赶到学校门口。凛正在调查，没想到会有从者直接走到面前，当场停下脚步，戒备地打量她。",
+      "people": {
+        "saber": {
+          "place": "school_gate",
+          "status": "交谈"
+        },
+        "rin": {
+          "place": "school_gate",
+          "status": "交谈",
+          "motive": "试探",
+          "emotion": "惊讶"
+        }
+      }
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "仓库里只剩士郎一人，他盯着渐渐暗下去的光纹等消息。门外传来脚步声，Lancer 已经站在仓库门口，长枪斜扛在肩上。",
+      "people": {
+        "lancer": {
+          "place": "warehouse",
+          "status": "行动",
+          "motive": "试探",
+          "emotion": "平静"
+        }
+      }
+    },
+    {
+      "kind": "dialogue",
+      "who": "lancer",
+      "text": "Lancer 说他看见那个持剑的从者自己走了，问士郎为什么把她放走，并说他想亲眼确认一件事。"
+    },
+    {
+      "kind": "decision",
+      "who": "旁白",
+      "text": "Lancer 向前一步，掌心朝上，伸向士郎的右手，要他把手上的印记亮出来。Saber 此刻远在学校门口。",
+      "people": {
+        "shirou": {
+          "place": "warehouse",
+          "status": "观察",
+          "emotion": "惊讶"
+        }
+      }
+    }
+  ]
+}

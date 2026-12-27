@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-5",
+  "beats": [
+    {
+      "text": "凛盘算着周末去河岸找一块适合储存魔力的石头。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "一只黑猫蹲在校门的石柱上，盯着她看了很久。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "到了周末，她却以作业太多为由，把计划又往后推了一周。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    }
+  ]
+}

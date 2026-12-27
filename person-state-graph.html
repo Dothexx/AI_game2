@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一个人的状态 · 状态图设计</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#15181c; --muted:#5f6673; --line:#e2e5ea; --panel:#f6f7f9;
+    --warm:#b05208; --cool:#1b5fbd;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#101215; --fg:#e8eaed; --muted:#9aa2ad; --line:#262a30; --panel:#181b1f;
+           --warm:#e09a5a; --cool:#7aa2f7; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Hiragino Sans GB",sans-serif;
+    font-size:15px; line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .doc{max-width:1080px;margin:0 auto;padding:56px 28px 80px}
+  h1{font-size:26px;line-height:1.35;font-weight:600;margin:0 0 14px;letter-spacing:.01em}
+  .lede{margin:0;max-width:62ch;color:var(--muted)}
+  .lede b{color:var(--fg);font-weight:600}
+  h2{font-size:15px;font-weight:600;margin:0 0 2px;letter-spacing:.02em}
+  .sub{margin:0;font-size:12px;color:var(--muted)}
+
+  .figure{margin:44px 0 0}
+  .fig-head{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:flex-start;justify-content:space-between;margin-bottom:18px}
+  .legend{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin:0;padding:0;font-size:12px;color:var(--muted);max-width:640px}
+  .legend li{display:flex;align-items:center;gap:7px;white-space:nowrap}
+  .sw{display:block;flex:none}
+  .sw line{stroke-width:2;stroke-linecap:round}
+  .s-warm{stroke:var(--warm)} .s-cool{stroke:var(--cool)} .s-mute{stroke:var(--muted)} .s-fg{stroke:var(--fg)}
+  .mk-warm{fill:var(--warm)} .mk-cool{fill:var(--cool)} .mk-mute{fill:var(--muted)}
+
+  figure{margin:0}
+  .stage{max-width:880px;margin:0 auto}
+  .stage svg{display:block;width:100%;height:auto}
+
+  .ring{fill:none;stroke:var(--line);stroke-width:1;stroke-dasharray:2 6}
+  .axis{stroke:var(--line);stroke-width:1}
+  .axis-txt{font-size:11px;fill:var(--muted);letter-spacing:.06em;text-anchor:end;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
+  .sector{font-size:11px;fill:var(--muted);letter-spacing:.18em;text-anchor:middle;paint-order:stroke;stroke:var(--bg);stroke-width:3.5px;stroke-linejoin:round}
+
+  .e{fill:none;stroke-width:2;stroke-linecap:round}
+  .e-warm{stroke:var(--warm)} .e-cool{stroke:var(--cool)} .e-mute{stroke:var(--muted)}
+  .e-thin{stroke-width:1.6}
+  .e-dot{stroke-dasharray:1.5 5.5}
+  .e-dash{stroke-dasharray:6 5}
+  .e-casing{stroke-width:7}
+  .e-core{stroke:var(--bg);stroke-width:2.4}
+
+  .node{fill:var(--panel);stroke:var(--fg);stroke-width:1.6}
+  .node-soft{stroke-width:1.3}
+  .hub{fill:var(--panel);stroke:var(--fg);stroke-width:2}
+  .hub-ring{fill:none;stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4}
+  .dot-warm{fill:var(--warm)} .dot-cool{fill:var(--cool)}
+  .lbl{font-size:13px;fill:var(--fg);letter-spacing:.04em;paint-order:stroke;stroke:var(--bg);stroke-width:3.5px;stroke-linejoin:round;text-anchor:middle}
+  .lbl-start{text-anchor:start}
+  .hub-lbl{font-size:15px;fill:var(--fg);text-anchor:middle;letter-spacing:.12em}
+  .hub-sub{font-size:10px;fill:var(--muted);text-anchor:middle;letter-spacing:.2em}
+
+  .specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 44px;margin:56px 0 0}
+  .spec p{margin:10px 0 14px;font-size:13.5px;color:var(--muted)}
+  .spec p b{color:var(--fg);font-weight:600}
+  table{border-collapse:collapse;width:100%;font-size:13px}
+  th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;color:var(--fg);font-size:12px;letter-spacing:.04em}
+  td{color:var(--muted)}
+  td:first-child{color:var(--fg);white-space:nowrap}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px}
+  pre{
+    margin:0;padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+    overflow-x:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:12.5px;line-height:1.85;color:var(--fg);
+  }
+  .note{font-size:13px;color:var(--muted);margin:14px 0 0}
+  .tail{margin:52px 0 0;padding-top:26px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);max-width:70ch}
+  .tail b{color:var(--fg);font-weight:600}
+  @media (max-width:820px){
+    .doc{padding:40px 20px 60px}
+    .specs{grid-template-columns:minmax(0,1fr);gap:36px}
+    h1{font-size:22px}
+  }
+</style>
+</head>
+<body>
+<main class="doc">
+
+  <header>
+    <h1>一个人的状态，画成一张图</h1>
+    <p class="lede">人的状态不是几个分数，而是一整套互相推着走的东西：身体在拖情绪，情绪在窄化注意，注意又在喂养一个旧念头。所以这张图只做三件事——每个节点带一个<b>向量</b>（它此刻是什么样），每条边带方向、强度和时滞（谁在推谁、多快），每个节点落在一个<b>环</b>上（这东西多久才能改）。</p>
+  </header>
+
+  <section class="figure">
+    <div class="fig-head">
+      <div>
+        <h2>状态图</h2>
+        <p class="sub">示意：晚上十点，收到一条冷淡的回复</p>
+      </div>
+      <ul class="legend">
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><line x1="1" y1="5" x2="25" y2="5" class="s-warm"/></svg>传导·促进</li>
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><line x1="1" y1="5" x2="25" y2="5" class="s-cool"/></svg>抑制·阻断</li>
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><line x1="1" y1="5" x2="25" y2="5" class="s-warm" stroke-dasharray="1.5 5.5"/></svg>构成·隶属</li>
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><line x1="1" y1="5" x2="25" y2="5" class="s-mute" stroke-dasharray="6 5"/></svg>联想·共激活</li>
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><line x1="1" y1="2.5" x2="25" y2="2.5" class="s-warm"/><line x1="1" y1="7.5" x2="25" y2="7.5" class="s-warm"/></svg>社会关系</li>
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><path d="M2,5 L7,2 L7,8 Z" class="mk-warm"/><line x1="7" y1="5" x2="19" y2="5" class="s-warm"/><path d="M24,5 L19,2 L19,8 Z" class="mk-warm"/></svg>反馈环</li>
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><circle cx="13" cy="5" r="4.2" fill="none" class="s-mute" stroke-dasharray="2 2"/></svg>读出锚点</li>
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><circle cx="13" cy="5" r="4.6" fill="none" class="s-fg"/><circle cx="10.4" cy="3.6" r="1.7" class="mk-cool"/></svg>点位置＝效价×唤醒</li>
+      </ul>
+    </div>
+
+    <figure class="stage">
+      <svg viewBox="60 0 880 880" role="img" aria-labelledby="fig-t fig-d">
+        <title id="fig-t">一个人的状态图</title>
+        <desc id="fig-d">中心是自我（读出锚点），外围分三圈代表时间尺度：内圈秒到分、中圈时到周、外圈月到年。节点按六个领域分布：情感、认知、动机、社会、生理、记忆。连线表示关系类型与传导方向，暖色为促进，冷色为抑制。</desc>
+        <defs>
+          <marker id="m-warm" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0.5,1 L9.5,5 L0.5,9 Z" class="mk-warm"/></marker>
+          <marker id="m-cool" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0.5,1 L9.5,5 L0.5,9 Z" class="mk-cool"/></marker>
+          <marker id="m-mute" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0.5,1 L9.5,5 L0.5,9 Z" class="mk-mute"/></marker>
+        </defs>
+
+        <circle class="ring" cx="500" cy="430" r="140"/>
+        <circle class="ring" cx="500" cy="430" r="250"/>
+        <circle class="ring" cx="500" cy="430" r="355"/>
+
+        <line class="axis" x1="445.5" y1="410.2" x2="166.4" y2="308.6"/>
+        <line class="axis" x1="366.7" y1="386.8" x2="370.1" y2="377.4"/>
+        <line class="axis" x1="263.4" y1="349.2" x2="266.8" y2="339.8"/>
+        <line class="axis" x1="164.7" y1="313.3" x2="168.1" y2="303.9"/>
+        <text class="axis-txt" x="357.4" y="386.1">秒–分</text>
+        <text class="axis-txt" x="254.1" y="348.5">时–周</text>
+        <text class="axis-txt" x="155.4" y="312.6">月–年</text>
+
+        <text class="sector" x="500" y="18">情感</text>
+        <text class="sector" x="856.8" y="224">认知</text>
+        <text class="sector" x="856.8" y="646">动机</text>
+        <text class="sector" x="500" y="850">社会</text>
+        <text class="sector" x="143.2" y="646">生理</text>
+        <text class="sector" x="143.2" y="224">记忆</text>
+
+        <path class="e e-warm" d="M397.0,466.4 L479.5,325.5" marker-end="url(#m-warm)"/>
+        <path class="e e-warm e-dot" d="M500,252 L500,219" marker-end="url(#m-warm)"/>
+        <path class="e e-warm" d="M500,108 L500,141" marker-end="url(#m-warm)"/>
+        <path class="e e-cool" d="M532.9,309.0 L589.0,341.5" marker-end="url(#m-cool)"/>
+        <path class="e e-warm e-thin" d="M650.4,343.0 L682.3,324.5" marker-end="url(#m-warm)"/>
+        <path class="e e-warm" d="M747.1,286.9 L775.9,270.1" marker-end="url(#m-warm)"/>
+        <path class="e e-cool" d="M821.1,281.8 Q880,406 746.3,527.4" marker-end="url(#m-cool)"/>
+        <path class="e e-warm" d="M683.0,535.9 L654.7,519.5" marker-start="url(#m-warm)" marker-end="url(#m-warm)"/>
+        <path class="e e-warm e-casing" d="M520.9,650.7 Q650,470 526.2,321.5" marker-end="url(#m-warm)"/>
+        <path class="e e-core" d="M520.9,650.7 Q650,470 526.2,321.5"/>
+        <path class="e e-mute e-dash" d="M224.8,256.0 L461.3,285.2" marker-start="url(#m-mute)" marker-end="url(#m-mute)"/>
+        <path class="e e-warm" d="M532.9,199.0 L682.3,285.5" marker-end="url(#m-warm)"/>
+        <path class="e e-warm" d="M701.5,525.3 L637.2,393.3" marker-end="url(#m-warm)"/>
+
+        <g>
+          <circle class="hub-ring" cx="500" cy="430" r="58"/>
+          <circle class="hub" cx="500" cy="430" r="46"/>
+          <text class="hub-lbl" x="500" y="427">自我</text>
+          <text class="hub-sub" x="500" y="450">读出</text>
+        </g>
+
+        <g>
+          <circle class="node" cx="500" cy="180" r="30"/>
+          <circle class="dot-cool" cx="496" cy="182.4" r="3.6"/>
+          <text class="lbl" x="530" y="232">心境</text>
+        </g>
+        <g>
+          <circle class="node" cx="500" cy="290" r="32"/>
+          <circle class="dot-cool" cx="494.4" cy="286.8" r="3.6"/>
+          <text class="lbl" x="500" y="344">情绪</text>
+        </g>
+        <g>
+          <circle class="node" cx="500" cy="75" r="27"/>
+          <circle class="dot-warm" cx="501.6" cy="74.2" r="3.4"/>
+          <text class="lbl" x="500" y="124">人格</text>
+        </g>
+        <g>
+          <circle class="node" cx="621" cy="360" r="28"/>
+          <circle class="dot-cool" cx="620.2" cy="357.6" r="3.5"/>
+          <text class="lbl lbl-start" x="661" y="371">注意</text>
+        </g>
+        <g>
+          <rect class="node" x="686" y="275" width="60" height="60" rx="3"/>
+          <circle class="dot-cool" cx="711.2" cy="303.4" r="3.6"/>
+          <text class="lbl" x="716" y="357">信念</text>
+        </g>
+        <g>
+          <rect class="node node-soft" x="780" y="225" width="54" height="54" rx="3"/>
+          <circle class="dot-warm" cx="811" cy="252" r="3.4"/>
+          <text class="lbl" x="793" y="301">价值</text>
+        </g>
+        <g>
+          <circle class="node" cx="621" cy="500" r="30"/>
+          <circle class="dot-warm" cx="623.4" cy="496" r="3.6"/>
+          <text class="lbl" x="621" y="552">需求</text>
+        </g>
+        <g>
+          <rect class="node" x="687" y="526" width="58" height="58" rx="3"/>
+          <circle class="dot-warm" cx="719.2" cy="550.2" r="3.5"/>
+          <text class="lbl" x="716" y="609">目标</text>
+        </g>
+        <g>
+          <circle class="node" cx="500" cy="680" r="30"/>
+          <circle class="node" cx="500" cy="680" r="21"/>
+          <circle class="dot-warm" cx="501.6" cy="680" r="3.6"/>
+          <text class="lbl" x="500" y="732">他人</text>
+        </g>
+        <g>
+          <circle class="node" cx="379" cy="500" r="30"/>
+          <circle class="dot-cool" cx="377.4" cy="506.4" r="3.6"/>
+          <text class="lbl" x="379" y="552">身体</text>
+        </g>
+        <g>
+          <polygon class="node node-soft" points="192,222 222,252 192,282 162,252"/>
+          <circle class="dot-cool" cx="188" cy="247.2" r="3.4"/>
+          <text class="lbl" x="192" y="301">记忆</text>
+        </g>
+      </svg>
+    </figure>
+  </section>
+
+  <section class="specs">
+
+    <div class="spec">
+      <h2>节点 ＝ 向量</h2>
+      <p>所有节点共用同一个六维基座。这不是为了整齐，而是为了让<b>任意两个节点可以直接做内积</b>——边就不必手写死，可以从共激活里长出来。</p>
+      <table>
+        <tr><th>维</th><th>含义</th><th>范围</th><th>图上</th></tr>
+        <tr><td>V 效价</td><td>好受 ↔ 难受</td><td>−1…1</td><td>圆点左右</td></tr>
+        <tr><td>A 唤醒</td><td>松弛 ↔ 紧绷</td><td>0…1</td><td>圆点上下</td></tr>
+        <tr><td>C 确定</td><td>我有多确定</td><td>0…1</td><td>—</td></tr>
+        <tr><td>S 显著</td><td>占多少注意力</td><td>0…1</td><td>圆的半径</td></tr>
+        <tr><td>K 可控</td><td>我能不能改变它</td><td>0…1</td><td>—</td></tr>
+        <tr><td>M 趋近</td><td>想靠近 ↔ 想躲开</td><td>−1…1</td><td>—</td></tr>
+      </table>
+      <p class="note">类型、λ（遗忘率）、b（偏置）不塞进向量里：向量回答"它现在什么样"，这些回答"它是什么、多难改"。</p>
+    </div>
+
+    <div class="spec">
+      <h2>边 ＝ 关系</h2>
+      <p>边不是标签，是算子。每条边 = 类型 × 方向 × 强度 w × 时滞 lag × 可塑性 π。同一个"冷回复"，连到<b>信念</b>是自我怀疑，连到<b>目标</b>是一场争执，连到<b>记忆</b>是三年前那个下午——差别全在边，不在事件。</p>
+      <table>
+        <tr><th>类型</th><th>方向</th><th>例</th></tr>
+        <tr><td>传导</td><td>单向</td><td>身体透支 → 情绪更低</td></tr>
+        <tr><td>调节</td><td>单向</td><td>情绪窄化注意</td></tr>
+        <tr><td>构成</td><td>单向</td><td>此刻的失落 ∈ 这几天的心境</td></tr>
+        <tr><td>联想</td><td>双向</td><td>那句话 ↔ 被抛下的下午</td></tr>
+        <tr><td>社会</td><td>双向</td><td>我 ↔ TA（信任、亲密、依赖）</td></tr>
+        <tr><td>抑制</td><td>单向</td><td>想靠近 vs 怕再受伤</td></tr>
+      </table>
+      <p class="note">w 带符号，所以"我不想要"和"我想要"在同一张图里；lag 让传导有延迟，所以会出现"当时没感觉，三天后崩了"。</p>
+    </div>
+
+    <div class="spec">
+      <h2>环 ＝ 时间尺度</h2>
+      <p>半径就是惯性。越靠外，越难改，越定义"他是谁"。</p>
+      <table>
+        <tr><th>环</th><th>时间</th><th>λ</th><th>里面放什么</th></tr>
+        <tr><td>内</td><td>秒 – 分</td><td class="mono">≈0.2</td><td>情绪、注意、身体唤醒</td></tr>
+        <tr><td>中</td><td>时 – 周</td><td class="mono">≈0.9</td><td>心境、信念、目标、需求、他人</td></tr>
+        <tr><td>外</td><td>月 – 年</td><td class="mono">≈1.0</td><td>人格、价值、记忆锚</td></tr>
+      </table>
+      <p class="note">所有"这人怎么又这样了"的困惑，本质是拿外环的东西去要求内环：他本来就是慢的，只是被一件快的事点着了。</p>
+    </div>
+
+    <div class="spec">
+      <h2>更新律</h2>
+      <p>每一步只有三个动作：邻居推我（传播）、我自己的惯性（衰减）、用过的边变强（学习）。</p>
+      <pre>v_i(t+1) = λ_i·v_i(t) + (1−λ_i)·[ Σ_j α_ij · w_ji · W_τ · v_j(t−lag_ji) + b_i ]
+
+α_ij  = softmax_j( S_j · ⟨v_i, v_j⟩ / √d )        // 显著度 × 相似度
+
+Δw_ji = η · ( a_j·a_i − w_ji/κ )                  // 常一起亮 → 变强；闲置 → 衰减
+
+s(t)  = Σ_i β_i · v_i ,  β = attn(自我 → 全图)     // 读出：此刻的"他"</pre>
+      <p class="note">s(t) 就是"这个人的状态"：一个向量，而不是一串指标。行为 = 在 s(t) 上做投影再取 argmax——先有状态，再有动作。</p>
+    </div>
+
+  </section>
+
+  <p class="tail"><b>落地。</b>真跑的时候不需要整张图：只维护"当前被激活的子图"，一二十个节点，每 tick 传播一两跳，其余惰性求值。计算量和"此刻真正在想的念头数"成正比，而不是和一辈子的节点总数成正比。这也正好符合人的体验——大部分记忆在大部分时候是不存在的，直到某条边把它点亮。</p>
+
+</main>
+</body>
+</html>

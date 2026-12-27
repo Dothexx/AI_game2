@@ -1,0 +1,44 @@
+{
+  "model": "claude-sonnet-5-5",
+  "beats": [
+    {
+      "text": "「河岸那边今晚有动静，我得去盯着。」凛对着空气自言自语。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "一个神父模样的男人路过，说教会今晚有弥撒，问她要不要来。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "婉拒之后，沿着堤坝一路小跑，十分钟就到了河边。",
+      "moves": [
+        {
+          "who": "rin",
+          "to": "riverside",
+          "evidence": "十分钟就到了河边"
+        }
+      ],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "riverside",
+        "kotomine": "church"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6504 @@
+{
+ "model": "claude-sonnet-5-5",
+ "source": "canon.ts",
+ "scenes": 163,
+ "storylets": [
+  {
+   "id": "dojo-cleanup",
+   "scene": "shared-d1-school",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.3,
+   "goal_tag": "serve",
+   "requires": {
+    "A.pos": "front"
+   },
+   "effects": {
+    "A.pos": "back",
+    "A.goal": "serve",
+    "C.pos": "away"
+   },
+   "text": "木地板擦到发亮,弓道场只剩他一人,窗外已经黑透。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "dojo-shinji-sneer",
+   "scene": "shared-d1-school",
+   "family": "dialogue",
+   "motive": 1,
+   "tension": 0.35,
+   "goal_tag": "wait",
+   "requires": {
+    "A.pos": "front",
+    "C.pos": "front"
+   },
+   "effects": {
+    "C.goal": "wait",
+    "A.goal": "serve"
+   },
+   "text": "樱攥着衣角没有出声,慎二笑得越发得意。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "playground-witness",
+   "scene": "shared-d1-witness",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "leave",
+   "requires": {
+    "A.pos": "back",
+    "A.goal": "serve"
+   },
+   "effects": {
+    "A.goal": "leave",
+    "B.pos": "back"
+   },
+   "text": "操场上枪与剑迸出火星,他后退时踩响了脚下的碎石。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "corridor-lance",
+   "scene": "shared-d1-witness",
+   "family": "injury",
+   "motive": 3,
+   "tension": 0.95,
+   "goal_tag": "",
+   "requires": {
+    "A.goal": "leave",
+    "B.pos": "back"
+   },
+   "effects": {
+    "A.goal": "wait",
+    "B.pos": "front"
+   },
+   "text": "走廊尽头的红光一闪而过,胸口只剩一阵冷。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "pendant-revive",
+   "scene": "shared-d1-heart",
+   "family": "injury",
+   "motive": 3,
+   "tension": 0.7,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "wait",
+    "B.pos": "front"
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "B.pos": "away",
+    "A.goal": "leave"
+   },
+   "text": "血迹已冷,胸口无伤,掌心只剩一枚不知来历的吊坠。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "home-lancer-chase",
+   "scene": "shared-d1-home",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "find",
+   "requires": {
+    "A.goal": "leave",
+    "B.pos": "away"
+   },
+   "effects": {
+    "A.goal": "find"
+   },
+   "text": "结界的警报刺破夜色,他攥着一根海报棍退向土藏深处。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "storehouse-saber",
+   "scene": "shared-d1-summon",
+   "family": "summon",
+   "motive": 3,
+   "tension": 0.85,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "find",
+    "A.pos": "back"
+   },
+   "effects": {
+    "A.goal": "help",
+    "B.pos": "front"
+   },
+   "text": "旧阵亮起,银甲的身影立在枪尖与他之间。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "church-oath",
+   "scene": "shared-d1-talk",
+   "family": "inform",
+   "motive": 3,
+   "tension": 0.5,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "help",
+    "B.pos": "front",
+    "B.trust": [
+     "<",
+     5
+    ]
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "find"
+   },
+   "text": "神父问他参不参战,他想起十年前那片火海,点了头。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "slope-berserker",
+   "scene": "shared-d1-talk",
+   "family": "injury",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "",
+   "requires": {
+    "A.goal": "find",
+    "B.pos": "front"
+   },
+   "effects": {
+    "A.goal": "wait"
+   },
+   "text": "斧剑落下的前一瞬,他已经把她推到了身后。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "wake-no-name",
+   "scene": "shared-d2-breakfast",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.35,
+   "goal_tag": "wait",
+   "requires": {
+    "A.goal": "wait"
+   },
+   "effects": {
+    "A.goal": "find",
+    "B.pos": "away"
+   },
+   "text": "伤口只剩淡痕,她守在床边,只谈魔力不足,不报名号。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "dinner-taiga-objects",
+   "scene": "shared-d2-school",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "cover",
+   "requires": {
+    "A.goal": "find",
+    "B.pos": "away"
+   },
+   "effects": {
+    "A.goal": "cover",
+    "C.pos": "front"
+   },
+   "text": "切嗣的旧识?大河把筷子拍在桌上,绝不许年轻姑娘留宿。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "sakura-uneasy",
+   "scene": "shared-d2-school",
+   "family": "dialogue",
+   "motive": 1,
+   "tension": 0.3,
+   "goal_tag": "wait",
+   "requires": {
+    "A.goal": "cover",
+    "C.pos": "front"
+   },
+   "effects": {
+    "C.goal": "wait"
+   },
+   "text": "樱低头添饭,目光在那名陌生少女身上停了一瞬。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "dojo-bamboo-bout",
+   "scene": "shared-d2-truce",
+   "family": "resolve",
+   "motive": 1,
+   "tension": 0.35,
+   "goal_tag": "wait",
+   "requires": {
+    "A.goal": "cover",
+    "C.pos": "front"
+   },
+   "effects": {
+    "A.goal": "wait",
+    "A.pos": "front"
+   },
+   "text": "竹刀脱手飞出,大河愣了许久,才不甘心地点头。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "strategy-split",
+   "scene": "shared-d2-berserker",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "wait",
+    "A.pos": "front"
+   },
+   "effects": {
+    "A.pos": "back",
+    "A.goal": "help"
+   },
+   "text": "灯下两人对坐无言,一个要先发制人,一个只肯守护。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "id": "tozo-training",
+   "scene": "shared-d2-alliance",
+   "family": "reveal",
+   "motive": 1,
+   "tension": 0.3,
+   "goal_tag": "help",
+   "requires": {
+    "A.pos": "back",
+    "B.pos": [
+     "in",
+     [
+      "away",
+      "phone"
+     ]
+    ]
+   },
+   "effects": {
+    "B.pos": "away",
+    "A.goal": "help"
+   },
+   "text": "土藏灯下，魔术回路一次次从零搭起，能靠的只剩剑士。",
+   "cooldown": 10,
+   "ends": false,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "school-alone",
+   "scene": "shared-d3-will",
+   "family": "daily",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "",
+   "requires": {
+    "A.pos": "back"
+   },
+   "effects": {
+    "A.pos": "front",
+    "C.pos": "front",
+    "A.goal": "find"
+   },
+   "text": "校门外的空气发闷，像被什么罩住了，樱仍温顺跟在旁。",
+   "cooldown": 8,
+   "ends": false,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "school-pursuit",
+   "scene": "shared-d3-rider",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "find",
+   "requires": {
+    "A.pos": "front",
+    "A.goal": "find"
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "B.pos": "front",
+    "A.goal": "find"
+   },
+   "text": "魔弹追过空廊，倒地的学生让两人同时停下脚步。",
+   "cooldown": 12,
+   "ends": false,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "split-alliance",
+   "scene": "shared-d3-split",
+   "family": "alliance",
+   "motive": 3,
+   "tension": 0.5,
+   "goal_tag": "help",
+   "requires": {
+    "B.trust": [
+     ">=",
+     1
+    ],
+    "A.goal": "find"
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "B.pos": "front",
+    "B.goal": "help"
+   },
+   "text": "揪出结界的主人之前，先结盟。共通的日子到此为止。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "split-sakura",
+   "scene": "shared-d3-split",
+   "family": "alliance",
+   "motive": 3,
+   "tension": 0.5,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "find",
+    "C.trust": [
+     ">=",
+     1
+    ]
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     1
+    ],
+    "C.pos": "front",
+    "A.goal": "help"
+   },
+   "text": "同盟说定，他心里想的却是先守住樱。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "wake-wound-healed",
+   "scene": "fate-d3-stay",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "",
+   "requires": {
+    "A.pos": "back"
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "A.goal": "help"
+   },
+   "text": "伤口合得太干净，他说不清缘由；剑士只要他活着。",
+   "cooldown": 15,
+   "ends": false,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "rin-terms",
+   "scene": "fate-d4-offer",
+   "family": "alliance",
+   "motive": 2,
+   "tension": 0.3,
+   "goal_tag": "help",
+   "requires": {
+    "B.trust": [
+     ">=",
+     1
+    ],
+    "B.pos": "front"
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "find"
+   },
+   "text": "情报共享，不单独行动。他点头，剑士仍只认他一个主人。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "no-second-master",
+   "scene": "fate-d4-contract",
+   "family": "dialogue",
+   "motive": 1,
+   "tension": 0.4,
+   "goal_tag": "",
+   "requires": {
+    "B.pos": "front",
+    "B.trust": [
+     ">=",
+     2
+    ]
+   },
+   "effects": {
+    "B.goal": "help",
+    "A.belief.lying": true
+   },
+   "text": "四人同席，却各守其主。他的理想被人看作未发生的错误。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "shared-table",
+   "scene": "fate-d4-life",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.1,
+   "goal_tag": "serve",
+   "requires": {
+    "A.pos": "back"
+   },
+   "effects": {
+    "A.goal": "serve"
+   },
+   "text": "她吃得极认真，点评时板着脸。同一张桌子，话还不多。",
+   "cooldown": 6,
+   "ends": false,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "fog-night",
+   "scene": "fate-d4-fog",
+   "family": "investigate",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "find",
+   "requires": {
+    "A.pos": "front",
+    "B.trust": [
+     ">=",
+     1
+    ]
+   },
+   "effects": {
+    "B.pos": "front",
+    "B.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "find"
+   },
+   "text": "雾里有魔力反应。停火在遇敌时仍然有效，仅此而已。",
+   "cooldown": 10,
+   "ends": false,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "breakfast-cover",
+   "scene": "fate-d5-fuji",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.2,
+   "goal_tag": "cover",
+   "requires": {
+    "A.pos": "front"
+   },
+   "effects": {
+    "C.pos": "front",
+    "A.goal": "cover"
+   },
+   "text": "藤村盯着多出来的女孩，饭照吃。家里人还什么都不知道。",
+   "cooldown": 8,
+   "ends": false,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "shinji-offer",
+   "scene": "fate-d5-matou",
+   "family": "inform",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "find",
+   "requires": {
+    "A.pos": "front"
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "C.pos": "away",
+    "A.goal": "find"
+   },
+   "text": "他当面回绝联手。慎二的话里有太多推卸，而樱被挡在外面。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "dojo-sparring",
+   "scene": "fate-d5-question",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.5,
+   "goal_tag": "help",
+   "requires": {
+    "A.pos": "back"
+   },
+   "effects": {
+    "A.pos": "back",
+    "A.goal": "help"
+   },
+   "text": "竹刀一次次把他打倒。能练的只有面对死亡时不乱。",
+   "cooldown": 10,
+   "ends": false,
+   "source": [
+    "shared-d2-alliance",
+    "shared-d3-will",
+    "shared-d3-rider",
+    "shared-d3-split",
+    "fate-d3-stay",
+    "fate-d4-offer",
+    "fate-d4-contract",
+    "fate-d4-life",
+    "fate-d4-fog",
+    "fate-d5-fuji",
+    "fate-d5-matou",
+    "fate-d5-question"
+   ]
+  },
+  {
+   "id": "d5-storeroom-reinforce",
+   "scene": "fate-d5-clash",
+   "family": "injury",
+   "motive": 1,
+   "tension": 0.3,
+   "goal_tag": "help",
+   "requires": {
+    "A.pos": "back",
+    "A.goal": [
+     "!=",
+     "done"
+    ]
+   },
+   "effects": {
+    "A.goal": "help"
+   },
+   "text": "土仓灯下，回路一次次重来，魔力依旧供不上。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d6-city-blackout",
+   "scene": "fate-d6-fourth",
+   "family": "investigate",
+   "motive": 2,
+   "tension": 0.5,
+   "goal_tag": "find",
+   "requires": {
+    "A.goal": [
+     "!=",
+     "done"
+    ],
+    "A.knows.key": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.goal": "find"
+   },
+   "text": "电视里说是煤气泄漏，整片住户却同时倒下，像被人抽走了什么。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d6-hold-the-mountain",
+   "scene": "fate-d6-choice",
+   "family": "dialogue",
+   "motive": 3,
+   "tension": 0.7,
+   "goal_tag": "wait",
+   "requires": {
+    "A.goal": "find",
+    "A.pos": "front"
+   },
+   "effects": {
+    "A.goal": "wait"
+   },
+   "text": "“先看清，再动手。”争执到最后，只剩这一句约定。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d6-gate-advantage",
+   "scene": "fate-d6-blood",
+   "family": "inform",
+   "motive": 2,
+   "tension": 0.5,
+   "goal_tag": "find",
+   "requires": {
+    "A.pos": "front",
+    "A.goal": [
+     "in",
+     [
+      "find",
+      "wait"
+     ]
+    ]
+   },
+   "effects": {
+    "A.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "石阶是唯一的路，守门人坐拥地利，越晚去，山上越强。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d6-moonlit-porch",
+   "scene": "fate-d6-refuse",
+   "family": "dialogue",
+   "motive": 3,
+   "tension": 0.4,
+   "goal_tag": "help",
+   "requires": {
+    "A.pos": "front",
+    "A.goal": "wait"
+   },
+   "effects": {
+    "A.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "help"
+   },
+   "text": "月下檐廊，他说不愿只被保护，她望着山的方向不作答。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d6-moonlit-porch-weapon",
+   "scene": "fate-d6-refuse",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.5,
+   "goal_tag": "find",
+   "requires": {
+    "A.pos": "front",
+    "A.goal": "wait",
+    "A.belief.lying": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true
+   },
+   "text": "她只说从者本是武器，话音落下，月光里便没了回应。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d6-empty-room",
+   "scene": "fate-d6-absent",
+   "family": "leave",
+   "motive": 3,
+   "tension": 0.85,
+   "goal_tag": "help",
+   "requires": {
+    "A.pos": "front",
+    "A.goal": "wait"
+   },
+   "effects": {
+    "A.pos": "away",
+    "A.goal": "help"
+   },
+   "text": "房间空了，契约另一头传来金属相击的震动，他已冲出了门。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d7-morning-ideal",
+   "scene": "fate-d7-ideal",
+   "family": "dialogue",
+   "motive": 3,
+   "tension": 0.5,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "help"
+   },
+   "effects": {
+    "A.goal": "help"
+   },
+   "text": "他说想当正义的伙伴，她不笑，只说这样的人会先耗尽自己。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d7-unspoken-wish",
+   "scene": "fate-d7-wish",
+   "family": "reveal",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "find",
+   "requires": {
+    "A.pos": "front",
+    "A.belief.lying": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true
+   },
+   "text": "她说有非得到不可的愿望，却不肯说是什么，他也答不上自己的。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d7-park-bench",
+   "scene": "fate-d7-illya",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "",
+   "requires": {
+    "A.pos": "back"
+   },
+   "effects": {
+    "A.goal": "help"
+   },
+   "text": "长椅上，雪色的少女又笑又冷，说迟早要杀他，眼神却很孤单。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d7-rin-basics",
+   "scene": "fate-d7-lesson",
+   "family": "alliance",
+   "motive": 2,
+   "tension": 0.2,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "front",
+    "A.pos": "front"
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "B.goal": "help"
+   },
+   "text": "她让他当面做强化，看完叹了口气，从头讲起魔术师的规矩。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d8-saber-snaps",
+   "scene": "fate-d8-angry",
+   "family": "dialogue",
+   "motive": 3,
+   "tension": 0.7,
+   "goal_tag": "help",
+   "requires": {
+    "A.pos": "front",
+    "A.trust": [
+     ">=",
+     1
+    ]
+   },
+   "effects": {
+    "A.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "“你把自己算在外面！”她第一次对他提高了声音。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "d8-shopping-street",
+   "scene": "fate-d8-shop",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.1,
+   "goal_tag": "",
+   "requires": {
+    "A.pos": "front",
+    "A.trust": [
+     ">=",
+     2
+    ]
+   },
+   "effects": {
+    "A.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "糕点摊前她板起脸，目光却没离开过，他假装没看见。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d5-clash",
+    "fate-d6-fourth",
+    "fate-d6-choice",
+    "fate-d6-blood",
+    "fate-d6-refuse",
+    "fate-d6-absent",
+    "fate-d7-ideal",
+    "fate-d7-wish",
+    "fate-d7-illya",
+    "fate-d7-lesson",
+    "fate-d8-angry",
+    "fate-d8-shop"
+   ]
+  },
+  {
+   "id": "illya-street-smile",
+   "scene": "fate-d8-illya",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "wait",
+   "requires": {
+    "A.goal": [
+     "in",
+     [
+      "find",
+      "wait"
+     ]
+    ]
+   },
+   "effects": {
+    "A.goal": "wait"
+   },
+   "text": "她对他笑得亲热,目光扫过身侧却冷如看猎物。他按住了手。",
+   "cooldown": 30,
+   "ends": false,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "rin-steps-in",
+   "scene": "fate-d8-rin",
+   "family": "alliance",
+   "motive": 2,
+   "tension": 0.8,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": [
+     "in",
+     [
+      "front",
+      "back"
+     ]
+    ]
+   },
+   "effects": {
+    "B.pos": "front",
+    "B.goal": "help",
+    "B.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "宝石在指间炸开,她嘴上骂着笨蛋,脚下却已站到他前面。",
+   "cooldown": 40,
+   "ends": false,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "two-teachers-one-body",
+   "scene": "fate-d9-train",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.3,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "front"
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "find"
+   },
+   "text": "木剑声和回路的灼痛轮番落下,他倒下又爬起,离够格还远。",
+   "cooldown": 40,
+   "ends": false,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "temple-gate-stalemate",
+   "scene": "fate-d9-temple",
+   "family": "battle",
+   "motive": 2,
+   "tension": 0.75,
+   "goal_tag": "find",
+   "requires": {
+    "A.goal": "find",
+    "B.pos": "front"
+   },
+   "effects": {
+    "A.goal": "wait",
+    "B.goal": "find"
+   },
+   "text": "石阶上刀光不断,山门纹丝不动,他们只得带伤下山。",
+   "cooldown": 50,
+   "ends": false,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "late-night-closer",
+   "scene": "fate-d9-close",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "",
+   "requires": {
+    "A.goal": "wait"
+   },
+   "effects": {
+    "A.belief.lying": true
+   },
+   "text": "他问起圣杯,她垂下眼,话只说到一半。",
+   "cooldown": 50,
+   "ends": false,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "gate-plan-drawn",
+   "scene": "fate-d10-plan",
+   "family": "alliance",
+   "motive": 2,
+   "tension": 0.35,
+   "goal_tag": "find",
+   "requires": {
+    "A.goal": "wait",
+    "B.pos": "front"
+   },
+   "effects": {
+    "A.goal": "find",
+    "B.goal": "help",
+    "B.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "地图摊在桌上,凛划出退路,问的是哪样东西绝不能丢。",
+   "cooldown": 50,
+   "ends": false,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "temple-assault-escalates",
+   "scene": "fate-d10-assault",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "find",
+   "requires": {
+    "A.goal": "find",
+    "B.goal": "help"
+   },
+   "effects": {
+    "A.goal": "help"
+   },
+   "text": "魔术一层压过一层,她握剑的手势变了,他心里一沉。",
+   "cooldown": 50,
+   "ends": false,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "sword-unsheathed",
+   "scene": "fate-d10-sword",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.95,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "help"
+   },
+   "effects": {
+    "A.goal": "wait",
+    "B.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "剑光落下,地面裂开,胜利落在一片焦土之中。",
+   "cooldown": 60,
+   "ends": true,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "dream-of-the-stone",
+   "scene": "fate-d11-memory",
+   "family": "reveal",
+   "motive": 3,
+   "tension": 0.5,
+   "goal_tag": "find",
+   "requires": {
+    "A.belief.lying": true
+   },
+   "effects": {
+    "A.goal": "find"
+   },
+   "text": "梦里有人拔出石中之剑,醒来他才明白她扛着什么。",
+   "cooldown": 60,
+   "ends": false,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "illya-castle-captive",
+   "scene": "fate-d11-dress",
+   "family": "dialogue",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "wait",
+   "requires": {
+    "A.pos": "front"
+   },
+   "effects": {
+    "A.pos": "away",
+    "B.goal": "find"
+   },
+   "text": "城堡里没有窗,她笑着靠近,他只能拖着时间。",
+   "cooldown": 60,
+   "ends": false,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "castle-flight",
+   "scene": "fate-d11-escape",
+   "family": "leave",
+   "motive": 3,
+   "tension": 0.85,
+   "goal_tag": "leave",
+   "requires": {
+    "A.pos": "away",
+    "B.goal": "find"
+   },
+   "effects": {
+    "A.pos": "front",
+    "B.pos": "front",
+    "B.goal": "leave"
+   },
+   "text": "他们不战而走,跑得很清醒,森林却比想象更深。",
+   "cooldown": 60,
+   "ends": false,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "rearguard-in-the-woods",
+   "scene": "fate-d11-labors",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "cover",
+   "requires": {
+    "B.goal": "leave"
+   },
+   "effects": {
+    "A.goal": "wait",
+    "B.goal": "wait"
+   },
+   "text": "身后的厮杀声断断续续,凛咬牙没有回头。",
+   "cooldown": 70,
+   "ends": true,
+   "source": [
+    "fate-d8-illya",
+    "fate-d8-rin",
+    "fate-d9-train",
+    "fate-d9-temple",
+    "fate-d9-close",
+    "fate-d10-plan",
+    "fate-d10-assault",
+    "fate-d10-sword",
+    "fate-d11-memory",
+    "fate-d11-dress",
+    "fate-d11-escape",
+    "fate-d11-labors"
+   ]
+  },
+  {
+   "id": "d12-food-hamburg",
+   "scene": "fate-d12-food",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.2,
+   "goal_tag": "serve",
+   "requires": {
+    "A.pos": "front",
+    "A.trust": [
+     "<=",
+     4
+    ]
+   },
+   "effects": {
+    "A.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "serve"
+   },
+   "text": "汉堡肉的热气里她吃得很认真,梦却还在她身后。",
+   "cooldown": 6,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d12-permit-bowl",
+   "scene": "fate-d12-permit",
+   "family": "dialogue",
+   "motive": 1,
+   "tension": 0.3,
+   "goal_tag": "wait",
+   "requires": {
+    "A.pos": "front",
+    "A.trust": [
+     ">=",
+     2
+    ]
+   },
+   "effects": {
+    "A.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "wait"
+   },
+   "text": "她没有推开递来的碗,契约的期限也没人再提。",
+   "cooldown": 8,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d12-gap-sword",
+   "scene": "fate-d12-gap",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.5,
+   "goal_tag": "help",
+   "requires": {
+    "A.pos": "front",
+    "A.trust": [
+     ">=",
+     2
+    ]
+   },
+   "effects": {
+    "A.goal": "help",
+    "A.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "她也会累会走神,可他的剑仍够不到她站的地方。",
+   "cooldown": 8,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d13-contradict-wish",
+   "scene": "fate-d13-contradict",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.7,
+   "goal_tag": "help",
+   "requires": {
+    "A.pos": "front",
+    "A.trust": [
+     ">=",
+     2
+    ]
+   },
+   "effects": {
+    "A.trust": [
+     "-",
+     1
+    ],
+    "A.goal": "help"
+   },
+   "text": "一个背到最后的人,凭什么被一个愿望整个抹掉。",
+   "cooldown": 10,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d13-night-edge",
+   "scene": "fate-d13-night",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.85,
+   "goal_tag": "cover",
+   "requires": {
+    "A.pos": "front",
+    "A.trust": [
+     ">=",
+     2
+    ]
+   },
+   "effects": {
+    "A.goal": "cover"
+   },
+   "text": "话没说开,脚步却没乱,暗处的眼睛等着他们露出空隙。",
+   "cooldown": 12,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d13-night-misstep",
+   "scene": "fate-d13-night",
+   "family": "injury",
+   "motive": 1,
+   "tension": 0.95,
+   "goal_tag": "",
+   "requires": {
+    "A.pos": "front",
+    "A.trust": [
+     "<=",
+     1
+    ]
+   },
+   "effects": {
+    "A.goal": "done"
+   },
+   "text": "并肩的步子差了半拍,夜色里只剩一次来不及的回头。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d13-eighth-gold",
+   "scene": "fate-d13-eighth",
+   "family": "reveal",
+   "motive": 2,
+   "tension": 0.75,
+   "goal_tag": "find",
+   "requires": {
+    "A.pos": "front",
+    "A.belief.lying": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "A.goal": "find"
+   },
+   "text": "金色的影子不在名单上,却把整座城当作自己的库。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d13-fire-truth",
+   "scene": "fate-d13-fire",
+   "family": "reveal",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "find",
+   "requires": {
+    "A.belief.lying": true,
+    "A.knows.key": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.knows.key": true,
+    "world.key": "found"
+   },
+   "text": "火的来历对上了圣杯,他再望过去,先看见的是火海。",
+   "cooldown": 30,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d13-star-choice",
+   "scene": "fate-d13-star",
+   "family": "alliance",
+   "motive": 3,
+   "tension": 0.6,
+   "goal_tag": "help",
+   "requires": {
+    "A.knows.key": true,
+    "A.pos": "front",
+    "A.trust": [
+     ">=",
+     2
+    ]
+   },
+   "effects": {
+    "A.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "help"
+   },
+   "text": "契约不再是锁链,他们各自选了对方。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d14-hurry-road",
+   "scene": "fate-d14-hurry",
+   "family": "daily",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "find",
+   "requires": {
+    "A.knows.key": true,
+    "A.trust": [
+     ">=",
+     3
+    ]
+   },
+   "effects": {
+    "A.pos": "front",
+    "A.goal": "find"
+   },
+   "text": "白天太短,话都没说破,路上两人却走得比平时更近。",
+   "cooldown": 10,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d14-bridge-gift",
+   "scene": "fate-d14-bridge",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.35,
+   "goal_tag": "wait",
+   "requires": {
+    "A.pos": "front",
+    "A.trust": [
+     ">=",
+     3
+    ]
+   },
+   "effects": {
+    "A.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "wait"
+   },
+   "text": "桥上的话与战术无关,分别说出了口,却还没来到。",
+   "cooldown": 15,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d14-king-claim",
+   "scene": "fate-d14-king",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "cover",
+   "requires": {
+    "A.knows.key": true,
+    "A.pos": "front",
+    "A.trust": [
+     ">=",
+     3
+    ]
+   },
+   "effects": {
+    "A.goal": "cover"
+   },
+   "text": "王来索要她,他只答:我要守的,就站在这里。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d14-dream-lamp",
+   "scene": "fate-d14-dream",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.2,
+   "goal_tag": "wait",
+   "requires": {
+    "A.knows.key": true,
+    "A.trust": [
+     ">=",
+     3
+    ]
+   },
+   "effects": {
+    "A.goal": "wait"
+   },
+   "text": "灯和饭菜都在原处,像是就这样过下去也行。",
+   "cooldown": 12,
+   "ends": false,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "d14-dream-trade",
+   "scene": "fate-d14-dream",
+   "family": "betrayal",
+   "motive": 1,
+   "tension": 0.95,
+   "goal_tag": "",
+   "requires": {
+    "A.knows.key": true,
+    "A.trust": [
+     "<=",
+     2
+    ]
+   },
+   "effects": {
+    "A.trust": [
+     "-",
+     1
+    ],
+    "A.goal": "done"
+   },
+   "text": "他把同伴押上桌换来胜利,屋里的灯再没亮起。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "fate-d12-food",
+    "fate-d12-permit",
+    "fate-d12-gap",
+    "fate-d13-contradict",
+    "fate-d13-night",
+    "fate-d13-eighth",
+    "fate-d13-fire",
+    "fate-d13-star",
+    "fate-d14-hurry",
+    "fate-d14-bridge",
+    "fate-d14-king",
+    "fate-d14-dream"
+   ]
+  },
+  {
+   "id": "ubw-d1-first-seal",
+   "scene": "ubw-d1-seal",
+   "family": "summon",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "find",
+   "requires": {
+    "A.knows.key": [
+     "not",
+     true
+    ],
+    "world.key": "lost"
+   },
+   "effects": {
+    "B.pos": "front",
+    "B.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "find"
+   },
+   "text": "令咒亮起,剑锋停在门外那人颈前一寸。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "fate-d15-spiral-stair",
+   "scene": "fate-d15-stair",
+   "family": "reveal",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "find",
+   "requires": {
+    "A.goal": "find",
+    "A.knows.key": [
+     "not",
+     true
+    ],
+    "A.pos": "front"
+   },
+   "effects": {
+    "A.knows.key": true,
+    "A.belief.lying": true
+   },
+   "text": "阶梯向下没有尽头,尽头的孩子们还活着,被当作燃料。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "fate-d15-church-deal",
+   "scene": "fate-d15-church",
+   "family": "dialogue",
+   "motive": 3,
+   "tension": 0.85,
+   "goal_tag": "help",
+   "requires": {
+    "A.knows.key": true,
+    "A.goal": "find",
+    "A.pos": "front"
+   },
+   "effects": {
+    "A.goal": "help"
+   },
+   "text": "言峰许以抹去大火,少年摇头,不肯连死者一并抹去。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "fate-d15-final-plan",
+   "scene": "fate-d15-meeting",
+   "family": "alliance",
+   "motive": 2,
+   "tension": 0.55,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "help",
+    "A.knows.key": true,
+    "world.key": "lost"
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "B.goal": "help",
+    "world.key": "found"
+   },
+   "text": "短剑易手,剑鞘待归。剑士对王,他对神父,再无退路。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "fate-d15-gilgamesh-falls",
+   "scene": "fate-d15-gold",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.95,
+   "goal_tag": "cover",
+   "requires": {
+    "world.key": "found",
+    "A.goal": "help"
+   },
+   "effects": {
+    "A.goal": "cover"
+   },
+   "text": "剑鞘挡下乖离剑,金色的王倒在正面的一剑之下。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "fate-d15-grail-broken",
+   "scene": "fate-d15-excalibur",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "",
+   "requires": {
+    "world.key": "found",
+    "A.goal": "cover"
+   },
+   "effects": {
+    "A.goal": "done",
+    "world.key": "lost"
+   },
+   "text": "黑泥翻涌的圣杯前,她没有许愿,只挥出了光。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "fate-end-dawn-parting",
+   "scene": "fate-end-dream",
+   "family": "leave",
+   "motive": 3,
+   "tension": 0.6,
+   "goal_tag": "leave",
+   "requires": {
+    "A.goal": "done",
+    "A.pos": [
+     "!=",
+     "back"
+    ]
+   },
+   "effects": {
+    "A.pos": "back"
+   },
+   "text": "黎明将至,她的身影在山丘上淡去,契约就此终了。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "fate-end-avalon-reunion",
+   "scene": "fate-end-last",
+   "family": "resolve",
+   "motive": 1,
+   "tension": 0.2,
+   "goal_tag": "",
+   "requires": {
+    "A.goal": "help",
+    "A.pos": "counter"
+   },
+   "effects": {
+    "A.goal": "done",
+    "A.pos": "away"
+   },
+   "text": "不知过了多少岁月,理想乡里,她睁眼,他在那里。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "fate-d16-walk-home",
+   "scene": "fate-d16-descent",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.25,
+   "goal_tag": "",
+   "requires": {
+    "A.pos": "back",
+    "A.goal": "done"
+   },
+   "effects": {
+    "A.pos": "counter"
+   },
+   "text": "令咒褪尽,左手只剩一片红。清晨的街没有人。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "fate-d16-morning-report",
+   "scene": "fate-d16-report",
+   "family": "inform",
+   "motive": 1,
+   "tension": 0.2,
+   "goal_tag": "cover",
+   "requires": {
+    "A.pos": "counter",
+    "A.goal": "done",
+    "B.pos": [
+     "in",
+     [
+      "away",
+      "phone",
+      "back"
+     ]
+    ]
+   },
+   "effects": {
+    "B.pos": "front",
+    "B.goal": "done",
+    "B.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "她先看伤,再谈善后;问起那句话,听完便不再追问。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "fate-d16-empty-bowl",
+   "scene": "fate-d16-table",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.3,
+   "goal_tag": "serve",
+   "requires": {
+    "A.pos": "counter",
+    "A.goal": "done",
+    "C.pos": [
+     "in",
+     [
+      "away",
+      "back"
+     ]
+    ]
+   },
+   "effects": {
+    "C.pos": "front",
+    "C.trust": [
+     "+",
+     1
+    ],
+    "C.goal": "serve"
+   },
+   "text": "饭桌多出一副碗筷,樱什么也没问,默默收走了。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "fate-d16-dojo-practice",
+   "scene": "fate-d16-dojo",
+   "family": "resolve",
+   "motive": 2,
+   "tension": 0.2,
+   "goal_tag": "help",
+   "requires": {
+    "A.pos": "counter",
+    "A.goal": "done"
+   },
+   "effects": {
+    "A.goal": "help"
+   },
+   "text": "竹刀一下下挥落,汗水滴在旧擦痕上。这条路,他要走下去。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "fate-d15-stair",
+    "fate-d15-church",
+    "fate-d15-meeting",
+    "fate-d15-excalibur",
+    "fate-d15-gold",
+    "fate-end-dream",
+    "fate-end-last",
+    "fate-d16-descent",
+    "fate-d16-report",
+    "fate-d16-table",
+    "fate-d16-dojo",
+    "ubw-d1-seal"
+   ]
+  },
+  {
+   "id": "archer-arrow-cover",
+   "scene": "ubw-d2-shot",
+   "family": "injury",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "help",
+   "requires": {
+    "A.pos": "front"
+   },
+   "effects": {
+    "A.goal": "help"
+   },
+   "text": "爆炸吞没视野之前，他已经挡在她身前。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "school-pact",
+   "scene": "ubw-d3-command",
+   "family": "alliance",
+   "motive": 3,
+   "tension": 0.6,
+   "goal_tag": "find",
+   "requires": {
+    "B.pos": "front",
+    "B.trust": [
+     "<=",
+     2
+    ]
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "find",
+    "B.goal": "find"
+   },
+   "text": "倒地的学生面前，追击停了，同盟的提议随之落下。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "pact-terms-wary",
+   "scene": "ubw-d4-apart",
+   "family": "dialogue",
+   "motive": 1,
+   "tension": 0.3,
+   "goal_tag": "wait",
+   "requires": {
+    "A.goal": "find",
+    "B.goal": "find"
+   },
+   "effects": {
+    "B.goal": "help"
+   },
+   "text": "同盟还只是一纸约定，两边的从者谁也没放下戒心。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "circuits-forced-open",
+   "scene": "ubw-d4-train",
+   "family": "investigate",
+   "motive": 2,
+   "tension": 0.5,
+   "goal_tag": "help",
+   "requires": {
+    "B.goal": "help",
+    "B.pos": "front"
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "宝石入喉，回路被强行拨开，她瞥见那些不肯消失的投影。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "ideal-price-unanswered",
+   "scene": "ubw-d5-hero",
+   "family": "dialogue",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "front"
+   },
+   "effects": {
+    "A.goal": "help"
+   },
+   "text": "答不出代价，他只说一句不会退；凛抬手拦在两人之间。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "saber-warns-of-archer",
+   "scene": "ubw-d5-dinner",
+   "family": "inform",
+   "motive": 1,
+   "tension": 0.3,
+   "goal_tag": "",
+   "requires": {
+    "A.belief.lying": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true
+   },
+   "text": "她说不出缘由，只让他别轻信那个弓兵。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "battle-proves-pact",
+   "scene": "ubw-d5-coop",
+   "family": "alliance",
+   "motive": 2,
+   "tension": 0.7,
+   "goal_tag": "help",
+   "requires": {
+    "B.trust": [
+     ">=",
+     1
+    ],
+    "A.goal": [
+     "!=",
+     "cover"
+    ]
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "A.pos": "back",
+    "A.goal": "find"
+   },
+   "text": "她按住他的伤口，同盟在这一夜有了实战的分量。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "coop-stay-behind-ending",
+   "scene": "ubw-d5-coop",
+   "family": "leave",
+   "motive": 0,
+   "tension": 1.0,
+   "goal_tag": "cover",
+   "requires": {
+    "A.goal": "cover"
+   },
+   "effects": {
+    "A.goal": "done",
+    "A.pos": "away"
+   },
+   "text": "他执意独自断后，退路在身后一点点合上。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "ayako-missing",
+   "scene": "ubw-d6-story",
+   "family": "investigate",
+   "motive": 3,
+   "tension": 0.6,
+   "goal_tag": "find",
+   "requires": {
+    "B.pos": "front"
+   },
+   "effects": {
+    "A.goal": "find",
+    "A.belief.lying": true
+   },
+   "text": "绫子的位置空着，慎二的反常像一根线，牵向间桐家。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "ryuudou-gate-clash",
+   "scene": "ubw-d6-matou",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "cover",
+   "requires": {
+    "B.pos": "front",
+    "A.goal": "find"
+   },
+   "effects": {
+    "world.key": "found",
+    "B.goal": "cover"
+   },
+   "text": "山门前刀光相接，寺内有人在暗处盯上了他。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "ryuudou-will-taken",
+   "scene": "ubw-d6-matou",
+   "family": "leave",
+   "motive": 0,
+   "tension": 1.0,
+   "goal_tag": "leave",
+   "requires": {
+    "A.goal": "wait",
+    "B.pos": "away"
+   },
+   "effects": {
+    "A.goal": "serve",
+    "A.pos": "away"
+   },
+   "text": "法师的魔术漫过来，他的意志被一寸寸夺走。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "caster-surfaces",
+   "scene": "ubw-d6-caster",
+   "family": "reveal",
+   "motive": 2,
+   "tension": 0.7,
+   "goal_tag": "find",
+   "requires": {
+    "world.key": "found",
+    "A.pos": "front"
+   },
+   "effects": {
+    "A.goal": "help",
+    "B.goal": "find"
+   },
+   "text": "她只现身交手，不分胜负，城里的生命力仍在被抽走。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "saber-voices-anger",
+   "scene": "ubw-d7-unhappy",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.5,
+   "goal_tag": "wait",
+   "requires": {
+    "world.key": "found"
+   },
+   "effects": {
+    "A.goal": "wait"
+   },
+   "text": "她直言不能再看他一次次抢在前面，两人谁也没让步。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "school-barrier-seal",
+   "scene": "ubw-d7-shadow",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "help",
+   "requires": {
+    "world.key": "found"
+   },
+   "effects": {
+    "A.goal": "find"
+   },
+   "text": "令咒一亮，剑士穿过结界赶来，倒下的人群终于有了呼吸。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d2-shot",
+    "ubw-d3-command",
+    "ubw-d4-apart",
+    "ubw-d4-train",
+    "ubw-d5-hero",
+    "ubw-d5-dinner",
+    "ubw-d5-coop",
+    "ubw-d6-story",
+    "ubw-d6-matou",
+    "ubw-d6-caster",
+    "ubw-d7-unhappy",
+    "ubw-d7-shadow"
+   ]
+  },
+  {
+   "id": "night-reflect-d7",
+   "scene": "ubw-d7-night",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.3,
+   "goal_tag": "wait",
+   "requires": {
+    "B.pos": [
+     "in",
+     [
+      "front",
+      "counter"
+     ]
+    ]
+   },
+   "effects": {
+    "A.goal": "wait"
+   },
+   "text": "令咒只有三道。凛的话落下后，他开始怀疑自己的打法。",
+   "cooldown": 12,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "rin-angry-truce-d8",
+   "scene": "ubw-d8-angry",
+   "family": "alliance",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "front"
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "B.goal": "help"
+   },
+   "text": "吵到最后，谁也没提散伙。她只丢下一句：先商量，再动手。",
+   "cooldown": 10,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "teacher-suspect-d8",
+   "scene": "ubw-d8-pair",
+   "family": "investigate",
+   "motive": 2,
+   "tension": 0.5,
+   "goal_tag": "find",
+   "requires": {
+    "B.pos": [
+     "in",
+     [
+      "front",
+      "counter"
+     ]
+    ]
+   },
+   "effects": {
+    "B.goal": "find",
+    "A.goal": "wait"
+   },
+   "text": "线索拼出一个熟悉的名字。他想反驳，却找不到一个理由。",
+   "cooldown": 15,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "archer-asks-why-d8",
+   "scene": "ubw-d8-reason",
+   "family": "dialogue",
+   "motive": 3,
+   "tension": 0.7,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": [
+     "in",
+     [
+      "back",
+      "away"
+     ]
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "A.goal": "help"
+   },
+   "text": "追问落下，他答不出道理，只肯守住眼前的人。对面的目光很冷。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "knight-talk-plan-d9",
+   "scene": "ubw-d9-knight",
+   "family": "alliance",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "cover",
+   "requires": {
+    "B.goal": "find",
+    "B.pos": [
+     "in",
+     [
+      "front",
+      "counter"
+     ]
+    ]
+   },
+   "effects": {
+    "A.goal": "cover",
+    "B.pos": "front"
+   },
+   "text": "谈完骑士与王，计划落了桌。他点了头，却不肯让剑士杀人。",
+   "cooldown": 15,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "caster-fist-ambush-d9",
+   "scene": "ubw-d9-defeat",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "front",
+    "A.goal": "cover"
+   },
+   "effects": {
+    "B.goal": "help"
+   },
+   "text": "拳从意想不到的角度打来。剑士连连后退，凛的魔术也被压住。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "body-shield-blast-d9",
+   "scene": "ubw-d9-project",
+   "family": "injury",
+   "motive": 3,
+   "tension": 0.95,
+   "goal_tag": "cover",
+   "requires": {
+    "A.goal": "cover",
+    "B.goal": "help"
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "A.goal": "wait"
+   },
+   "text": "箭光亮起的瞬间，他已扑到剑士身前。爆炸吞没了一切。",
+   "cooldown": 30,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "wake-wounded-d10",
+   "scene": "ubw-d10-paralysis",
+   "family": "injury",
+   "motive": 2,
+   "tension": 0.5,
+   "goal_tag": "cover",
+   "requires": {
+    "A.goal": "wait"
+   },
+   "effects": {
+    "B.goal": "cover",
+    "B.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "他躺着，看别人替他布结界。这比伤口更让人难受。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "small-choices-rin-d10",
+   "scene": "ubw-d10-which",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.1,
+   "goal_tag": "",
+   "requires": {
+    "B.pos": [
+     "in",
+     [
+      "front",
+      "counter"
+     ]
+    ],
+    "B.trust": [
+     "<",
+     5
+    ]
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "几次小小的选择，他把这一天多留给了凛。",
+   "cooldown": 8,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "small-choices-saber-d10",
+   "scene": "ubw-d10-which",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.15,
+   "goal_tag": "",
+   "requires": {
+    "B.pos": [
+     "in",
+     [
+      "front",
+      "counter"
+     ]
+    ],
+    "B.trust": [
+     ">=",
+     1
+    ]
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     -1
+    ]
+   },
+   "text": "他把这一天多给了剑士，晚饭桌上凛的回话淡了几分。",
+   "cooldown": 8,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "night-practice-d10",
+   "scene": "ubw-d10-night",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.4,
+   "goal_tag": "find",
+   "requires": {
+    "A.goal": "wait"
+   },
+   "effects": {
+    "A.goal": "find",
+    "B.pos": "away"
+   },
+   "text": "凛走后，仓库的灯又亮了。投影还不稳，他没有停手。",
+   "cooldown": 15,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "shinto-outing-d11",
+   "scene": "ubw-d11-date",
+   "family": "daily",
+   "motive": 2,
+   "tension": 0.15,
+   "goal_tag": "",
+   "requires": {
+    "B.trust": [
+     ">=",
+     1
+    ]
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "B.pos": "front"
+   },
+   "text": "新都的街灯下，她走在前面。这一天，他忘了自己是魔术师。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "contract-broken-d11",
+   "scene": "ubw-d11-attack",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.95,
+   "goal_tag": "leave",
+   "requires": {
+    "A.goal": "find"
+   },
+   "effects": {
+    "A.goal": "leave",
+    "world.key": "lost"
+   },
+   "text": "短剑落下，契约应声断裂。剑士拒绝服从，仍被带走。",
+   "cooldown": 40,
+   "ends": false,
+   "source": [
+    "ubw-d7-night",
+    "ubw-d8-angry",
+    "ubw-d8-pair",
+    "ubw-d8-reason",
+    "ubw-d9-knight",
+    "ubw-d9-defeat",
+    "ubw-d9-project",
+    "ubw-d10-paralysis",
+    "ubw-d10-which",
+    "ubw-d10-night",
+    "ubw-d11-date",
+    "ubw-d11-attack"
+   ]
+  },
+  {
+   "id": "ubw-d11-reason",
+   "scene": "ubw-d11-reason",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "front",
+    "B.trust": [
+     ">=",
+     1
+    ]
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "B.goal": "help"
+   },
+   "text": "各自的理由摆上桌面,谁也不许再擅自送死。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d12-altered",
+   "scene": "ubw-d12-altered",
+   "family": "inform",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "find",
+   "requires": {
+    "B.pos": "front"
+   },
+   "effects": {
+    "A.goal": "find",
+    "B.goal": "find"
+   },
+   "text": "昨日还同桌吃饭的人,如今被锁在敌人的教会里。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d12-betray",
+   "scene": "ubw-d12-betray",
+   "family": "betrayal",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "leave",
+   "requires": {
+    "B.pos": "front",
+    "B.goal": [
+     "!=",
+     "done"
+    ]
+   },
+   "effects": {
+    "A.goal": "leave",
+    "B.goal": "leave"
+   },
+   "text": "令咒也拦不住他,红色背影径直走向敌人的阵营。",
+   "cooldown": 30,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d12-betray-cold",
+   "scene": "ubw-d12-betray",
+   "family": "betrayal",
+   "motive": 3,
+   "tension": 0.85,
+   "goal_tag": "leave",
+   "requires": {
+    "B.pos": "front",
+    "B.trust": [
+     ">=",
+     3
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "B.goal": "leave"
+   },
+   "text": "她没有出声,只攥紧了再也唤不回人的令咒。",
+   "cooldown": 30,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d12-plan",
+   "scene": "ubw-d12-plan",
+   "family": "resolve",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "wait",
+   "requires": {
+    "B.pos": "front",
+    "B.trust": [
+     ">=",
+     2
+    ]
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "wait"
+   },
+   "text": "饭桌上的灯很稳,她把剩下的手段一件件数完。",
+   "cooldown": 25,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d13-forest",
+   "scene": "ubw-d13-forest",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.95,
+   "goal_tag": "leave",
+   "requires": {
+    "B.pos": "front",
+    "A.goal": "find"
+   },
+   "effects": {
+    "A.goal": "leave",
+    "B.goal": "leave"
+   },
+   "text": "金甲踏进厅堂,宝具如雨落下,会谈再没有开始。",
+   "cooldown": 40,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d13-puppet",
+   "scene": "ubw-d13-puppet",
+   "family": "reveal",
+   "motive": 3,
+   "tension": 0.6,
+   "goal_tag": "find",
+   "requires": {
+    "B.pos": "front",
+    "A.belief.lying": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "A.goal": "find"
+   },
+   "text": "七人之外多出一枚棋子,幕后另有人在执棋。",
+   "cooldown": 40,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d13-proposal",
+   "scene": "ubw-d13-proposal",
+   "family": "alliance",
+   "motive": 2,
+   "tension": 0.3,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "front",
+    "B.trust": [
+     ">=",
+     2
+    ]
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "B.goal": "help",
+    "A.goal": "help"
+   },
+   "text": "约定说定,剑士仍在敌手,这点暖意只好搁在一旁。",
+   "cooldown": 40,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d13-proposal-terms",
+   "scene": "ubw-d13-proposal",
+   "family": "alliance",
+   "motive": 1,
+   "tension": 0.35,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "front",
+    "B.trust": [
+     "<",
+     2
+    ]
+   },
+   "effects": {
+    "B.goal": "help",
+    "A.goal": "wait"
+   },
+   "text": "她说只是互相利用,条件却一条比一条认真。",
+   "cooldown": 40,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d14-duel",
+   "scene": "ubw-d14-duel",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "find",
+   "requires": {
+    "B.pos": "front",
+    "A.goal": [
+     "!=",
+     "done"
+    ]
+   },
+   "effects": {
+    "A.goal": "find"
+   },
+   "text": "必中之枪撞上七瓣花盾,他看清了自己差得多远。",
+   "cooldown": 40,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d14-marble",
+   "scene": "ubw-d14-marble",
+   "family": "dialogue",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "find",
+   "requires": {
+    "A.goal": [
+     "!=",
+     "done"
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "A.goal": "find"
+   },
+   "text": "他说那理想是借来的空壳,士郎竟答不上来。",
+   "cooldown": 40,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d14-rescue",
+   "scene": "ubw-d14-rescue",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.7,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "front"
+   },
+   "effects": {
+    "B.pos": "away",
+    "A.goal": "help"
+   },
+   "text": "人被带走,只留下一条通往城堡的路。",
+   "cooldown": 40,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d15-fake",
+   "scene": "ubw-d15-fake",
+   "family": "reveal",
+   "motive": 3,
+   "tension": 0.95,
+   "goal_tag": "find",
+   "requires": {
+    "B.pos": "away",
+    "A.belief.lying": true
+   },
+   "effects": {
+    "B.goal": "wait",
+    "A.goal": "find"
+   },
+   "text": "无数剑插满荒原,那个背影是走到尽头的自己。",
+   "cooldown": 50,
+   "ends": false,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-d15-answer",
+   "scene": "ubw-d15-answer",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "away",
+    "A.goal": "find"
+   },
+   "effects": {
+    "A.belief.lying": false,
+    "A.goal": "help"
+   },
+   "text": "他说这条路由自己来走,金光却已破顶而来。",
+   "cooldown": 50,
+   "ends": true,
+   "source": [
+    "ubw-d11-reason",
+    "ubw-d12-altered",
+    "ubw-d12-betray",
+    "ubw-d12-plan",
+    "ubw-d13-forest",
+    "ubw-d13-puppet",
+    "ubw-d13-proposal",
+    "ubw-d14-duel",
+    "ubw-d14-marble",
+    "ubw-d14-rescue",
+    "ubw-d15-fake",
+    "ubw-d15-answer"
+   ]
+  },
+  {
+   "id": "ubw-rin-taken",
+   "scene": "ubw-d15-rin",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "find",
+   "requires": {
+    "B.pos": "front",
+    "A.goal": [
+     "!=",
+     "find"
+    ]
+   },
+   "effects": {
+    "B.pos": "away",
+    "B.goal": "wait",
+    "A.goal": "find"
+   },
+   "text": "碎石还在落,凛已不在原处。他没问怎么赢,只问去哪里找。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "ubw-temple-hold",
+   "scene": "ubw-d16-temple",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "cover",
+   "requires": {
+    "B.pos": "away",
+    "A.goal": "find"
+   },
+   "effects": {
+    "B.pos": "front",
+    "B.goal": "help",
+    "B.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "山门之前,他一个人往前走。身后有人把他扶住了。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "ubw-sword-world",
+   "scene": "ubw-d16-ubw",
+   "family": "battle",
+   "motive": 3,
+   "tension": 1.0,
+   "goal_tag": "",
+   "requires": {
+    "B.pos": "front",
+    "A.goal": "find"
+   },
+   "effects": {
+    "A.goal": "done"
+   },
+   "text": "荒野上剑一柄接一柄立起。这一次,他不必等谁先出手。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "ubw-grail-fall",
+   "scene": "ubw-d16-grail",
+   "family": "leave",
+   "motive": 2,
+   "tension": 0.7,
+   "goal_tag": "leave",
+   "requires": {
+    "A.goal": "done",
+    "B.goal": "help"
+   },
+   "effects": {
+    "B.goal": "done",
+    "B.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "圣杯塌了。最后一箭落下之后,红衣的人只留下一句嘱托。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "ubw-end-london-parting",
+   "scene": "ubw-end-true",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.4,
+   "goal_tag": "leave",
+   "requires": {
+    "A.goal": "done",
+    "B.goal": "done",
+    "B.trust": [
+     "<",
+     4
+    ]
+   },
+   "effects": {
+    "A.goal": "leave",
+    "B.goal": "leave",
+    "B.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "列车离开冬木。她说别回头,他说好,然后一起往前看。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "ubw-end-sunny-london",
+   "scene": "ubw-end-good",
+   "family": "resolve",
+   "motive": 2,
+   "tension": 0.2,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "done",
+    "B.goal": "done",
+    "B.trust": [
+     ">=",
+     4
+    ]
+   },
+   "effects": {
+    "A.goal": "help",
+    "B.goal": "help",
+    "B.pos": "front"
+   },
+   "text": "伦敦的天晴得过分。魔力账单一到,凛又拍响了桌子。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "hf-morning-sakura",
+   "scene": "hf-d1-home",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.1,
+   "goal_tag": "",
+   "requires": {
+    "C.pos": [
+     "in",
+     [
+      "away",
+      "back"
+     ]
+    ]
+   },
+   "effects": {
+    "C.pos": "front",
+    "C.goal": "cover"
+   },
+   "text": "早饭的热气里,她的笑有点累。他问了,她只说没事。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "hf-bruise-smile",
+   "scene": "hf-d2-sign",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.3,
+   "goal_tag": "cover",
+   "requires": {
+    "C.pos": "front",
+    "C.goal": "cover",
+    "A.belief.lying": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true
+   },
+   "text": "袖口滑上去又被拉下。她笑着换了话题,他把话咽了回去。",
+   "cooldown": 30,
+   "ends": false,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "hf-check-sakura-first",
+   "scene": "hf-d3-sakura",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.5,
+   "goal_tag": "help",
+   "requires": {
+    "A.belief.lying": true,
+    "C.pos": "front"
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "help"
+   },
+   "text": "伤口还没处理,他先去敲樱的房门。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "hf-rin-treats",
+   "scene": "hf-d4-treat",
+   "family": "injury",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "",
+   "requires": {
+    "B.pos": [
+     "!=",
+     "away"
+    ]
+   },
+   "effects": {
+    "B.pos": "away",
+    "B.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "绷带缠好,凛说休战,转身走了。剩下的人开始讲规矩。",
+   "cooldown": 30,
+   "ends": false,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "hf-ward-breached",
+   "scene": "hf-d4-intruder",
+   "family": "investigate",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "find",
+   "requires": {
+    "A.belief.lying": true,
+    "A.goal": "help"
+   },
+   "effects": {
+    "A.goal": "find",
+    "C.pos": "back"
+   },
+   "text": "结界一响,他追进夜色,脚步停在一扇过于安静的门前。",
+   "cooldown": 50,
+   "ends": false,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "hf-fragile-peace",
+   "scene": "hf-d5-peace",
+   "family": "daily",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "cover",
+   "requires": {
+    "A.goal": [
+     "in",
+     [
+      "find",
+      "help"
+     ]
+    ],
+    "C.pos": [
+     "in",
+     [
+      "away",
+      "back",
+      "front"
+     ]
+    ]
+   },
+   "effects": {
+    "A.goal": "cover",
+    "C.pos": "front"
+   },
+   "text": "早上的汤还热着,伊莉雅已站在日光里。和平薄了一层。",
+   "cooldown": 50,
+   "ends": false,
+   "source": [
+    "ubw-d15-rin",
+    "ubw-d16-temple",
+    "ubw-d16-ubw",
+    "ubw-d16-grail",
+    "ubw-end-true",
+    "ubw-end-good",
+    "hf-d1-home",
+    "hf-d2-sign",
+    "hf-d3-sakura",
+    "hf-d4-treat",
+    "hf-d4-intruder",
+    "hf-d5-peace"
+   ]
+  },
+  {
+   "id": "hf5-night-deaths-medicine",
+   "scene": "hf-d5-murder",
+   "family": "inform",
+   "motive": 2,
+   "tension": 0.5,
+   "goal_tag": "help",
+   "requires": {
+    "C.pos": [
+     "in",
+     [
+      "back",
+      "away"
+     ]
+    ],
+    "A.knows.key": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "help"
+   },
+   "text": "夜里又有人没了声息。他拎着感冒药,走向那扇亮着灯的窗。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf5-temple-ruins",
+   "scene": "hf-d5-temple",
+   "family": "investigate",
+   "motive": 2,
+   "tension": 0.7,
+   "goal_tag": "find",
+   "requires": {
+    "B.pos": "front",
+    "A.knows.key": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "B.goal": "find"
+   },
+   "text": "山门残破,香灰里没有一场战斗,只有被抹去的痕迹。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf6-nurse-equal",
+   "scene": "hf-d6-nurse",
+   "family": "dialogue",
+   "motive": 3,
+   "tension": 0.3,
+   "goal_tag": "help",
+   "requires": {
+    "C.pos": "counter",
+    "C.trust": [
+     "<",
+     5
+    ]
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     1
+    ],
+    "C.goal": "help"
+   },
+   "text": "他没说“交给我”,只说“你也会累吧”。她轻轻笑了。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf6-nurse-guardian",
+   "scene": "hf-d6-nurse",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "cover",
+   "requires": {
+    "C.pos": "counter",
+    "C.trust": [
+     ">",
+     0
+    ]
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     -1
+    ],
+    "C.goal": "cover"
+   },
+   "text": "“好好躺着,别乱动。”她点头,把没说出口的话咽了回去。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf6-shinji-locked-door",
+   "scene": "hf-d6-shinji",
+   "family": "investigate",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "cover",
+   "requires": {
+    "C.pos": [
+     "in",
+     [
+      "back",
+      "counter"
+     ]
+    ],
+    "A.knows.c": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "C.goal": "cover"
+   },
+   "text": "门后传来摔东西的声响。她仍说没关系,袖口遮住了手腕。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf6-lancer-erased",
+   "scene": "hf-d6-hero",
+   "family": "battle",
+   "motive": 1,
+   "tension": 0.8,
+   "goal_tag": "find",
+   "requires": {
+    "A.knows.key": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "A.goal": "find"
+   },
+   "text": "枪兵的名字被影子抹掉,连一句收场的台词都没有。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf7-school-lunch",
+   "scene": "hf-d7-lunch",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.15,
+   "goal_tag": "find",
+   "requires": {
+    "C.pos": "front",
+    "B.pos": "away"
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     1
+    ],
+    "B.goal": "find"
+   },
+   "text": "便当里多了一颗煎蛋。远处的战争像隔着玻璃,暂时安静。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf7-illya-park-bench",
+   "scene": "hf-d7-illya",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.3,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": [
+     "!=",
+     "done"
+    ]
+   },
+   "effects": {
+    "A.goal": "help"
+   },
+   "text": "长椅上的白发少女晃着脚,问能不能不回那座空荡荡的城堡。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf7-polite-distance",
+   "scene": "hf-d7-gap",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.55,
+   "goal_tag": "cover",
+   "requires": {
+    "B.pos": "front",
+    "C.pos": "front",
+    "A.knows.c": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true,
+    "B.goal": "cover"
+   },
+   "text": "她们互相问好,礼数周全,周全得像隔着一道看不见的墙。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf8-go-find-shadow",
+   "scene": "hf-d8-shadow",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.65,
+   "goal_tag": "find",
+   "requires": {
+    "C.pos": "counter",
+    "B.trust": [
+     ">=",
+     1
+    ]
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "find",
+    "B.pos": "front"
+   },
+   "text": "她终于说了“我不舒服”。他没有锁门,而是穿上外套。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf8-saber-swallowed",
+   "scene": "hf-d8-temple",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.95,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "front",
+    "world.key": [
+     "!=",
+     "lost"
+    ]
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "A.goal": "help"
+   },
+   "text": "后山的夜太静。影子从地底涌起,契约的线啪地断了。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf8-saber-swallowed-bad",
+   "scene": "hf-d8-temple",
+   "family": "injury",
+   "motive": 1,
+   "tension": 1.0,
+   "goal_tag": "",
+   "requires": {
+    "B.pos": "front",
+    "world.key": [
+     "!=",
+     "lost"
+    ]
+   },
+   "effects": {
+    "world.key": "lost",
+    "A.goal": "done",
+    "B.trust": [
+     "+",
+     -1
+    ]
+   },
+   "text": "选择慢了半步,影子合拢,夜里只剩他一个人站着。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf8-oath-without-servant",
+   "scene": "hf-d8-oath",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.6,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "front",
+    "world.key": [
+     "!=",
+     "lost"
+    ]
+   },
+   "effects": {
+    "A.goal": "help",
+    "C.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "没有从者,他仍说要守住身边的人。影子在暗处收拢成蛹。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf9-sakura-collapse-save",
+   "scene": "hf-d9-collapse",
+   "family": "inform",
+   "motive": 3,
+   "tension": 0.85,
+   "goal_tag": "help",
+   "requires": {
+    "C.pos": "counter",
+    "B.pos": [
+     "in",
+     [
+      "front",
+      "phone"
+     ]
+    ],
+    "world.key": [
+     "!=",
+     "lost"
+    ]
+   },
+   "effects": {
+    "A.goal": "help",
+    "C.goal": "wait",
+    "C.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "她在他眼前倒下。他先伸出手,再回头对凛说:救她。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "hf9-sakura-collapse-variable",
+   "scene": "hf-d9-collapse",
+   "family": "betrayal",
+   "motive": 1,
+   "tension": 0.95,
+   "goal_tag": "",
+   "requires": {
+    "C.pos": "counter",
+    "B.pos": [
+     "in",
+     [
+      "front",
+      "phone"
+     ]
+    ],
+    "world.key": [
+     "!=",
+     "lost"
+    ]
+   },
+   "effects": {
+    "world.key": "lost",
+    "C.trust": [
+     "+",
+     -1
+    ],
+    "A.goal": "done"
+   },
+   "text": "凛说得冷静,他也点了头。樱躺在床上,成了需要处理的变数。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "hf-d5-murder",
+    "hf-d5-temple",
+    "hf-d6-nurse",
+    "hf-d6-shinji",
+    "hf-d6-hero",
+    "hf-d7-lunch",
+    "hf-d7-illya",
+    "hf-d7-gap",
+    "hf-d8-shadow",
+    "hf-d8-temple",
+    "hf-d8-oath",
+    "hf-d9-collapse"
+   ]
+  },
+  {
+   "id": "church-awakening",
+   "scene": "hf-d9-truth",
+   "family": "reveal",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "help",
+   "requires": {
+    "A.knows.c": [
+     "not",
+     true
+    ],
+    "B.pos": "front"
+   },
+   "effects": {
+    "A.knows.c": true,
+    "A.goal": "help"
+   },
+   "text": "红布裹着别人的手臂，神父开口，樱的名字沉进烛光里。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "sisters-stance",
+   "scene": "hf-d9-sisters",
+   "family": "dialogue",
+   "motive": 2,
+   "tension": 0.75,
+   "goal_tag": "wait",
+   "requires": {
+    "B.pos": "front",
+    "A.knows.c": true
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     -1
+    ],
+    "B.goal": "wait"
+   },
+   "text": "“她是我妹妹。”凛没有回头，“可冬木的事，我不能不管。”",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "fever-night",
+   "scene": "hf-d9-body",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.7,
+   "goal_tag": "serve",
+   "requires": {
+    "C.pos": "front",
+    "A.knows.c": true
+   },
+   "effects": {
+    "A.goal": "serve",
+    "C.trust": [
+     "+",
+     1
+    ],
+    "B.pos": "away"
+   },
+   "text": "灯下，樱的呼吸很浅；他把她的手握紧，不去想明天。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "rider-true-master",
+   "scene": "hf-d10-rider",
+   "family": "reveal",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "",
+   "requires": {
+    "A.knows.c": true,
+    "A.belief.lying": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.belief.lying": true
+   },
+   "text": "契约的另一端不是慎二，是那个总在厨房里低头的人。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "rain-park",
+   "scene": "hf-d10-castle",
+   "family": "alliance",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "serve",
+   "requires": {
+    "C.pos": "back",
+    "B.pos": "away",
+    "A.knows.c": true
+   },
+   "effects": {
+    "A.goal": "serve",
+    "C.pos": "front",
+    "C.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "雨声盖过她的拒绝；他没有退，只说：我只守着你。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "return-night",
+   "scene": "hf-d10-arm",
+   "family": "dialogue",
+   "motive": 3,
+   "tension": 0.65,
+   "goal_tag": "serve",
+   "requires": {
+    "C.pos": "front",
+    "C.trust": [
+     ">=",
+     1
+    ],
+    "A.goal": "serve"
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     1
+    ],
+    "C.goal": "wait",
+    "A.belief.lying": false
+   },
+   "text": "湿外套挂在门边，夜很长，两人终于不再互相瞒着。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "devouring-dream",
+   "scene": "hf-d10-night",
+   "family": "reveal",
+   "motive": 2,
+   "tension": 0.85,
+   "goal_tag": "cover",
+   "requires": {
+    "C.goal": "wait",
+    "C.pos": "front"
+   },
+   "effects": {
+    "C.goal": "cover",
+    "C.pos": "back"
+   },
+   "text": "梦里街灯一盏盏灭下去，她饱了，醒来才觉得害怕。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "red-cloth-warning",
+   "scene": "hf-d11-warn",
+   "family": "inform",
+   "motive": 3,
+   "tension": 0.7,
+   "goal_tag": "serve",
+   "requires": {
+    "A.knows.c": true,
+    "A.goal": [
+     "in",
+     [
+      "help",
+      "serve"
+     ]
+    ]
+   },
+   "effects": {
+    "A.goal": "serve"
+   },
+   "text": "银发少女盯着红布：“解开一次，你就少一点你自己。”",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "quiet-day-home",
+   "scene": "hf-d11-sisters",
+   "family": "daily",
+   "motive": 1,
+   "tension": 0.2,
+   "goal_tag": "wait",
+   "requires": {
+    "C.goal": [
+     "in",
+     [
+      "wait",
+      "cover"
+     ]
+    ],
+    "C.pos": [
+     "in",
+     [
+      "front",
+      "back"
+     ]
+    ]
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     1
+    ],
+    "C.pos": "front"
+   },
+   "text": "锅里的汤冒着热气，三个人围着桌子，像一家人。",
+   "cooldown": 10,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "dusk-call",
+   "scene": "hf-d11-sisters",
+   "family": "leave",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "leave",
+   "requires": {
+    "C.pos": "front",
+    "C.goal": [
+     "in",
+     [
+      "wait",
+      "cover"
+     ]
+    ],
+    "C.trust": [
+     ">=",
+     1
+    ]
+   },
+   "effects": {
+    "C.pos": "away",
+    "C.goal": "leave"
+   },
+   "text": "手机亮了一下，樱笑着说去去就回，门轻轻合上。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "shadow-awakening",
+   "scene": "hf-d11-mind",
+   "family": "betrayal",
+   "motive": 3,
+   "tension": 1.0,
+   "goal_tag": "leave",
+   "requires": {
+    "C.pos": "away",
+    "C.goal": "leave",
+    "A.knows.c": true
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     -1
+    ],
+    "B.pos": "back",
+    "B.goal": "wait"
+   },
+   "text": "影子漫过地面，她终于把多年的话全说了出来。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "empty-morning",
+   "scene": "hf-d12-blank",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.6,
+   "goal_tag": "find",
+   "requires": {
+    "C.pos": "away",
+    "B.pos": "back"
+   },
+   "effects": {
+    "A.goal": "find"
+   },
+   "text": "厨房空着，锅是凉的；他把鞋带系紧，哪怕无路可走。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "vanishing-districts",
+   "scene": "hf-d12-town",
+   "family": "investigate",
+   "motive": 2,
+   "tension": 0.8,
+   "goal_tag": "find",
+   "requires": {
+    "C.pos": "away",
+    "A.goal": "find"
+   },
+   "effects": {
+    "A.pos": "front"
+   },
+   "text": "街区空得像被舔过，地上只剩衣物，他不肯把她当作敌人。",
+   "cooldown": 20,
+   "ends": false,
+   "source": [
+    "hf-d9-truth",
+    "hf-d9-sisters",
+    "hf-d9-body",
+    "hf-d10-rider",
+    "hf-d10-castle",
+    "hf-d10-arm",
+    "hf-d10-night",
+    "hf-d11-warn",
+    "hf-d11-sisters",
+    "hf-d11-mind",
+    "hf-d12-blank",
+    "hf-d12-town"
+   ]
+  },
+  {
+   "id": "rider-night-visit",
+   "scene": "hf-d12-wake",
+   "family": "alliance",
+   "motive": 2,
+   "tension": 0.45,
+   "goal_tag": "help",
+   "requires": {
+    "C.pos": "away",
+    "A.knows.c": [
+     "not",
+     true
+    ]
+   },
+   "effects": {
+    "A.knows.c": true,
+    "A.goal": "help",
+    "C.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "夜深时,不请自来的从者站在门前,说她想救樱。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "assassin-night-raid",
+   "scene": "hf-d13-absent",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.7,
+   "goal_tag": "find",
+   "requires": {
+    "A.goal": "help",
+    "B.pos": [
+     "!=",
+     "back"
+    ]
+   },
+   "effects": {
+    "A.goal": "find",
+    "B.pos": "back",
+    "world.key": "lost"
+   },
+   "text": "刺客的影子掠过庭院,等士郎回头,少女已不在原处。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "zouken-castle-confrontation",
+   "scene": "hf-d13-zouken",
+   "family": "reveal",
+   "motive": 3,
+   "tension": 0.75,
+   "goal_tag": "find",
+   "requires": {
+    "A.goal": "find",
+    "C.goal": [
+     "!=",
+     "serve"
+    ]
+   },
+   "effects": {
+    "C.goal": "serve",
+    "C.pos": "away"
+   },
+   "text": "老人在烛火后笑着,把樱称作自己养成的器物。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "red-cloth-first-unbinding",
+   "scene": "hf-d13-gift",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.85,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "find",
+    "world.key": "lost"
+   },
+   "effects": {
+    "world.key": "found",
+    "A.goal": "help"
+   },
+   "text": "红布松开一角,陌生的手臂在士郎身上醒来。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "morning-vow-for-sakura",
+   "scene": "hf-d14-hope",
+   "family": "resolve",
+   "motive": 2,
+   "tension": 0.4,
+   "goal_tag": "cover",
+   "requires": {
+    "A.goal": "help",
+    "world.key": "found",
+    "B.pos": "back"
+   },
+   "effects": {
+    "A.goal": "cover",
+    "B.goal": "wait"
+   },
+   "text": "晨光里饭菜还是热的,凛把话说尽,士郎只回一句:先救樱。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "matou-house-shadow-kill",
+   "scene": "hf-d14-murder",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "leave",
+   "requires": {
+    "A.goal": "cover",
+    "C.pos": [
+     "in",
+     [
+      "away",
+      "back"
+     ]
+    ]
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     -1
+    ],
+    "C.goal": "leave"
+   },
+   "text": "影子漫过地板,慎二的声音戛然而止,樱呆立在原地。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "church-sisters-hesitation",
+   "scene": "hf-d14-finale",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "help",
+   "requires": {
+    "B.goal": "wait",
+    "C.goal": "leave"
+   },
+   "effects": {
+    "B.goal": "help",
+    "B.pos": "back"
+   },
+   "text": "凛的手停在半空,面前的人是樱,黑影却没有停。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "priest-offers-escort",
+   "scene": "hf-d15-kotomine",
+   "family": "alliance",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "find",
+   "requires": {
+    "B.goal": "help",
+    "world.key": "found"
+   },
+   "effects": {
+    "world.key": "lost",
+    "A.belief.lying": true,
+    "A.goal": "find"
+   },
+   "text": "神父站在门口,笑着说:我只是想看你怎么选。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "berserker-nine-lives-projection",
+   "scene": "hf-d15-nine",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "find",
+    "world.key": "lost"
+   },
+   "effects": {
+    "world.key": "found",
+    "A.goal": "help"
+   },
+   "text": "斧剑落下九次,士郎用敌人的技艺还敬敌人,骨头先裂了。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "grail-truth-spoken",
+   "scene": "hf-d15-angra",
+   "family": "reveal",
+   "motive": 3,
+   "tension": 0.8,
+   "goal_tag": "help",
+   "requires": {
+    "A.belief.lying": true,
+    "A.knows.key": [
+     "not",
+     true
+    ],
+    "world.key": "found"
+   },
+   "effects": {
+    "A.knows.key": true,
+    "A.belief.lying": false
+   },
+   "text": "神父平静地讲完,士郎低头看着自己的手:愿望救不了人。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "jewel-sword-projection",
+   "scene": "hf-d15-gem",
+   "family": "alliance",
+   "motive": 3,
+   "tension": 0.7,
+   "goal_tag": "find",
+   "requires": {
+    "A.knows.key": true,
+    "B.goal": "help"
+   },
+   "effects": {
+    "B.trust": [
+     "+",
+     1
+    ],
+    "B.goal": "find",
+    "B.pos": "front"
+   },
+   "text": "光在手心里成形,凛接过那把剑,没有说谢谢。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "last-night-at-emiya-house",
+   "scene": "hf-d15-goodbye",
+   "family": "leave",
+   "motive": 1,
+   "tension": 0.35,
+   "goal_tag": "wait",
+   "requires": {
+    "B.goal": "find",
+    "A.knows.key": true
+   },
+   "effects": {
+    "A.goal": "wait",
+    "B.pos": "front"
+   },
+   "text": "灯下的话说得很长,没有一个人提到明天。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d12-wake",
+    "hf-d13-absent",
+    "hf-d13-zouken",
+    "hf-d13-gift",
+    "hf-d14-hope",
+    "hf-d14-murder",
+    "hf-d14-finale",
+    "hf-d15-kotomine",
+    "hf-d15-nine",
+    "hf-d15-angra",
+    "hf-d15-gem",
+    "hf-d15-goodbye"
+   ]
+  },
+  {
+   "id": "zouken-heart-crush",
+   "scene": "hf-d16-zouken",
+   "family": "resolve",
+   "motive": 2,
+   "tension": 0.8,
+   "goal_tag": "",
+   "requires": {
+    "C.pos": "back",
+    "A.knows.c": true
+   },
+   "effects": {
+    "C.goal": "wait"
+   },
+   "text": "虫在掌心碎裂。老人想起的愿望，已经没有人听了。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d16-zouken",
+    "hf-d16-alter",
+    "hf-d16-oath",
+    "hf-d16-sword",
+    "hf-d16-illya",
+    "hf-end-normal",
+    "hf-end-spring"
+   ]
+  },
+  {
+   "id": "alter-cave-gate",
+   "scene": "hf-d16-alter",
+   "family": "battle",
+   "motive": 3,
+   "tension": 0.95,
+   "goal_tag": "find",
+   "requires": {
+    "A.goal": "find",
+    "C.pos": "back"
+   },
+   "effects": {
+    "A.goal": "help"
+   },
+   "text": "黑影里的剑光依旧熟悉。短剑落下时，没有人回应他。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d16-zouken",
+    "hf-d16-alter",
+    "hf-d16-oath",
+    "hf-d16-sword",
+    "hf-d16-illya",
+    "hf-end-normal",
+    "hf-end-spring"
+   ]
+  },
+  {
+   "id": "oath-before-cave",
+   "scene": "hf-d16-oath",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.7,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "help",
+    "A.knows.c": true
+   },
+   "effects": {
+    "A.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "手臂灌进别人的记忆。他攥紧最初的念头：去樱面前。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d16-zouken",
+    "hf-d16-alter",
+    "hf-d16-oath",
+    "hf-d16-sword",
+    "hf-d16-illya",
+    "hf-end-normal",
+    "hf-end-spring"
+   ]
+  },
+  {
+   "id": "sword-rin-lowers-blade",
+   "scene": "hf-d16-sword",
+   "family": "reveal",
+   "motive": 2,
+   "tension": 0.85,
+   "goal_tag": "help",
+   "requires": {
+    "B.pos": "back",
+    "C.pos": "back",
+    "A.knows.c": true
+   },
+   "effects": {
+    "C.trust": [
+     "+",
+     1
+    ],
+    "B.goal": "help"
+   },
+   "text": "刀锋停在妹妹颈前。她终于说出了那句迟到的话。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d16-zouken",
+    "hf-d16-alter",
+    "hf-d16-oath",
+    "hf-d16-sword",
+    "hf-d16-illya",
+    "hf-end-normal",
+    "hf-end-spring"
+   ]
+  },
+  {
+   "id": "sword-rule-breaker",
+   "scene": "hf-d16-sword",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.9,
+   "goal_tag": "help",
+   "requires": {
+    "A.goal": "help",
+    "B.goal": "help",
+    "C.pos": "back"
+   },
+   "effects": {
+    "world.key": "found",
+    "C.goal": "wait",
+    "A.knows.key": true
+   },
+   "text": "投影的短剑没入胸口。契约断开，她睁开了眼睛。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d16-zouken",
+    "hf-d16-alter",
+    "hf-d16-oath",
+    "hf-d16-sword",
+    "hf-d16-illya",
+    "hf-end-normal",
+    "hf-end-spring"
+   ]
+  },
+  {
+   "id": "illya-closes-grail",
+   "scene": "hf-d16-illya",
+   "family": "resolve",
+   "motive": 3,
+   "tension": 0.95,
+   "goal_tag": "",
+   "requires": {
+    "world.key": "found",
+    "C.goal": "wait",
+    "A.goal": "help"
+   },
+   "effects": {
+    "A.goal": "wait"
+   },
+   "text": "白发的少女站到他面前。她替他走完了最后一步。",
+   "cooldown": 99,
+   "ends": false,
+   "source": [
+    "hf-d16-zouken",
+    "hf-d16-alter",
+    "hf-d16-oath",
+    "hf-d16-sword",
+    "hf-d16-illya",
+    "hf-end-normal",
+    "hf-end-spring"
+   ]
+  },
+  {
+   "id": "ending-normal-sakura-waits",
+   "scene": "hf-end-normal",
+   "family": "leave",
+   "motive": 2,
+   "tension": 0.6,
+   "goal_tag": "wait",
+   "requires": {
+    "world.key": "found",
+    "A.goal": "help",
+    "C.goal": "wait"
+   },
+   "effects": {
+    "A.pos": "away",
+    "A.goal": "done",
+    "C.trust": [
+     "+",
+     1
+    ]
+   },
+   "text": "樱花年年落满院子。她还是在檐下等那个不会回来的人。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "hf-d16-zouken",
+    "hf-d16-alter",
+    "hf-d16-oath",
+    "hf-d16-sword",
+    "hf-d16-illya",
+    "hf-end-normal",
+    "hf-end-spring"
+   ]
+  },
+  {
+   "id": "ending-spring-return",
+   "scene": "hf-end-spring",
+   "family": "resolve",
+   "motive": 2,
+   "tension": 0.3,
+   "goal_tag": "",
+   "requires": {
+    "world.key": "found",
+    "A.goal": "wait",
+    "C.goal": "wait"
+   },
+   "effects": {
+    "A.pos": "front",
+    "C.pos": "front",
+    "C.goal": "done"
+   },
+   "text": "新的身体，旧的院子。樱花开了，她端着茶站在门口。",
+   "cooldown": 99,
+   "ends": true,
+   "source": [
+    "hf-d16-zouken",
+    "hf-d16-alter",
+    "hf-d16-oath",
+    "hf-d16-sword",
+    "hf-d16-illya",
+    "hf-end-normal",
+    "hf-end-spring"
+   ]
+  }
+ ],
+ "rejected": [
+  {
+   "raw": {
+    "id": "summon-clock-slip",
+    "scene": "shared-d0-summon",
+    "family": "summon",
+    "motive": 1,
+    "tension": 0.6,
+    "goal_tag": "find",
+    "requires": {
+     "B.pos": [
+      "in",
+      [
+       "back",
+       "away"
+      ]
+     ],
+     "clock": [
+      "<",
+      3
+     ]
+    },
+    "effects": {
+     "B.pos": "back",
+     "B.goal": "find"
+    },
+    "text": "钟慢了一小时,红影砸穿客厅,她要的剑士没有来。",
+    "cooldown": 99,
+    "ends": false
+   },
+   "problems": [
+    "未知键 clock"
+   ],
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  },
+  {
+   "raw": {
+    "id": "morning-kitchen",
+    "scene": "shared-d1-morning",
+    "family": "daily",
+    "motive": 1,
+    "tension": 0.1,
+    "goal_tag": "help",
+    "requires": {
+     "C.trust": [
+      "<",
+      5
+     ],
+     "clock": [
+      "<",
+      6
+     ]
+    },
+    "effects": {
+     "C.pos": "front",
+     "C.goal": "help",
+     "C.trust": [
+      "+",
+      1
+     ]
+    },
+    "text": "厨房里锅铲声混着大河的嚷嚷,城里看上去什么都没变。",
+    "cooldown": 12,
+    "ends": false
+   },
+   "problems": [
+    "未知键 clock"
+   ],
+   "source": [
+    "shared-d0-summon",
+    "shared-d1-morning",
+    "shared-d1-school",
+    "shared-d1-witness",
+    "shared-d1-heart",
+    "shared-d1-home",
+    "shared-d1-summon",
+    "shared-d1-talk",
+    "shared-d2-breakfast",
+    "shared-d2-school",
+    "shared-d2-truce",
+    "shared-d2-berserker"
+   ]
+  }
+ ]
+}

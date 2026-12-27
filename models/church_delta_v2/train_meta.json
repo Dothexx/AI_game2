@@ -1,0 +1,16 @@
+{
+  "seed": 20250,
+  "epochs": 2000,
+  "lr": 0.0003,
+  "weights": "params.npz",
+  "train_sha256": "1284b646ed778b5d0f67f82d59deb91796415ca26c6962bfbd8a7bebb7019fda",
+  "weights_sha256": "c43e56b3d3512901b0469eb572a6a03b9a629f4a2cd45e29c12544bd82e671a5",
+  "train_exact": "36/36",
+  "multi_scope": "edge",
+  "add_threshold": 0.5074073595582642,
+  "move_margin": 0.0,
+  "full_event": true,
+  "edge_positive": 38,
+  "edge_negative": 263,
+  "train_miss": []
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-5",
+  "beats": [
+    {
+      "text": "「去河岸看看。」Saber收起地图，语气不容商量。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "仓库的铁门被风吹得哐当作响，远处教会的钟敲了七下。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "刚迈出两步，她又折回来坐下，觉得那地方根本没有值得去的理由。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#18231e"><title>余烬驿站 · 酒馆与公会</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><div class="sigil" aria-hidden="true">♜</div><div><small>THE EMBER INN</small><h1>余烬驿站</h1></div><div class="day" id="day"></div><button id="closeDay">打烊结算 ↗</button></header>
+<main><section class="hero"><img class="counterGuest" id="counterGuest" alt=""><div class="heroText"><small>THE COMMON ROOM</small><h2>雨栖村 · 酒馆大厅</h2><p id="openingLine">你是这里的掌柜，也是村里的冒险公会会长。<br>袖口下那道足以镇住全村的力量，至今无人知晓。</p></div></section>
+<div class="layout"><aside><small>GUEST REGISTER</small><h2>在店名册</h2><div id="people"></div></aside>
+<section class="desk"><div id="profile"></div><div class="tabs" role="tablist"><button data-tab="柜台" role="tab">柜台</button><button data-tab="经营" role="tab">经营</button><button data-tab="公会" role="tab">公会</button><button data-tab="记事本" role="tab">记事本</button><button data-tab="日志" role="tab">日志</button></div><div id="content"></div></section>
+<section class="ledger"><small>HOUSE LEDGER</small><h2>掌柜账本</h2><div id="ledger"></div></section></div></main>
+<footer><div id="hallNews" role="status"></div><div id="receipt" role="status"></div><form id="entry"><label for="command" id="to">柜台手记</label><input id="command" maxlength="600" autocomplete="off" placeholder="对客人说句话，或写下经营指令…" required><button id="submit">递话 ↵</button></form><div id="status" role="status"></div></footer>
+<dialog id="confirm"><div class="box"><h3>打烊结算 · 第 <span id="confirmDay"></span> 日</h3><p>打烊后进入次日：按价格与客流售出酒水，委托按期结算，客人可能出发、负伤或辞行。误点可在日志页「回到昨天」。</p><div class="chips"><button id="confirmNo">再想想</button><button id="confirmYes">确认打烊</button></div></div></dialog>
+<script src="/app.js"></script></body></html>

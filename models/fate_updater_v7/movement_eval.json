@@ -1,0 +1,102 @@
+{
+  "margin": 6.0,
+  "hold": {
+    "correct": 267,
+    "false": 173,
+    "missed": 111,
+    "stay": 335,
+    "precision": 0.6068181818181818,
+    "recall": 0.7063492063492064
+  },
+  "fate_test": {
+    "correct": 0,
+    "false": 0,
+    "missed": 15,
+    "stay": 205,
+    "precision": 0.0,
+    "recall": 0.0
+  },
+  "opus": {
+    "correct": 1,
+    "false": 0,
+    "missed": 22,
+    "stay": 287,
+    "precision": 1.0,
+    "recall": 0.043478260869565216
+  },
+  "probes": [
+    {
+      "id": "1",
+      "ok": false,
+      "got": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "id": "2",
+      "ok": false,
+      "got": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "id": "3",
+      "ok": true,
+      "got": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "id": "4",
+      "ok": true,
+      "got": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "id": "5",
+      "ok": false,
+      "got": {
+        "shirou": "school_gate",
+        "saber": "school_gate",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    }
+  ],
+  "church": {
+    "correct": 0,
+    "false": 0,
+    "missed": 4,
+    "stay": 81,
+    "precision": 0.0,
+    "recall": 0.0,
+    "exact_people": false
+  },
+  "v6_regression": {
+    "correct": 19,
+    "false": 0,
+    "missed": 770,
+    "stay": 977,
+    "precision": 1.0,
+    "recall": 0.024081115335868188
+  },
+  "pass": false
+}

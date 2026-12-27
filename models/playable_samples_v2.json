@@ -1,0 +1,588 @@
+[
+ {
+  "id": "guard-01",
+  "player": "答应契约",
+  "beats": [
+   {
+    "who": "saber",
+    "delta": {
+     "set": [
+      {
+       "k": "contract",
+       "from": false,
+       "to": true
+      }
+     ],
+     "add": [
+      {
+       "k": "event",
+       "v": "fixed:summon"
+      }
+     ],
+     "affinity": [
+      {
+       "who": "saber",
+       "by": 2
+      }
+     ],
+     "choice": null
+    },
+    "line": "契约已经订立。我是 Saber，被圣杯战争召来的从者，使役英灵的战士。令咒就是契约的印记，从今夜起，我的剑为士郎而战。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你听完 Saber 的话，低头看向手背上的令咒。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": "depart"
+    },
+    "line": "你要自己去冬木教会，派 Saber 去冬木教会，还是约 Saber 在冬木教会会合？"
+   }
+  ]
+ },
+ {
+  "id": "guard-02",
+  "player": "我们约定在教会会合",
+  "beats": [
+   {
+    "who": "saber",
+    "delta": {
+     "set": [
+      {
+       "k": "promise",
+       "from": null,
+       "to": {
+        "from": "saber",
+        "to": "shirou",
+        "place": "church",
+        "status": "open"
+       }
+      }
+     ],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "我应下了，会去冬木教会。此事我不会忘。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "Saber 把话说完，你看着她。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": "depart"
+    },
+    "line": "接下来怎么办：自己去教会、派 Saber 去，还是约她在教会会合？"
+   }
+  ]
+ },
+ {
+  "id": "guard-03",
+  "player": "我去教会，Saber 留在仓库",
+  "beats": [
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你定了定神，接着做眼前的事。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [
+      {
+       "k": "place",
+       "who": "shirou",
+       "from": "warehouse",
+       "to": "church"
+      }
+     ],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你离开卫宫宅仓库，来到了冬木教会。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [
+      {
+       "k": "knowledge",
+       "who": "shirou",
+       "v": "bell"
+      },
+      {
+       "k": "event",
+       "v": "chapel-bell"
+      }
+     ],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "教会的钟连响两声。第二声落下时，神父合上了通往地下室的门。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": "keep"
+    },
+    "line": "你要留下等 Saber 赴约，还是独自去问神父？"
+   }
+  ]
+ },
+ {
+  "id": "guard-04",
+  "player": "我等她赴约",
+  "beats": [
+   {
+    "who": "saber",
+    "delta": {
+     "set": [
+      {
+       "k": "place",
+       "who": "saber",
+       "from": "warehouse",
+       "to": "church"
+      },
+      {
+       "k": "promise",
+       "from": {
+        "from": "saber",
+        "to": "shirou",
+        "place": "church",
+        "status": "open"
+       },
+       "to": {
+        "from": "saber",
+        "to": "shirou",
+        "place": "church",
+        "status": "kept"
+       }
+      }
+     ],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "我已经离开仓库，到了教会。答应你的事，我做到了。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你听完Saber的话，目光落在她身上。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": "bell"
+    },
+    "line": "你要向神父询问第二声钟的含义，还是先不问？"
+   }
+  ]
+ },
+ {
+  "id": "guard-05",
+  "player": "告诉 Saber 我听到了两声钟",
+  "beats": [
+   {
+    "who": "shirou",
+    "delta": {
+     "set": [],
+     "add": [
+      {
+       "k": "knowledge",
+       "who": "saber",
+       "v": "bell"
+      }
+     ],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "Saber，第二声钟响时，神父合上了地下室的门。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "话说到这里，你停了下来。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": "bell"
+    },
+    "line": "你要向神父询问第二声钟的含义，还是先不问？"
+   }
+  ]
+ },
+ {
+  "id": "guard-06",
+  "player": "问神父为什么锁门",
+  "beats": [
+   {
+    "who": "kotomine",
+    "delta": {
+     "set": [],
+     "add": [
+      {
+       "k": "event",
+       "v": "chapel-answer"
+      }
+     ],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "第一声钟是迎客，第二声是警告。地下室的门后躲着一个刚失去从者的人，他不敢再见光。卫宫士郎，你还要开那扇门吗？"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "言峰问你还要不要开地下室的门，这个问题正等着你回答。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": "door"
+    },
+    "line": "你要打开地下室的门，还是守住门口？"
+   }
+  ]
+ },
+ {
+  "id": "guard-07",
+  "player": "我来守门",
+  "beats": [
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你仍留在原地，视线落在眼前的事上。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你没有开口，接着方才的样子继续等着。"
+   },
+   {
+    "who": "尾声",
+    "delta": {
+     "set": [
+      {
+       "k": "ended",
+       "from": false,
+       "to": true
+      }
+     ],
+     "add": [
+      {
+       "k": "event",
+       "v": "ending:guard"
+      }
+     ],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你守住了地下室通往教堂的那道门，Saber 收剑立在你身侧。夜色里再没有别的脚步靠近，门后的人终于敢迈上第一级台阶。这一夜以等待告终，本章结束。"
+   }
+  ]
+ },
+ {
+  "id": "open-01",
+  "player": "请 Saber 先去教会，我留下等她的消息",
+  "beats": [
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你顺着刚才的动作继续往下做，没有改变手上的事。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [
+      {
+       "k": "place",
+       "who": "saber",
+       "from": "warehouse",
+       "to": "church"
+      }
+     ],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "Saber 离开卫宫宅仓库，到了冬木教会。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [
+      {
+       "k": "knowledge",
+       "who": "saber",
+       "v": "bell"
+      },
+      {
+       "k": "event",
+       "v": "chapel-bell"
+      }
+     ],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "教会的钟连响两声。第二声落下时，神父合上了通往地下室的门。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": "reunite"
+    },
+    "line": "你要留在原地调查，还是动身去教会与 Saber 会合？"
+   }
+  ]
+ },
+ {
+  "id": "open-02",
+  "player": "我去教会",
+  "beats": [
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你稍作停顿，没有出声。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [
+      {
+       "k": "place",
+       "who": "shirou",
+       "from": "warehouse",
+       "to": "church"
+      }
+     ],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你离开卫宫宅仓库，来到冬木教会。"
+   },
+   {
+    "who": "saber",
+    "delta": {
+     "set": [
+      {
+       "k": "promise",
+       "from": {
+        "from": "saber",
+        "to": "shirou",
+        "place": "church",
+        "status": "open"
+       },
+       "to": {
+        "from": "saber",
+        "to": "shirou",
+        "place": "church",
+        "status": "kept"
+       }
+      }
+     ],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "答应你的事，我已在此处做到。我不会食言。"
+   },
+   {
+    "who": "saber",
+    "delta": {
+     "set": [],
+     "add": [
+      {
+       "k": "knowledge",
+       "who": "shirou",
+       "v": "bell"
+      }
+     ],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "士郎，第二声钟响时，神父合上了地下室的门。此事不可忽视。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": "bell"
+    },
+    "line": "你要向神父询问第二声钟的含义，还是先不问？"
+   }
+  ]
+ },
+ {
+  "id": "open-03",
+  "player": "问神父钟声意味着什么",
+  "beats": [
+   {
+    "who": "kotomine",
+    "delta": {
+     "set": [],
+     "add": [
+      {
+       "k": "event",
+       "v": "chapel-answer"
+      }
+     ],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "第一声钟是迎客，第二声是警告。地下室的门后躲着一个刚失去从者的人，他不敢再见光。卫宫士郎，你还要不要开那扇门？"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你看向言峰绮礼，他刚问出的那句话还没有得到回答。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": "door"
+    },
+    "line": "你要打开地下室的门，还是守住门口？"
+   }
+  ]
+ },
+ {
+  "id": "open-04",
+  "player": "打开门",
+  "beats": [
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你稳住呼吸，把注意力放在眼前的事上。"
+   },
+   {
+    "who": "旁白",
+    "delta": {
+     "set": [],
+     "add": [],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你仍站在原处，目光没有离开前方。"
+   },
+   {
+    "who": "尾声",
+    "delta": {
+     "set": [
+      {
+       "k": "ended",
+       "from": false,
+       "to": true
+      }
+     ],
+     "add": [
+      {
+       "k": "event",
+       "v": "ending:open"
+      }
+     ],
+     "affinity": [],
+     "choice": null
+    },
+    "line": "你拉开地下室的门。门后的人抬起头，把一枚折断的令咒护符放进你空着的手心，那是失去从者之后剩下的全部。Saber 无声地收剑，本章结束。"
+   }
+  ]
+ }
+]

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>冬木手记 · Fate/stay night</title>
+<link rel="stylesheet" href="vn.css">
+<section id="launch"><div class="launch-card"><i>Fate/stay night</i><h1>冬木手记</h1><div class="launch-menu"><button id="resume">继续故事</button><button id="newgame">新章 · 冬木会合</button><button id="slots">管理存档</button><button id="settings">文本生成设置</button></div></div></section><main inert>
+<header><div class="brand">冬木手记 <i>Fate/stay night</i></div><nav><button id="home">主菜单</button><button id="map">地图</button><button id="diary">日记</button><button id="backlog">回想</button></nav></header>
+<img id="portrait" alt="">
+<section id="scene"><small id="chapter"></small><h1 id="place"></h1></section>
+<section id="desk"><div id="box"><div class="by"><b id="speaker"></b><span id="count"></span></div><p id="line" aria-live="polite"></p></div>
+<section id="lead" aria-label="当前线索"><span id="leadText"></span> <button type="button" id="ideaA"></button> <button type="button" id="ideaB"></button></section><form id="entry"><label class="sr" for="command">士郎的行动或台词</label><input id="command" maxlength="500" required autocomplete="off" placeholder="写下想说的话，或接下来的行动…"><button id="send">发送 ↗</button></form>
+<div class="foot"><span id="hint"></span><button id="next">继续阅读 ▸</button><button id="restart" hidden>重新开始</button><label id="modelLabel" hidden><input type="checkbox" id="ai"> AI 导演与对白</label></div><span id="error" role="status"></span>
+</section>
+
+</main><dialog id="panel"><div class="panelhead"><h2 id="title"></h2><button id="close" aria-label="关闭">关闭 ×</button></div><div id="content"></div></dialog><script src="events.js"></script><script src="game.js"></script><script src="chapter.js"></script><script src="world_events.js"></script><script src="scene_people.js"></script><script src="world_clock.js"></script><script src="school_story.js"></script><script src="vn.js"></script><script src="menu.js"></script></html>

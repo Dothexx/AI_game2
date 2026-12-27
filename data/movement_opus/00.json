@@ -1,0 +1,931 @@
+{
+  "chain": 0,
+  "split": "train",
+  "model": "claude-opus-5-5",
+  "player": "我和 Saber 一起去学校门口见凛。",
+  "rows": [
+    {
+      "who": "旁白",
+      "text": "士郎与 Saber 离开仓库，Saber 走在前侧避开 Lancer 的视线，两人一路穿过夜色，抵达学校门口。",
+      "turn": 0,
+      "before": {
+        "tick": 3,
+        "people": {
+          "shirou": {
+            "place": "warehouse",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "warehouse",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "warehouse",
+        "present": [
+          "shirou",
+          "saber"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "after": {
+        "tick": 4,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "people": {
+        "shirou": {
+          "place": "school_gate"
+        },
+        "saber": {
+          "place": "school_gate"
+        }
+      },
+      "reason": "旁白明确写士郎与 Saber 离开仓库并抵达学校门口"
+    },
+    {
+      "who": "saber",
+      "text": "Saber 在门前停步，低声说明门柱附近残留着魔力，有人在这里停留过。",
+      "turn": 0,
+      "before": {
+        "tick": 4,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "after": {
+        "tick": 5,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "people": {},
+      "reason": "Saber 在门前停步查看魔力残留，没有新的位置变化"
+    },
+    {
+      "who": "旁白",
+      "text": "凛转身，看见士郎身后的 Saber，手立刻按进放宝石的口袋。",
+      "turn": 0,
+      "before": {
+        "tick": 5,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "after": {
+        "tick": 6,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "people": {},
+      "reason": "凛本就在学校门口，转身看见两人，无人移动"
+    },
+    {
+      "who": "rin",
+      "text": "凛盯着 Saber，追问士郎是在什么时候、怎样把她召唤出来的。",
+      "turn": 0,
+      "before": {
+        "tick": 6,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "after": {
+        "tick": 7,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "people": {},
+      "reason": "凛只是追问召唤经过，无位置变化"
+    },
+    {
+      "who": "saber",
+      "text": "Saber 侧身挡在士郎前面，要求凛先说明她来学校门口的目的。",
+      "turn": 0,
+      "before": {
+        "tick": 7,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "after": {
+        "tick": 8,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "people": {},
+      "reason": "Saber 侧身挡在士郎前面，仍在原地，无位置变化"
+    },
+    {
+      "who": "rin",
+      "text": "凛承认她在查学校里的魔力痕迹，并说昨夜看到的蓝衣从者与士郎家门上的枪孔对得上。",
+      "turn": 0,
+      "before": {
+        "tick": 8,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "after": {
+        "tick": 9,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "people": {},
+      "reason": "凛提到学校内部和士郎家，属于谈论，不算移动"
+    },
+    {
+      "who": "旁白",
+      "text": "凛向士郎伸出手，要他亮出手背，确认令咒。Saber 同时低声说不要给她看。",
+      "turn": 0,
+      "before": {
+        "tick": 9,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "after": {
+        "tick": 10,
+        "people": {
+          "shirou": {
+            "place": "school_gate",
+            "status": "观察",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "轻伤",
+            "energy": "一般"
+          },
+          "saber": {
+            "place": "school_gate",
+            "status": "交谈",
+            "motive": "守护",
+            "emotion": "警惕",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "lancer": {
+            "place": "night_town",
+            "status": "观察",
+            "motive": "试探",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          },
+          "rin": {
+            "place": "school_gate",
+            "status": "调查",
+            "motive": "调查",
+            "emotion": "焦虑",
+            "health": "正常",
+            "energy": "一般"
+          },
+          "kotomine": {
+            "place": "church",
+            "status": "待命",
+            "motive": "等待",
+            "emotion": "平静",
+            "health": "正常",
+            "energy": "充沛"
+          }
+        },
+        "place": "school_gate",
+        "present": [
+          "shirou",
+          "saber",
+          "rin"
+        ],
+        "chapter": 1,
+        "trust": {
+          "saber": 2
+        },
+        "clues": [
+          "院门上的三个枪孔"
+        ],
+        "rescued": [],
+        "contract": null,
+        "ended": false,
+        "events": []
+      },
+      "people": {},
+      "reason": "凛伸手要求查看令咒，Saber 低声劝阻，无人移动"
+    }
+  ]
+}

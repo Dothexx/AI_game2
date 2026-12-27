@@ -1,0 +1,21 @@
+{
+  "func_weight": 38.68604651162791,
+  "aliases": "place names included",
+  "test": {
+    "correct_moves": 12,
+    "moves": 15,
+    "false_moves": 13,
+    "stay": 205,
+    "all_correct": 4,
+    "turns": 8
+  },
+  "probes": {
+    "correct_moves": 0,
+    "moves": 3,
+    "false_moves": 0,
+    "stay": 17,
+    "all_correct": 2,
+    "turns": 4
+  },
+  "notes": "Held-out chain fate_turns:0. Checkpoint chosen by add-F1. Probe sentences move people to the wrong place, so they count as missed moves rather than false moves."
+}

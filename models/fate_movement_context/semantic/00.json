@@ -1,0 +1,44 @@
+{
+  "model": "claude-sonnet-5-5",
+  "beats": [
+    {
+      "text": "Saber在仓库门口擦拭剑柄，说今晚要去教会问清楚圣杯的事。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "一个送货的老伯推着车经过，随口提起河岸那边昨夜起了大雾。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "她没理会雾的事，半小时后已经站在教会的长椅之间。",
+      "moves": [
+        {
+          "who": "saber",
+          "to": "church",
+          "evidence": "半小时后已经站在教会的长椅之间"
+        }
+      ],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "church",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    }
+  ]
+}

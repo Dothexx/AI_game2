@@ -1,0 +1,834 @@
+{
+ "source": "D:\\AI_game\\src\\data\\fate",
+ "blocks": [
+  {
+   "id": "fixed:summon",
+   "family": "fixed_event",
+   "text": "先问她是谁",
+   "requires": {
+    "world.chapter": [
+     ">=",
+     1
+    ],
+    "world.place": [
+     "in",
+     [
+      "warehouse"
+     ]
+    ],
+    "world.present": [
+     "has_all",
+     [
+      "shirou",
+      "saber"
+     ]
+    ]
+   },
+   "effects": {},
+   "motive": 3,
+   "tension": 0.8,
+   "cooldown": 999,
+   "ends": false,
+   "source": "fixed-events.ts",
+   "payload": {
+    "title": "召唤之夜",
+    "must": "两人从互不知名开始。士郎报出名字，说清红痕不是自己有意召唤的。士郎问她身份时，她直接答出职阶 Saber，保留真名。固定收尾确认契约。完成之前她不称他为御主。",
+    "deadline": null,
+    "approachAt": 0
+   }
+  },
+  {
+   "id": "fixed:first_contact",
+   "family": "fixed_event",
+   "text": "去查门上三个枪孔的来路",
+   "requires": {
+    "world.chapter": [
+     ">=",
+     1
+    ],
+    "world.place": [
+     "in",
+     [
+      "warehouse",
+      "shirou_house"
+     ]
+    ],
+    "world.present": [
+     "has_all",
+     [
+      "saber",
+      "lancer"
+     ]
+    ]
+   },
+   "effects": {},
+   "motive": 3,
+   "tension": 0.8,
+   "cooldown": 999,
+   "ends": false,
+   "source": "fixed-events.ts",
+   "payload": {
+    "title": "最初的敌手",
+    "must": "这是开场那一枪之后的下一次见面，持枪的人必须自己回来，凛、弓兵和伊莉雅都不能代替他。士郎要开口问他为什么还来。他可以承认是回来试剑，被追问为什么还来时就岔开，不说听谁的。他要看的是土藏里那条用旧布裹着的长东西，但那布从来没有解开过，他也没见过里面是什么；不要凭空多出一把已经出鞘的剑，也不要说他砍断过它。他若不答，士郎把这句问话留着，先照顾受伤的人。不能以误会收场。",
+    "deadline": null,
+    "approachAt": null
+   }
+  },
+  {
+   "id": "fixed:grail_cost",
+   "family": "fixed_event",
+   "text": "去言峰教会见神父",
+   "requires": {
+    "world.chapter": [
+     ">=",
+     2
+    ],
+    "world.place": [
+     "in",
+     [
+      "church"
+     ]
+    ],
+    "world.present": [
+     "has_all",
+     [
+      "shirou",
+      "saber",
+      "kotomine",
+      "rin"
+     ]
+    ]
+   },
+   "effects": {},
+   "motive": 3,
+   "tension": 0.8,
+   "cooldown": 999,
+   "ends": false,
+   "source": "fixed-events.ts",
+   "payload": {
+    "title": "圣杯的代价",
+    "must": "凛带士郎上坡。若这是第一次见面，她先报自己的名字。召唤已经立约，教会里言峰只问要不要以御主身份在册子上登记。签或退都不解除契约，退不等于拒绝圣杯，签也不等于追求圣杯。言峰承认这场战争有代价，但拒绝现在说圣杯怎么实现愿望，也不提十年前的火。问题留下，不替玩家签，也不替玩家退。",
+    "deadline": null,
+    "approachAt": null
+   }
+  },
+  {
+   "id": "fixed:three_split",
+   "family": "fixed_event",
+   "text": "先顾停电、失联或护送",
+   "requires": {
+    "world.chapter": [
+     ">=",
+     3
+    ],
+    "world.place": [
+     "in",
+     [
+      "night_town"
+     ]
+    ],
+    "world.present": [
+     "has_all",
+     [
+      "saber"
+     ]
+    ]
+   },
+   "effects": {},
+   "motive": 3,
+   "tension": 0.8,
+   "cooldown": 999,
+   "ends": false,
+   "source": "fixed-events.ts",
+   "payload": {
+    "title": "三条裂痕",
+    "must": "三件事同时摆上台面：凛在查停电；樱迟迟没报平安，若樱在场则她已回来，但街上还有人失联；Saber 问这一趟护送谁。册子的事已经过去，不要再问签不签。给玩家分头行动的选项，不替玩家做决定。",
+    "deadline": null,
+    "approachAt": null
+   }
+  },
+  {
+   "id": "fixed:grail_manifest",
+   "family": "fixed_event",
+   "text": "去柳洞寺地下大空洞",
+   "requires": {
+    "world.chapter": [
+     ">=",
+     4
+    ],
+    "world.place": [
+     "in",
+     [
+      "cavern",
+      "church"
+     ]
+    ],
+    "world.present": [
+     "has_all",
+     [
+      "shirou",
+      "saber"
+     ]
+    ]
+   },
+   "effects": {},
+   "motive": 3,
+   "tension": 0.8,
+   "cooldown": 999,
+   "ends": false,
+   "source": "fixed-events.ts",
+   "payload": {
+    "title": "圣杯显现",
+    "must": "圣杯在大空洞显现，或在本作改编的教会仪式中被引流现形。讲清地脉为何往这里收拢，并揭示圣杯内里已被污染，十年前的大火就是它溢出来的东西。完成之前十二条结局不结算。这一拍不要让角色替玩家许愿或拒绝，收尾里也不向玩家提问。",
+    "deadline": null,
+    "approachAt": null
+   }
+  },
+  {
+   "id": "interlude:rin_pact",
+   "family": "interlude",
+   "text": "这个承诺，要现在就去告诉她吗？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "shirou_house"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     3
+    ],
+    "world.present": [
+     "has",
+     "rin"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "rin",
+    "place": "shirou_house",
+    "choice": "问凛：战后能让Saber留下吗？",
+    "reply": "这笔账我已经算过了。她若愿意留下，我战后供魔。负担不小，但我付得起，前提是她自己想留。",
+    "after": "承诺就这样落在桌面上，和那几张算式压在一起。能不能留下，最后不由许诺的人决定，而要看 Saber 自己怎么选。"
+   }
+  },
+  {
+   "id": "interlude:latch",
+   "family": "interlude",
+   "text": "门外响了两下。开门前，你想先问她什么？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "warehouse"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "saber"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "saber",
+    "place": "warehouse",
+    "choice": "一起修好仓库门闩",
+    "reply": "你去拿钉子的时候，这扇门交给我。",
+    "after": "你锉平槽口，门闩这一次滑到底了。她隔着木板轻轻敲了两下，等你从里面开门。"
+   }
+  },
+  {
+   "id": "interlude:sidestep",
+   "family": "interlude",
+   "text": "下次换她先动，你打算站在哪儿？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "warehouse"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "saber"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "saber",
+    "place": "warehouse",
+    "choice": "趁回身空隙，从侧面踏进去",
+    "reply": "时机对了。可你落脚太重，我听得见。",
+    "after": "你踩着新脚印再走一遍，这次没出声。"
+   }
+  },
+  {
+   "id": "interlude:measure",
+   "family": "interlude",
+   "text": "她问你昨晚是不是在等她，现在你会怎么回答她？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "warehouse"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "saber"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "saber",
+    "place": "warehouse",
+    "choice": "请她看昨夜的练习痕迹",
+    "reply": "昨晚你在这里回头了。是在等我吗？",
+    "after": "下一遍谁都没喊开始。你听见另一双鞋跟上来，第一次没有回头。"
+   }
+  },
+  {
+   "id": "interlude:rice",
+   "family": "interlude",
+   "text": "明早多做的那份饭，你想往里面放点什么？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "shirou_house"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     1
+    ],
+    "world.present": [
+     "has",
+     "sakura"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "sakura",
+    "place": "shirou_house",
+    "choice": "和樱一起洗便当盒",
+    "reply": "前辈，总用胶带贴的话，明天汤汁还是会流出来的。",
+    "after": "沥水架上，两只盒子倒扣着。你写了张「明早多做一份饭」的纸条，贴在米柜上。"
+   }
+  },
+  {
+   "id": "interlude:teacup",
+   "family": "interlude",
+   "text": "她又看了一眼锅里的饭。换班前，你要不要给她盛一碗？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "shirou_house"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "saber"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "saber",
+    "place": "shirou_house",
+    "choice": "给值夜的人留杯茶",
+    "reply": "原来坐在这里，能同时听见水开和院门响。",
+    "after": "下一壶水响的时候换班。灶上还温着一锅饭，她看了一眼，又看了一眼，你决定假装没发现。"
+   }
+  },
+  {
+   "id": "interlude:guest",
+   "family": "interlude",
+   "text": "凛还蹲在门口系鞋带，你追到玄关，想对她说些什么？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "shirou_house"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "rin"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "rin",
+    "place": "shirou_house",
+    "choice": "给留下来的人添一副碗筷",
+    "reply": "先说好，我不吃第二碗。……你那是什么表情，收起来。",
+    "after": "她洗完碗，把自己那份钱压在了盐罐下面。你攥着钱追到玄关，她已经蹲在门口系鞋带。"
+   }
+  },
+  {
+   "id": "interlude:chalk",
+   "family": "interlude",
+   "text": "收下她写在值日表上的那声道谢，你想怎么回应凛？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "school_gate"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "rin"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "rin",
+    "place": "school_gate",
+    "choice": "帮凛找掉在校门口的东西",
+    "reply": "捡起来可别笑。我还以为丢的是宝石。",
+    "after": "她接过扣子，顺手把树枝也从你手里拿走，用值日表的一角包好扣子，又在纸边用工整的小字补了一句道谢。"
+   }
+  },
+  {
+   "id": "interlude:bow",
+   "family": "interlude",
+   "text": "樱回头看那块木牌时你没有问，此刻你想对她说些什么？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "school_gate"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     1
+    ],
+    "world.present": [
+     "has",
+     "sakura"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "sakura",
+    "place": "school_gate",
+    "choice": "在弓道场陪她收完最后一组箭",
+    "reply": "前辈，靶那边我来收就好。你手上还有木屑呢。",
+    "after": "走出道场时她回头看了一眼那块写着段位的木牌。你没有问，她也没有说。"
+   }
+  },
+  {
+   "id": "interlude:hinge",
+   "family": "interlude",
+   "text": "弓兵不解释垫片是从哪来的，你想对他说些什么？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "school_gate"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "archer"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "archer",
+    "place": "school_gate",
+    "choice": "请弓兵扶住松脱的校门",
+    "reply": "腾出来的手是给你拧螺帽的。别光顾着看我。",
+    "after": "你在工具袋上拍了拍，示意已经收工。弓兵把手套上蹭的机油擦在自己的袖口，没有解释垫片是从哪来的。"
+   }
+  },
+  {
+   "id": "interlude:street",
+   "family": "interlude",
+   "text": "她一直看着那些亮灯的厨房。你想告诉她，家里这时候是什么样子？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "night_town"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "saber"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "saber",
+    "place": "night_town",
+    "choice": "陪她等最后一班电车",
+    "reply": "这里的人听见铃声就肯停下，哪怕还不知道来的是什么。",
+    "after": "最后一扇窗过去，她的手才放下。一路走到路口，她开始留意那些亮着灯的厨房。"
+   }
+  },
+  {
+   "id": "interlude:receipt",
+   "family": "interlude",
+   "text": "看着那些要逐户敲开的门，你想先和凛商量些什么？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "night_town"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "rin"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "rin",
+    "place": "night_town",
+    "choice": "和凛核对街角的停电时间",
+    "reply": "别盯着停下的钟。看最后一个买热牛奶的人是几点结的账。",
+    "after": "原先像一道题的路线图上，第一次有了需要逐户敲开的门。"
+   }
+  },
+  {
+   "id": "interlude:frost",
+   "family": "interlude",
+   "text": "脚印并排通向城堡。看见尖顶时，你想问身边的女孩什么？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "forest"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "illya"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "illya",
+    "place": "forest",
+    "choice": "和伊莉雅辨认林间脚印",
+    "reply": "猜猜哪串是去的？猜错了，你得陪我再走一次。",
+    "after": "回去的路上她走在你旁边。这次霜上留下了两串并排的脚印，一直通到能看见城堡尖顶的地方。"
+   }
+  },
+  {
+   "id": "interlude:wax",
+   "family": "interlude",
+   "text": "老人已经坐下了。临走前，你还想向神父问哪件事？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "church"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "kotomine"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "kotomine",
+    "place": "church",
+    "choice": "留下来清理长椅上的蜡",
+    "reply": "再急一点，木头上就会留下一道比蜡更难擦的印子。",
+    "after": "你离开时回头看了一眼。原本坐在最后一排的老人已经换到了这张椅子上。"
+   }
+  },
+  {
+   "id": "interlude:coin",
+   "family": "interlude",
+   "text": "他把那个问题收了回去，你会怎样回答台阶上的金发男人？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "church"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     3
+    ],
+    "world.present": [
+     "has",
+     "gilgamesh"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "gilgamesh",
+    "place": "church",
+    "choice": "捡起台阶上的旧硬币",
+    "reply": "你倒是说说，这样一枚东西，值得弯几次腰？",
+    "after": "男人还站在台阶上。等孩子跑远，他忽然笑了一声，把刚才的问题收了回去。"
+   }
+  },
+  {
+   "id": "interlude:spear",
+   "family": "interlude",
+   "text": "持枪的人靠在电线杆旁，没有动手。要不要问他为什么还不走？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "night_town"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "lancer"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "lancer",
+    "place": "night_town",
+    "choice": "追上路灯下的持枪人",
+    "reply": "急什么。今晚我不想打，只想看看你。",
+    "after": "他没有走，也没有再动枪。你这才发现，手心里全是汗。"
+   }
+  },
+  {
+   "id": "interlude:gate",
+   "family": "interlude",
+   "text": "骑兵又站回了楼顶的栏杆外。要不要守在校门口等她下来？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "school_gate"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "rider"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "rider",
+    "place": "school_gate",
+    "choice": "抬头看学园的楼顶",
+    "reply": "这里不是你该来的地方。请回去吧。",
+    "after": "樱从弓道场出来，朝你挥手。校门口只剩你们两个。"
+   }
+  },
+  {
+   "id": "interlude:giant",
+   "family": "interlude",
+   "text": "薄霜上有一串巨大的脚印，一直通向城堡。要不要问那个巨人是谁？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "forest"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "berserker"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "berserker",
+    "place": "forest",
+    "choice": "走进森林深处",
+    "reply": "……伊莉雅。",
+    "after": "你退回林间小路，薄霜上有一串巨大的脚印通向城堡。狂战士始终没有低头，背后那道视线一直没有移开。"
+   }
+  },
+  {
+   "id": "interlude:echo",
+   "family": "interlude",
+   "text": "前面的台阶没有回声。你要试探下一步，还是和她约好回去的路？",
+   "requires": {
+    "world.place": [
+     "in",
+     [
+      "cavern"
+     ]
+    ],
+    "world.chapter": [
+     "==",
+     2
+    ],
+    "world.present": [
+     "has",
+     "saber"
+    ]
+   },
+   "effects": {},
+   "motive": 1,
+   "tension": 0.35,
+   "cooldown": 99,
+   "ends": false,
+   "source": "interludes.ts",
+   "payload": {
+    "companion": "saber",
+    "place": "cavern",
+    "choice": "跟她试一次洞里的回声",
+    "reply": "先别走远。你在这里叫我一次。",
+    "after": "你在交叉口系上一段布条。往下的石阶还连着一层，那里连回声都传不回来。你们在最后一级台阶前停下，谁也没有先迈步。"
+   }
+  }
+ ]
+}

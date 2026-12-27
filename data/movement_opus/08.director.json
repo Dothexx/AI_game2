@@ -1,0 +1,102 @@
+{
+  "player": "我只是问去教会的路怎么走，现在不离开仓库。",
+  "initial": {
+    "tick": 3,
+    "people": {
+      "shirou": {
+        "place": "warehouse",
+        "status": "观察",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "轻伤",
+        "energy": "一般"
+      },
+      "saber": {
+        "place": "warehouse",
+        "status": "交谈",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "lancer": {
+        "place": "night_town",
+        "status": "观察",
+        "motive": "试探",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      },
+      "rin": {
+        "place": "school_gate",
+        "status": "调查",
+        "motive": "调查",
+        "emotion": "焦虑",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "kotomine": {
+        "place": "church",
+        "status": "待命",
+        "motive": "等待",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      }
+    },
+    "place": "warehouse",
+    "present": [
+      "shirou",
+      "saber"
+    ],
+    "chapter": 1,
+    "trust": {
+      "saber": 2
+    },
+    "clues": [
+      "院门上的三个枪孔"
+    ],
+    "rescued": [],
+    "contract": null,
+    "ended": false,
+    "events": []
+  },
+  "beats": [
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "士郎问起去教会的路，脚步仍停在仓库里。Saber 收回望向院门的视线，转身面对他。",
+      "people": {
+        "shirou": {
+          "place": "warehouse",
+          "status": "交谈"
+        }
+      }
+    },
+    {
+      "kind": "dialogue",
+      "who": "saber",
+      "text": "Saber 说教会是圣杯战争监督者的所在，她只从圣杯的知识里得知它在城中高处，具体路线要靠本地人。"
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "士郎回想路线：先到商店街，再沿河岸走。Saber 听着，同时留意院外，觉得夜色里有一道目光一直没有移开。"
+    },
+    {
+      "kind": "dialogue",
+      "who": "saber",
+      "text": "Saber 压低声音，说刚才那名枪兵未必真的离开了，这条路必经街头，带伤的士郎走出去就是现成的靶子。"
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "她看了一眼士郎受伤的手臂，又看向他的右手背。召唤的契约还没有确认，她不打算让他独自踏出仓库。"
+    },
+    {
+      "kind": "decision",
+      "who": "saber",
+      "text": "Saber 向士郎伸出手，要他把右手背亮出来，让她确认令咒是否真的已经在那里。"
+    }
+  ]
+}

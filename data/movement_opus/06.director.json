@@ -1,0 +1,131 @@
+{
+  "player": "我先去学校门口，Saber 帮我看住仓库，不必跟来。",
+  "initial": {
+    "tick": 3,
+    "people": {
+      "shirou": {
+        "place": "warehouse",
+        "status": "观察",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "轻伤",
+        "energy": "一般"
+      },
+      "saber": {
+        "place": "warehouse",
+        "status": "交谈",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "lancer": {
+        "place": "night_town",
+        "status": "观察",
+        "motive": "试探",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      },
+      "rin": {
+        "place": "school_gate",
+        "status": "调查",
+        "motive": "调查",
+        "emotion": "焦虑",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "kotomine": {
+        "place": "church",
+        "status": "待命",
+        "motive": "等待",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      }
+    },
+    "place": "warehouse",
+    "present": [
+      "shirou",
+      "saber"
+    ],
+    "chapter": 1,
+    "trust": {
+      "saber": 2
+    },
+    "clues": [
+      "院门上的三个枪孔"
+    ],
+    "rescued": [],
+    "contract": null,
+    "ended": false,
+    "events": []
+  },
+  "beats": [
+    {
+      "kind": "dialogue",
+      "who": "saber",
+      "text": "Saber听完士郎的安排，答应留在仓库守住入口，并提醒他院外的Lancer可能还在附近。",
+      "people": {
+        "saber": {
+          "place": "warehouse",
+          "status": "观察",
+          "affinityDelta": 1
+        }
+      }
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "士郎绕开院门的枪孔，沿夜路离开卫宫宅，一路赶到学校门口。",
+      "people": {
+        "shirou": {
+          "place": "school_gate",
+          "status": "行动"
+        }
+      }
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "校门口的路灯下，远坂凛正蹲在地面痕迹旁，听到脚步声猛地回头，认出了来人。",
+      "people": {
+        "shirou": {
+          "place": "school_gate",
+          "status": "观察"
+        },
+        "rin": {
+          "place": "school_gate",
+          "status": "观察",
+          "motive": "调查",
+          "emotion": "警惕"
+        }
+      }
+    },
+    {
+      "kind": "dialogue",
+      "who": "rin",
+      "text": "凛压低声音质问士郎为什么深夜出现在这里，并说这里残留着刚被使用过的魔力痕迹。",
+      "people": {
+        "rin": {
+          "place": "school_gate",
+          "status": "交谈",
+          "emotion": "警惕"
+        }
+      }
+    },
+    {
+      "kind": "decision",
+      "who": "rin",
+      "text": "凛盯着士郎的右手，伸手到他面前：“把手给我看。你身上到底带着什么，现在就让我确认。”",
+      "people": {
+        "rin": {
+          "place": "school_gate",
+          "status": "交谈",
+          "motive": "试探",
+          "emotion": "警惕"
+        }
+      }
+    }
+  ]
+}

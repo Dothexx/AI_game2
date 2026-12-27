@@ -1,0 +1,102 @@
+{
+  "margin": 3.0,
+  "hold": {
+    "correct": 345,
+    "false": 1,
+    "missed": 33,
+    "stay": 335,
+    "precision": 0.9971098265895953,
+    "recall": 0.9126984126984127
+  },
+  "fate_test": {
+    "correct": 3,
+    "false": 0,
+    "missed": 12,
+    "stay": 205,
+    "precision": 1.0,
+    "recall": 0.2
+  },
+  "opus": {
+    "correct": 5,
+    "false": 4,
+    "missed": 18,
+    "stay": 287,
+    "precision": 0.5555555555555556,
+    "recall": 0.21739130434782608
+  },
+  "probes": [
+    {
+      "id": "1",
+      "ok": false,
+      "got": {
+        "shirou": "warehouse",
+        "saber": "church",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "id": "2",
+      "ok": true,
+      "got": {
+        "shirou": "church",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "id": "3",
+      "ok": true,
+      "got": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "id": "4",
+      "ok": true,
+      "got": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "id": "5",
+      "ok": false,
+      "got": {
+        "shirou": "school_gate",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    }
+  ],
+  "church": {
+    "correct": 0,
+    "false": 0,
+    "missed": 4,
+    "stay": 81,
+    "precision": 0.0,
+    "recall": 0.0,
+    "exact_people": false
+  },
+  "v6_regression": {
+    "correct": 708,
+    "false": 8,
+    "missed": 81,
+    "stay": 977,
+    "precision": 0.9888268156424581,
+    "recall": 0.8973384030418251
+  },
+  "pass": false
+}

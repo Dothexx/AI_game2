@@ -1,0 +1,44 @@
+{
+  "model": "claude-sonnet-5-5",
+  "beats": [
+    {
+      "text": "凛挂断电话，决定亲自去教会一趟，有些话当面说更清楚。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "校门口卖章鱼烧的摊主喊住她，说森林方向有奇怪的光。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "绕开那条通往森林的小路，到教会时天刚擦黑。",
+      "moves": [
+        {
+          "who": "rin",
+          "to": "church",
+          "evidence": "到教会时天刚擦黑"
+        }
+      ],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "church",
+        "kotomine": "church"
+      }
+    }
+  ]
+}

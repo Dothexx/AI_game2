@@ -1,0 +1,142 @@
+{
+  "player": "我带 Saber 赶到河岸，两人一起查看岸边。",
+  "initial": {
+    "tick": 3,
+    "people": {
+      "shirou": {
+        "place": "warehouse",
+        "status": "观察",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "轻伤",
+        "energy": "一般"
+      },
+      "saber": {
+        "place": "warehouse",
+        "status": "交谈",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "lancer": {
+        "place": "night_town",
+        "status": "观察",
+        "motive": "试探",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      },
+      "rin": {
+        "place": "school_gate",
+        "status": "调查",
+        "motive": "调查",
+        "emotion": "焦虑",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "kotomine": {
+        "place": "church",
+        "status": "待命",
+        "motive": "等待",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      }
+    },
+    "place": "warehouse",
+    "present": [
+      "shirou",
+      "saber"
+    ],
+    "chapter": 1,
+    "trust": {
+      "saber": 2
+    },
+    "clues": [
+      "院门上的三个枪孔"
+    ],
+    "rescued": [],
+    "contract": null,
+    "ended": false,
+    "events": []
+  },
+  "beats": [
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "士郎与 Saber 离开仓库，穿过夜里的冬木街头，一路赶到河岸。",
+      "people": {
+        "shirou": {
+          "place": "riverside",
+          "status": "行动"
+        },
+        "saber": {
+          "place": "riverside",
+          "status": "行动"
+        }
+      }
+    },
+    {
+      "kind": "dialogue",
+      "who": "saber",
+      "text": "Saber 在河风里察觉到尚未散尽的魔力，判断痕迹沿着岸边向下游延伸。",
+      "people": {
+        "saber": {
+          "place": "riverside",
+          "status": "观察",
+          "motive": "调查",
+          "emotion": "警惕"
+        }
+      }
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "士郎蹲在湿泥旁，摸到半截被水泡过的金属碎片，边缘有一道细长的刺痕。",
+      "people": {
+        "shirou": {
+          "place": "riverside",
+          "status": "观察",
+          "motive": "调查"
+        }
+      }
+    },
+    {
+      "kind": "dialogue",
+      "who": "saber",
+      "text": "Saber 看过碎片后指出，刺痕的魔力与院门上的三个枪孔同源，对方不久前在这里停留过。"
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "桥墩的阴影里传来脚步声。Lancer 一路跟踪而来，此刻现身岸边，长枪斜扛在肩上。",
+      "people": {
+        "lancer": {
+          "place": "riverside",
+          "status": "行动"
+        },
+        "saber": {
+          "place": "riverside",
+          "status": "待命"
+        }
+      }
+    },
+    {
+      "kind": "dialogue",
+      "who": "lancer",
+      "text": "Lancer 盯着士郎手里的碎片，说那东西不该落在你们手上。",
+      "people": {
+        "lancer": {
+          "place": "riverside",
+          "status": "交谈"
+        }
+      }
+    },
+    {
+      "kind": "decision",
+      "who": "旁白",
+      "text": "Lancer 向士郎伸出手，要他交出碎片。Saber 的手按上剑柄，半步挡在士郎身前，两人的视线都落在士郎握着碎片的手上。"
+    }
+  ]
+}

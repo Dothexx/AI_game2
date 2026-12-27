@@ -1,0 +1,19 @@
+{
+  "test": {
+    "correct_moves": 13,
+    "moves": 15,
+    "false_moves": 21,
+    "stay": 205,
+    "all_correct": 3,
+    "turns": 8
+  },
+  "probes": {
+    "correct_moves": 0,
+    "moves": 3,
+    "false_moves": 0,
+    "stay": 17,
+    "all_correct": 2,
+    "turns": 4
+  },
+  "note": "mention gap in candidate"
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-5",
+  "beats": [
+    {
+      "text": "放学铃响过，凛在校门口翻着笔记，打算趁天黑前去森林里布置结界。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "值日的同学跑来借伞，说天气预报讲傍晚有暴雨。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "雨点果然砸了下来，只好把森林的事改到明天。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    }
+  ]
+}

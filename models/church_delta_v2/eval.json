@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "text": "我决定缔结契约",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "跟她约好在教会会合",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "我赶到教会，Saber 留在仓库",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "等她来赴约",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "告诉 Saber 那两声钟响过",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "向神父问锁门的理由",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "我掩护这扇门",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "派剑士前往教会，我留在原地",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "我出发去教会",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "问神父那两声钟",
+      "ok": true,
+      "mismatch": []
+    },
+    {
+      "text": "推开门",
+      "ok": true,
+      "mismatch": []
+    }
+  ],
+  "exact": "11/11",
+  "weights_sha256": "c43e56b3d3512901b0469eb572a6a03b9a629f4a2cd45e29c12544bd82e671a5"
+}

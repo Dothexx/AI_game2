@@ -1,0 +1,213 @@
+{
+  "model": "claude-opus-5-5",
+  "scenes": [
+    {
+      "label": {
+        "actor": "saber",
+        "intent": "church",
+        "outcome": "arrived",
+        "final_location": {
+          "saber": "church",
+          "rin": "school_gate"
+        }
+      },
+      "beats": [
+        {
+          "text": "Saber在仓库门口擦拭剑柄，说今晚要去教会问清楚圣杯的事。",
+          "changes": {}
+        },
+        {
+          "text": "一个送货的老伯推着车经过，随口提起河岸那边昨夜起了大雾。",
+          "changes": {}
+        },
+        {
+          "text": "她没理会雾的事，半小时后已经站在教会的长椅之间。",
+          "changes": {
+            "saber": "church"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "actor": "rin",
+        "intent": "forest",
+        "outcome": "postponed",
+        "final_location": {
+          "saber": "warehouse",
+          "rin": "school_gate"
+        }
+      },
+      "beats": [
+        {
+          "text": "放学铃响过，凛在校门口翻着笔记，打算趁天黑前去森林里布置结界。",
+          "changes": {}
+        },
+        {
+          "text": "值日的同学跑来借伞，说天气预报讲傍晚有暴雨。",
+          "changes": {}
+        },
+        {
+          "text": "雨点果然砸了下来，只好把森林的事改到明天。",
+          "changes": {}
+        }
+      ]
+    },
+    {
+      "label": {
+        "actor": "saber",
+        "intent": "riverside",
+        "outcome": "cancelled",
+        "final_location": {
+          "saber": "warehouse",
+          "rin": "school_gate"
+        }
+      },
+      "beats": [
+        {
+          "text": "「去河岸看看。」Saber收起地图，语气不容商量。",
+          "changes": {}
+        },
+        {
+          "text": "仓库的铁门被风吹得哐当作响，远处教会的钟敲了七下。",
+          "changes": {}
+        },
+        {
+          "text": "刚迈出两步，她又折回来坐下，觉得那地方根本没有值得去的理由。",
+          "changes": {}
+        }
+      ]
+    },
+    {
+      "label": {
+        "actor": "rin",
+        "intent": "church",
+        "outcome": "arrived",
+        "final_location": {
+          "saber": "warehouse",
+          "rin": "church"
+        }
+      },
+      "beats": [
+        {
+          "text": "凛挂断电话，决定亲自去教会一趟，有些话当面说更清楚。",
+          "changes": {}
+        },
+        {
+          "text": "校门口卖章鱼烧的摊主喊住她，说森林方向有奇怪的光。",
+          "changes": {}
+        },
+        {
+          "text": "绕开那条通往森林的小路，到教会时天刚擦黑。",
+          "changes": {
+            "rin": "church"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "actor": "saber",
+        "intent": "forest",
+        "outcome": "arrived",
+        "final_location": {
+          "saber": "forest",
+          "rin": "school_gate"
+        }
+      },
+      "beats": [
+        {
+          "text": "Saber察觉到森林深处有魔力波动，准备连夜赶过去。",
+          "changes": {}
+        },
+        {
+          "text": "凛从校门口打来电话，劝她先去河岸会合再说。",
+          "changes": {}
+        },
+        {
+          "text": "挂断凛的电话后，还是朝森林奔去，天亮前已穿过林边那排老橡树。",
+          "changes": {
+            "saber": "forest"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "actor": "rin",
+        "intent": "riverside",
+        "outcome": "postponed",
+        "final_location": {
+          "saber": "warehouse",
+          "rin": "school_gate"
+        }
+      },
+      "beats": [
+        {
+          "text": "凛盘算着周末去河岸找一块适合储存魔力的石头。",
+          "changes": {}
+        },
+        {
+          "text": "一只黑猫蹲在校门的石柱上，盯着她看了很久。",
+          "changes": {}
+        },
+        {
+          "text": "到了周末，她却以作业太多为由，把计划又往后推了一周。",
+          "changes": {}
+        }
+      ]
+    },
+    {
+      "label": {
+        "actor": "rin",
+        "intent": "riverside",
+        "outcome": "arrived",
+        "final_location": {
+          "saber": "warehouse",
+          "rin": "riverside"
+        }
+      },
+      "beats": [
+        {
+          "text": "「河岸那边今晚有动静，我得去盯着。」凛对着空气自言自语。",
+          "changes": {}
+        },
+        {
+          "text": "一个神父模样的男人路过，说教会今晚有弥撒，问她要不要来。",
+          "changes": {}
+        },
+        {
+          "text": "婉拒之后，沿着堤坝一路小跑，十分钟就到了河边。",
+          "changes": {
+            "rin": "riverside"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "actor": "saber",
+        "intent": "church",
+        "outcome": "cancelled",
+        "final_location": {
+          "saber": "warehouse",
+          "rin": "school_gate"
+        }
+      },
+      "beats": [
+        {
+          "text": "Saber原本计划明早去教会，看看那里的结界有没有被人动过。",
+          "changes": {}
+        },
+        {
+          "text": "仓库外一个拾荒的老人嘟囔着，说森林里最近总有人走动。",
+          "changes": {}
+        },
+        {
+          "text": "第二天清早她摇了摇头，决定不去了，教会的事交给别人处理。",
+          "changes": {}
+        }
+      ]
+    }
+  ]
+}

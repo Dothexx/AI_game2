@@ -1,0 +1,156 @@
+{
+  "player": "我和 Saber 一起出发，到商店街后分头找线索。",
+  "initial": {
+    "tick": 3,
+    "people": {
+      "shirou": {
+        "place": "warehouse",
+        "status": "观察",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "轻伤",
+        "energy": "一般"
+      },
+      "saber": {
+        "place": "warehouse",
+        "status": "交谈",
+        "motive": "守护",
+        "emotion": "警惕",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "lancer": {
+        "place": "night_town",
+        "status": "观察",
+        "motive": "试探",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      },
+      "rin": {
+        "place": "school_gate",
+        "status": "调查",
+        "motive": "调查",
+        "emotion": "焦虑",
+        "health": "正常",
+        "energy": "一般"
+      },
+      "kotomine": {
+        "place": "church",
+        "status": "待命",
+        "motive": "等待",
+        "emotion": "平静",
+        "health": "正常",
+        "energy": "充沛"
+      }
+    },
+    "place": "warehouse",
+    "present": [
+      "shirou",
+      "saber"
+    ],
+    "chapter": 1,
+    "trust": {
+      "saber": 2
+    },
+    "clues": [
+      "院门上的三个枪孔"
+    ],
+    "rescued": [],
+    "contract": null,
+    "ended": false,
+    "events": []
+  },
+  "beats": [
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "士郎与 Saber 离开仓库，穿过院子。Saber 在门上的三个枪孔前停了一瞬，确认院外没有人，才跟上士郎。",
+      "people": {
+        "shirou": {
+          "place": "shirou_house",
+          "status": "行动"
+        },
+        "saber": {
+          "place": "shirou_house",
+          "status": "行动"
+        }
+      }
+    },
+    {
+      "kind": "dialogue",
+      "who": "saber",
+      "text": "Saber 说商店街人多，她会收敛气息跟在附近。她要求士郎遇到异常先出声，不要独自靠近。"
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "两人沿夜路走到商店街。多数店铺已拉下卷帘门，街灯下只剩零星行人。",
+      "people": {
+        "shirou": {
+          "place": "shopping_street",
+          "status": "行动"
+        },
+        "saber": {
+          "place": "shopping_street",
+          "status": "行动"
+        }
+      }
+    },
+    {
+      "kind": "dialogue",
+      "who": "saber",
+      "text": "Saber 提出分头行动：她查看街北的小巷，士郎查看南侧店面，各自找到线索后在街心喷泉会合。",
+      "people": {
+        "saber": {
+          "place": "shopping_street",
+          "status": "观察",
+          "motive": "调查"
+        }
+      }
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "士郎在一间店铺的卷帘门下发现一片刻着细小符文的碎石，边缘带着焦痕，像是从某个被破坏的魔术装置上掉落的。",
+      "people": {
+        "shirou": {
+          "place": "shopping_street",
+          "status": "观察",
+          "motive": "调查"
+        }
+      }
+    },
+    {
+      "kind": "action",
+      "who": "旁白",
+      "text": "士郎刚捡起碎石，背后的街灯下便出现蓝色的身影。Lancer 一直跟到了这里，士郎因他的突然出现而惊讶。",
+      "people": {
+        "lancer": {
+          "place": "shopping_street",
+          "status": "行动",
+          "motive": "试探",
+          "emotion": "平静"
+        },
+        "shirou": {
+          "place": "shopping_street",
+          "status": "观察",
+          "emotion": "惊讶"
+        }
+      }
+    },
+    {
+      "kind": "decision",
+      "who": "lancer",
+      "text": "Lancer 没有举枪，只朝士郎摊开一只手，要他把那片碎石交出来。街北的小巷里，Saber 的脚步声停了。",
+      "people": {
+        "lancer": {
+          "place": "shopping_street",
+          "status": "交谈",
+          "motive": "试探",
+          "emotion": "平静"
+        }
+      }
+    }
+  ]
+}

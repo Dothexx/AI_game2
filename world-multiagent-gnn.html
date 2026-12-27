@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把状态图放进世界 · 多人 · 环境 · GNN</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#15181c; --muted:#5f6673; --line:#e2e5ea; --panel:#f6f7f9;
+    --warm:#b05208; --cool:#1b5fbd;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#101215; --fg:#e8eaed; --muted:#9aa2ad; --line:#262a30; --panel:#181b1f;
+           --warm:#e09a5a; --cool:#7aa2f7; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Hiragino Sans GB",sans-serif;
+    font-size:15px; line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .doc{max-width:1120px;margin:0 auto;padding:56px 28px 80px}
+  h1{font-size:26px;line-height:1.35;font-weight:600;margin:0 0 14px;letter-spacing:.01em}
+  .lede{margin:0 0 14px;max-width:66ch;color:var(--muted)}
+  .lede b{color:var(--fg);font-weight:600}
+  .points{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+  .points li{font-size:13.5px;color:var(--muted);line-height:1.65}
+  .points b{display:block;color:var(--fg);font-weight:600;font-size:14px;margin-bottom:4px}
+  h2{font-size:15px;font-weight:600;margin:0 0 2px;letter-spacing:.02em}
+  .sub{margin:0;font-size:12px;color:var(--muted)}
+
+  .figure{margin:52px 0 0}
+  .fig-head{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:flex-start;justify-content:space-between;margin-bottom:20px}
+  .legend{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin:0;padding:0;font-size:12px;color:var(--muted);max-width:660px}
+  .legend li{display:flex;align-items:center;gap:7px;white-space:nowrap}
+  .sw{display:block;flex:none}
+  .sw line{stroke-width:2;stroke-linecap:round}
+  .s-warm{stroke:var(--warm)} .s-cool{stroke:var(--cool)} .s-mute{stroke:var(--muted)} .s-fg{stroke:var(--fg)}
+  .mk-warm{fill:var(--warm)} .mk-cool{fill:var(--cool)} .mk-mute{fill:var(--muted)}
+
+  figure{margin:0}
+  .stage svg{display:block;width:100%;height:auto}
+
+  .panel{fill:none;stroke-width:1.2}
+  .panel-mind{stroke:var(--muted);stroke-dasharray:5 6}
+  .panel-world{stroke:var(--fg);stroke-width:1.3}
+  .ptitle{font-size:12px;fill:var(--muted);letter-spacing:.14em;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
+
+  .e{fill:none;stroke-width:2;stroke-linecap:round}
+  .e-warm{stroke:var(--warm)} .e-cool{stroke:var(--cool)}
+  .e-mute{stroke:var(--muted);stroke-width:1.3}
+  .e-imagine{stroke:var(--muted);stroke-width:1.6;stroke-dasharray:6 5}
+  .epath{fill:none;stroke-width:1.4;stroke-linecap:round}
+
+  .node{fill:var(--panel);stroke:var(--fg);stroke-width:1.6}
+  .node-world{fill:var(--panel);stroke:var(--fg);stroke-width:1.5}
+  .hub{fill:var(--panel);stroke:var(--fg);stroke-width:2}
+  .hub-ring{fill:none;stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4}
+  .lbl{font-size:13px;fill:var(--fg);letter-spacing:.04em;paint-order:stroke;stroke:var(--bg);stroke-width:3.5px;stroke-linejoin:round;text-anchor:middle}
+  .lbl-start{text-anchor:start}
+  .hub-lbl{font-size:14px;fill:var(--fg);text-anchor:middle;letter-spacing:.1em}
+  .hub-sub{font-size:9.5px;fill:var(--muted);text-anchor:middle;letter-spacing:.16em}
+  .anno{font-size:11px;fill:var(--muted);letter-spacing:.1em;paint-order:stroke;stroke:var(--bg);stroke-width:3.5px;stroke-linejoin:round;text-anchor:middle}
+
+  .flow-box{fill:var(--panel);stroke:var(--fg);stroke-width:1.2}
+  .flow-t{font-size:13px;fill:var(--fg);text-anchor:middle;letter-spacing:.06em}
+  .flow-s{font-size:11px;fill:var(--muted);text-anchor:middle;letter-spacing:.03em}
+
+  .specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 48px;margin:60px 0 0}
+  .spec h2{margin-bottom:10px}
+  .spec p{margin:0 0 14px;font-size:13.5px;color:var(--muted)}
+  .spec p b{color:var(--fg);font-weight:600}
+  table{border-collapse:collapse;width:100%;font-size:13px}
+  th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;color:var(--fg);font-size:12px;letter-spacing:.04em}
+  td{color:var(--muted)}
+  td:first-child{color:var(--fg);white-space:nowrap}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px}
+  pre{
+    margin:0;padding:18px 20px;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+    overflow-x:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:12.5px;line-height:1.85;color:var(--fg);
+  }
+  .code-wrap{margin:56px 0 0}
+  .code-wrap h2{margin-bottom:10px}
+  .code-wrap p{margin:0 0 14px;font-size:13.5px;color:var(--muted);max-width:70ch}
+  .code-wrap p b{color:var(--fg);font-weight:600}
+  .tail{margin:56px 0 0;padding-top:26px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);max-width:72ch}
+  .tail b{color:var(--fg);font-weight:600}
+  @media (max-width:880px){
+    .doc{padding:40px 20px 60px}
+    .points{grid-template-columns:minmax(0,1fr);gap:18px}
+    .specs{grid-template-columns:minmax(0,1fr);gap:36px}
+    h1{font-size:22px}
+  }
+</style>
+</head>
+<body>
+<main class="doc">
+
+  <header>
+    <h1>把这幅图放进世界里</h1>
+    <p class="lede">上一版只回答"他心里怎么变"。要回答"他为什么会因为别人的一句话变"，就必须给他一个<b>世界</b>，给别人一副<b>同样的图</b>，再让两张图之间只剩两条窄路。</p>
+    <ul class="points">
+      <li><b>世界不是背景板</b>它是三条通道的合体：别人怎么影响我、我怎么影响别人、以及我错得有多离谱。</li>
+      <li><b>人与人没有直连</b>只有经过世界的作用与观测，加上脑内一个必然不准的模型。关系因此有三个版本。</li>
+      <li><b>这结构天生是 GNN</b>节点是 embedding、边是算子、时间尺度是更新频率、自我是 readout 的 query。</li>
+    </ul>
+  </header>
+
+  <section class="figure">
+    <div class="fig-head">
+      <div>
+        <h2>三层：世界 · 心智 · 镜像</h2>
+        <p class="sub">示意：A 和 B 在同一个会议室里</p>
+      </div>
+      <ul class="legend">
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><line x1="1" y1="5" x2="25" y2="5" class="s-warm"/></svg>主动传导（心智内 · 人→世界）</li>
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><line x1="1" y1="5" x2="25" y2="5" class="s-cool"/></svg>被动接收（世界→人）</li>
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><line x1="1" y1="5" x2="25" y2="5" class="s-mute" stroke-dasharray="6 5"/></svg>想象（不经过世界）</li>
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><line x1="1" y1="5" x2="25" y2="5" class="s-mute" stroke-width="1.3"/></svg>世界内部结构</li>
+        <li><svg class="sw" width="26" height="10" viewBox="0 0 26 10" aria-hidden="true"><circle cx="13" cy="5" r="4.2" fill="none" class="s-mute" stroke-dasharray="2 2"/></svg>自我（读出 query）</li>
+      </ul>
+    </div>
+
+    <figure class="stage">
+      <svg viewBox="0 0 1200 720" role="img" aria-labelledby="f1t f1d">
+        <title id="f1t">世界、心智与镜像的三层结构</title>
+        <desc id="f1d">中间是世界层，只有一份，包含场景、关系与制度。左右两侧分别是 A 与 B 的心智层，各含一个对他人和关系的镜像节点。心智与世界之间只有两条通道：从场景出发的感知，和从目标出发的作用。两个镜像节点之间有一条虚线，表示想象中的对方，不经过世界。</desc>
+        <defs>
+          <marker id="mw" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0.5,1 L9.5,5 L0.5,9 Z" class="mk-warm"/></marker>
+          <marker id="mc" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0.5,1 L9.5,5 L0.5,9 Z" class="mk-cool"/></marker>
+          <marker id="mm" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0.5,1 L9.5,5 L0.5,9 Z" class="mk-mute"/></marker>
+        </defs>
+
+        <rect class="panel panel-mind" x="40" y="84" width="340" height="596" rx="12"/>
+        <rect class="panel panel-world" x="470" y="220" width="260" height="460" rx="12"/>
+        <rect class="panel panel-mind" x="820" y="84" width="340" height="596" rx="12"/>
+
+        <text class="ptitle" x="64" y="112">A 的心智层 · 主观</text>
+        <text class="ptitle" x="600" y="252" text-anchor="middle">世 界 · 客 观</text>
+        <text class="ptitle" x="1136" y="112" text-anchor="end">B 的心智层 · 主观</text>
+
+        <path class="e e-mute" d="M600,372 L600,430" marker-end="url(#mm)"/>
+        <path class="e e-mute" d="M600,510 L600,562" marker-end="url(#mm)"/>
+
+        <path class="e e-cool" d="M567.5,319.9 L191.6,202.9" marker-end="url(#mc)"/>
+        <path class="e e-cool" d="M632.5,319.9 L1008.4,202.9" marker-end="url(#mc)"/>
+        <path class="e e-warm" d="M337.1,452.7 L561.0,348.2" marker-end="url(#mw)"/>
+        <path class="e e-warm" d="M862.9,452.7 L639.0,348.2" marker-end="url(#mw)"/>
+
+        <path class="e e-warm" d="M150,232 L150,520" marker-end="url(#mw)"/>
+        <path class="e e-warm" d="M184.3,539.4 L264.9,491.1" marker-end="url(#mw)"/>
+        <path class="e e-warm" d="M1050,232 L1050,520" marker-end="url(#mw)"/>
+        <path class="e e-warm" d="M1015.7,539.4 L935.1,491.1" marker-end="url(#mw)"/>
+
+        <path class="e e-imagine" d="M150,150 Q600,20 1050,150" marker-start="url(#mm)" marker-end="url(#mm)"/>
+        <text class="anno" x="600" y="64">想象中的对方 · 不经过世界</text>
+
+        <g>
+          <circle class="hub-ring" cx="215" cy="330" r="50"/>
+          <circle class="hub" cx="215" cy="330" r="40"/>
+          <text class="hub-lbl" x="215" y="327">自我</text>
+          <text class="hub-sub" x="215" y="345">QUERY</text>
+        </g>
+        <g>
+          <circle class="hub-ring" cx="985" cy="330" r="50"/>
+          <circle class="hub" cx="985" cy="330" r="40"/>
+          <text class="hub-lbl" x="985" y="327">自我</text>
+          <text class="hub-sub" x="985" y="345">QUERY</text>
+        </g>
+
+        <g>
+          <rect class="node" x="116" y="156" width="68" height="68" rx="3"/>
+          <text class="lbl" x="150" y="188">镜像</text>
+          <text class="lbl" x="150" y="208">TA</text>
+        </g>
+        <g>
+          <circle class="node" cx="150" cy="560" r="32"/>
+          <text class="lbl" x="150" y="612">情绪</text>
+        </g>
+        <g>
+          <circle class="node" cx="300" cy="470" r="32"/>
+          <text class="lbl" x="300" y="522">目标</text>
+        </g>
+
+        <g>
+          <rect class="node" x="1016" y="156" width="68" height="68" rx="3"/>
+          <text class="lbl" x="1050" y="188">镜像</text>
+          <text class="lbl" x="1050" y="208">TA</text>
+        </g>
+        <g>
+          <circle class="node" cx="1050" cy="560" r="32"/>
+          <text class="lbl" x="1050" y="612">情绪</text>
+        </g>
+        <g>
+          <circle class="node" cx="900" cy="470" r="32"/>
+          <text class="lbl" x="900" y="522">目标</text>
+        </g>
+
+        <g>
+          <circle class="node-world" cx="600" cy="330" r="34"/>
+          <text class="lbl lbl-start" x="644" y="345">场景</text>
+        </g>
+        <g>
+          <circle class="node-world" cx="600" cy="470" r="32"/>
+          <text class="lbl lbl-start" x="644" y="477">关系 A–B</text>
+        </g>
+        <g>
+          <circle class="node-world" cx="600" cy="600" r="30"/>
+          <text class="lbl lbl-start" x="644" y="607">制度</text>
+        </g>
+      </svg>
+    </figure>
+  </section>
+
+  <section class="figure">
+    <div class="fig-head">
+      <div>
+        <h2>一个 tick 的计算路径</h2>
+        <p class="sub">从图到三个预测头</p>
+      </div>
+    </div>
+    <figure class="stage">
+      <svg viewBox="0 0 1100 200" role="img" aria-labelledby="f2t f2d">
+        <title id="f2t">单个 tick 的训练与推理流水线</title>
+        <desc id="f2d">五个阶段：按场景采样活跃子图，按遗忘率分桶，对每种边类型做消息传递，用自我作为 query 读出状态向量，最后由三个头输出动作、下一状态和关系估计，并支持反事实重放。</desc>
+        <defs>
+          <marker id="mf" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0.5,1 L9.5,5 L0.5,9 Z" class="mk-mute"/></marker>
+        </defs>
+        <g style="color:var(--muted)">
+          <path class="epath" stroke="currentColor" d="M200,90 L236,90" marker-end="url(#mf)"/>
+          <path class="epath" stroke="currentColor" d="M420,90 L456,90" marker-end="url(#mf)"/>
+          <path class="epath" stroke="currentColor" d="M640,90 L676,90" marker-end="url(#mf)"/>
+          <path class="epath" stroke="currentColor" d="M860,90 L896,90" marker-end="url(#mf)"/>
+          <path class="epath" stroke="currentColor" d="M990,140 L990,170 L110,170 L110,140" marker-end="url(#mf)"/>
+        </g>
+
+        <rect class="flow-box" x="20" y="40" width="180" height="100" rx="8"/>
+        <text class="flow-t" x="110" y="80">采样</text>
+        <text class="flow-s" x="110" y="102">你在哪 · 只看得到哪</text>
+        <text class="flow-s" x="110" y="120">往内两跳</text>
+
+        <rect class="flow-box" x="240" y="40" width="180" height="100" rx="8"/>
+        <text class="flow-t" x="330" y="80">分桶</text>
+        <text class="flow-s" x="330" y="102">按遗忘率 λ 切三档</text>
+        <text class="flow-s" x="330" y="120">每 tick / 16 / 256</text>
+
+        <rect class="flow-box" x="460" y="40" width="180" height="100" rx="8"/>
+        <text class="flow-t" x="550" y="80">消息传递</text>
+        <text class="flow-s" x="550" y="102">每种边一个算子 W_r</text>
+        <text class="flow-s" x="550" y="120">残差当门控 · 稀疏注意力</text>
+
+        <rect class="flow-box" x="680" y="40" width="180" height="100" rx="8"/>
+        <text class="flow-t" x="770" y="80">读出</text>
+        <text class="flow-s" x="770" y="102">自我 = 可学习 query</text>
+        <text class="flow-s" x="770" y="120">s(t) 一个向量</text>
+
+        <rect class="flow-box" x="900" y="40" width="180" height="100" rx="8"/>
+        <text class="flow-t" x="990" y="80">三个头</text>
+        <text class="flow-s" x="990" y="102">动作 · 下一状态</text>
+        <text class="flow-s" x="990" y="120">关系估计</text>
+
+        <text class="anno" x="550" y="192">反事实：do(某个节点) 后整条重放</text>
+      </svg>
+    </figure>
+  </section>
+
+  <section class="specs">
+
+    <div class="spec">
+      <h2>三层，份数才是重点</h2>
+      <table>
+        <tr><th>层</th><th>装什么</th><th>份数</th><th>会不会错</th></tr>
+        <tr><td>世界</td><td>场景、关系体、制度</td><td>1</td><td>不会，这是真值</td></tr>
+        <tr><td>心智</td><td>上一版那张图</td><td>每人 1</td><td>会，它只是估计</td></tr>
+        <tr><td>镜像</td><td>我心中的 TA、这段关系</td><td>每个心智 1</td><td>常常错，且错得最有信息</td></tr>
+      </table>
+      <p>关键在最后两列。世界只有一份、且不会错，于是每个人的心智层都变成了一次<b>带残差的估计</b>：镜像 − 世界 = 惊讶 = 学习信号。没有这一项，图只是自娱自乐。</p>
+      <p>顺带解决了一个老问题：情绪不该由世界直接决定。同一句冷淡的回复，镜像里写着"TA 很忙"的人平静，写着"TA 在疏远我"的人崩溃。<b>情绪是误差的函数，不是事件的函数。</b></p>
+    </div>
+
+    <div class="spec">
+      <h2>关系不是边，是节点</h2>
+      <p>这张图里最容易做错的一步，是把"信任"做成 A 和 B 之间的一条边。边没法被观察、被谈论、被第三方看到，也没法拥有自己的状态。</p>
+      <p>所以把关系<b>提升成世界里的一个实体</b>，然后让每个人各存一份副本：</p>
+      <table>
+        <tr><th>版本</th><th>由谁持有</th><th>怎么变</th></tr>
+        <tr><td>客观</td><td>世界</td><td>双方真实行为</td></tr>
+        <tr><td>A 以为</td><td>A 的镜像</td><td>观察 + 自己的期待</td></tr>
+        <tr><td>B 以为</td><td>B 的镜像</td><td>观察 + 自己的恐惧</td></tr>
+      </table>
+      <p>三个版本之间的偏差就是戏。技术上这叫把边提升成节点（incidence graph），GNN 里是家常操作；在这里它恰好也有心理学含义——关系正是那种<b>可以被误读、被谈论、被第三方看见</b>的东西。</p>
+    </div>
+
+    <div class="spec">
+      <h2>四类跨层边</h2>
+      <table>
+        <tr><th>边</th><th>从 → 到</th><th>携带什么</th></tr>
+        <tr><td>感知</td><td>场景 → 镜像</td><td>可见性 S 定带宽，lag&gt;0，有噪声</td></tr>
+        <tr><td>作用</td><td>目标 → 场景</td><td>动作改写世界状态</td></tr>
+        <tr><td>想象</td><td>镜像_A ⇢ 镜像_B</td><td>纯预测，无监督，双向</td></tr>
+        <tr><td>共视</td><td>注意_A、注意_B → 同一实体</td><td>两条边同时指向才算</td></tr>
+      </table>
+      <p>注意"感知"的起点永远是<b>你所在的场景</b>，不是整个世界。人能感知到什么，取决于他站在哪里、注意力落在哪。这条约束同时掐掉了 GNN 的度数爆炸：每个人每 tick 只看得到一小块。</p>
+    </div>
+
+    <div class="spec">
+      <h2>分桶：让 GNN 能实时跑</h2>
+      <table>
+        <tr><th>桶</th><th>λ</th><th>更新</th><th>怎么算</th></tr>
+        <tr><td>快</td><td class="mono">0.2</td><td>每 tick</td><td>全精度，参与读出</td></tr>
+        <tr><td>中</td><td class="mono">0.9</td><td>每 16 tick</td><td>缓存表示 + 增量更新</td></tr>
+        <tr><td>慢</td><td class="mono">0.99</td><td>每 256 tick</td><td>只读，离线批更新</td></tr>
+      </table>
+      <p>上一版说"半径是惯性"，到了工程里它就是<b>异步消息传递</b>：人格不用每帧重算，情绪必须。计算量于是和"此刻真正在动的节点数"成正比，而不是和总节点数成正比。</p>
+    </div>
+
+  </section>
+
+  <section class="code-wrap">
+    <h2>一个 tick 的伪代码</h2>
+    <p>三个动作之外，只剩一件反直觉的事：消息要乘以<b>惊讶</b>。已经预测准的东西不必再传——这既省算力，也更像人。</p>
+<pre>def tick(graph, world, minds):
+    # 1 采样：你只看得到你所在的场景，往内两跳
+    sub = graph.subgraph(hops=2, seed=[world.scene_of(m) for m in minds])
+
+    # 2 分桶：λ 决定更新频率，而不是全图每帧重算
+    fast = sub.nodes(lambda_ < 0.5)           # 每 tick
+    mid  = sub.nodes(0.5 <= lambda_ < 0.95)   # 每 16 tick
+    slow = sub.nodes(lambda_ >= 0.95)         # 每 256 tick
+
+    # 3 消息传递：每种边一个算子，残差当门控
+    for l in range(L):
+        msg = defaultdict(float)
+        for r, (src, dst) in EDGE_TYPES:
+            m = W[r] @ sub.h[src]
+            m = m * sigmoid(sub.residual(src, dst))   # 越惊讶，传得越多
+            msg[dst] += m * topk_attn(dst, src, k=4)  # 只留几条最重要的边
+        sub.h = sub.h + gate * msg                    # 残差，防过平滑
+
+    # 4 读出：自我是 query，不是节点
+    s = cross_attn(QUERY[m.id], sub.h)
+
+    # 5 三个头
+    return policy(s), value(s), relation(s)</pre>
+  </section>
+
+  <section class="specs">
+    <div class="spec">
+      <h2>训练什么</h2>
+      <table>
+        <tr><th>任务</th><th>监督信号</th><th>怎么防作弊</th></tr>
+        <tr><td>掩码重建</td><td>自身（自监督）</td><td>只允许两跳内邻居</td></tr>
+        <tr><td>下一状态</td><td>v(t+1)，多步 rollout</td><td>一致性惩罚</td></tr>
+        <tr><td>行为</td><td>真实动作，交叉熵</td><td>注意力 top-k 强制稀疏</td></tr>
+        <tr><td>关系估计</td><td>对方真实状态</td><td>推理时禁用，只做训练</td></tr>
+        <tr><td>ToM</td><td>镜像 → 对方真实状态</td><td>无法撤回的预测误差</td></tr>
+        <tr><td>反事实</td><td>do(节点) → 行为变化</td><td>需要干预数据或模拟器</td></tr>
+      </table>
+      <p>只学行为会学出一张没用的图：模型会找到最省事的捷径，把 90% 的节点当成噪声丢掉。掩码重建和关系估计是<b>逼它用图</b>的那两个任务。</p>
+    </div>
+
+    <div class="spec">
+      <h2>四个会翻车的地方</h2>
+      <table>
+        <tr><th>症状</th><th>原因</th><th>下药</th></tr>
+        <tr><td>过平滑</td><td>层数一多，所有节点趋同</td><td>残差 + 门控 + 边类型分开</td></tr>
+        <tr><td>表示坍缩</td><td>只看行为，图退化成特征桶</td><td>掩码 + 多任务 + 稀疏惩罚</td></tr>
+        <tr><td>不可辨识</td><td>状态向量根本观察不到</td><td>对比学习：同一状态的不同说法要靠近</td></tr>
+        <tr><td>冷启动</td><td>没有标注好的内心状态</td><td>LLM 当老师生成（情境·内心·动作），图当学生</td></tr>
+      </table>
+      <p>最后一条是现实里最省事的路：先让一个大模型扮演角色，把它每一步的内部独白结构化成节点和边，喂给图去学；等真实交互数据攒够，再蒸馏回来。</p>
+    </div>
+
+  </section>
+
+  <p class="tail"><b>一句话收束。</b>上一版的图是"一个人的状态"；这一版它变成了"一个人在世界里的位置"——他的每个念头都挂在一件具体的东西上，每个别人都只以镜像的形式存在于他的图里，而所有镜像都是错的，错的部分正好就是他要学的东西。图上没有一条线直接连着两个大脑，这不是建模偷懒，这是这件事本来的样子。</p>
+
+</main>
+</body>
+</html>

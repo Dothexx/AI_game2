@@ -1,0 +1,3468 @@
+{
+  "train-0000": {
+    "shirou": "night_town",
+    "kotomine": "不变"
+  },
+  "train-0001": {
+    "shirou": "school_gate",
+    "lancer": "不变"
+  },
+  "train-0002": {
+    "shirou": "night_town",
+    "rin": "不变"
+  },
+  "train-0003": {
+    "shirou": "church",
+    "lancer": "不变"
+  },
+  "train-0004": {
+    "shirou": "church",
+    "kotomine": "不变"
+  },
+  "train-0005": {
+    "shirou": "school_gate",
+    "lancer": "不变"
+  },
+  "train-0006": {
+    "shirou": "outside",
+    "saber": "不变"
+  },
+  "train-0007": {
+    "shirou": "forest",
+    "kotomine": "不变"
+  },
+  "train-0008": {
+    "shirou": "riverside",
+    "lancer": "不变"
+  },
+  "train-0009": {
+    "shirou": "cavern",
+    "saber": "不变"
+  },
+  "train-0010": {
+    "shirou": "school_gate",
+    "kotomine": "不变"
+  },
+  "train-0011": {
+    "shirou": "forest",
+    "lancer": "不变"
+  },
+  "train-0012": {
+    "shirou": "church",
+    "rin": "不变"
+  },
+  "train-0013": {
+    "shirou": "shirou_house",
+    "lancer": "不变"
+  },
+  "train-0014": {
+    "shirou": "night_town",
+    "saber": "不变"
+  },
+  "train-0015": {
+    "shirou": "church",
+    "saber": "不变"
+  },
+  "train-0016": {
+    "shirou": "shopping_street",
+    "kotomine": "不变"
+  },
+  "train-0017": {
+    "shirou": "outside",
+    "saber": "不变"
+  },
+  "train-0018": {
+    "shirou": "riverside",
+    "lancer": "不变"
+  },
+  "train-0019": {
+    "shirou": "shirou_house",
+    "saber": "不变"
+  },
+  "train-0020": {
+    "shirou": "warehouse",
+    "kotomine": "不变"
+  },
+  "train-0021": {
+    "shirou": "school_gate",
+    "rin": "不变"
+  },
+  "train-0022": {
+    "shirou": "warehouse",
+    "saber": "不变"
+  },
+  "train-0023": {
+    "shirou": "riverside",
+    "kotomine": "不变"
+  },
+  "train-0024": {
+    "shirou": "riverside",
+    "rin": "不变"
+  },
+  "train-0025": {
+    "shirou": "forest",
+    "lancer": "不变"
+  },
+  "train-0026": {
+    "shirou": "church",
+    "lancer": "不变"
+  },
+  "train-0027": {
+    "shirou": "shirou_house",
+    "saber": "不变"
+  },
+  "train-0028": {
+    "shirou": "cavern",
+    "saber": "不变"
+  },
+  "train-0029": {
+    "shirou": "school_gate",
+    "saber": "不变"
+  },
+  "train-0030": {
+    "shirou": "outside",
+    "lancer": "不变"
+  },
+  "train-0031": {
+    "shirou": "night_town",
+    "saber": "不变"
+  },
+  "train-0032": {
+    "shirou": "night_town",
+    "lancer": "不变"
+  },
+  "train-0033": {
+    "shirou": "night_town",
+    "lancer": "不变"
+  },
+  "train-0034": {
+    "shirou": "shopping_street",
+    "saber": "不变"
+  },
+  "train-0035": {
+    "shirou": "shopping_street",
+    "saber": "不变"
+  },
+  "train-0036": {
+    "shirou": "cavern",
+    "kotomine": "不变"
+  },
+  "train-0037": {
+    "shirou": "cavern",
+    "saber": "不变"
+  },
+  "train-0038": {
+    "shirou": "shopping_street",
+    "saber": "不变"
+  },
+  "train-0039": {
+    "shirou": "shirou_house",
+    "saber": "不变"
+  },
+  "train-0040": {
+    "shirou": "church",
+    "saber": "不变"
+  },
+  "train-0041": {
+    "shirou": "cavern",
+    "lancer": "不变"
+  },
+  "train-0042": {
+    "shirou": "school_gate",
+    "rin": "不变"
+  },
+  "train-0043": {
+    "shirou": "shirou_house",
+    "saber": "不变"
+  },
+  "train-0044": {
+    "shirou": "shirou_house",
+    "lancer": "不变"
+  },
+  "train-0045": {
+    "shirou": "forest",
+    "rin": "不变"
+  },
+  "train-0046": {
+    "shirou": "cavern",
+    "saber": "不变"
+  },
+  "train-0047": {
+    "shirou": "forest",
+    "lancer": "不变"
+  },
+  "train-0048": {
+    "shirou": "shopping_street",
+    "saber": "不变"
+  },
+  "train-0049": {
+    "shirou": "riverside",
+    "saber": "不变"
+  },
+  "train-0050": {
+    "shirou": "warehouse",
+    "saber": "不变"
+  },
+  "train-0051": {
+    "shirou": "warehouse",
+    "saber": "不变"
+  },
+  "train-0052": {
+    "shirou": "cavern",
+    "rin": "不变"
+  },
+  "train-0053": {
+    "shirou": "night_town",
+    "lancer": "不变"
+  },
+  "train-0054": {
+    "shirou": "shirou_house",
+    "rin": "不变"
+  },
+  "train-0055": {
+    "shirou": "night_town",
+    "saber": "不变"
+  },
+  "train-0056": {
+    "shirou": "shopping_street",
+    "lancer": "不变"
+  },
+  "train-0057": {
+    "shirou": "school_gate",
+    "rin": "不变"
+  },
+  "train-0058": {
+    "shirou": "shopping_street",
+    "saber": "不变"
+  },
+  "train-0059": {
+    "shirou": "riverside",
+    "saber": "不变"
+  },
+  "train-0060": {
+    "shirou": "forest",
+    "saber": "不变"
+  },
+  "train-0061": {
+    "shirou": "outside",
+    "saber": "不变"
+  },
+  "train-0062": {
+    "shirou": "night_town",
+    "saber": "不变"
+  },
+  "train-0063": {
+    "shirou": "shopping_street",
+    "saber": "不变"
+  },
+  "train-0064": {
+    "shirou": "cavern",
+    "kotomine": "不变"
+  },
+  "train-0065": {
+    "shirou": "forest",
+    "rin": "不变"
+  },
+  "train-0066": {
+    "shirou": "shopping_street",
+    "rin": "不变"
+  },
+  "train-0067": {
+    "shirou": "riverside",
+    "saber": "不变"
+  },
+  "train-0068": {
+    "shirou": "cavern",
+    "kotomine": "不变"
+  },
+  "train-0069": {
+    "shirou": "shopping_street",
+    "rin": "不变"
+  },
+  "train-0070": {
+    "shirou": "outside",
+    "rin": "不变"
+  },
+  "train-0071": {
+    "shirou": "shirou_house",
+    "lancer": "不变"
+  },
+  "train-0072": {
+    "shirou": "riverside",
+    "lancer": "不变"
+  },
+  "train-0073": {
+    "shirou": "school_gate",
+    "kotomine": "不变"
+  },
+  "train-0074": {
+    "shirou": "forest",
+    "saber": "不变"
+  },
+  "train-0075": {
+    "shirou": "shirou_house",
+    "rin": "不变"
+  },
+  "train-0076": {
+    "shirou": "church",
+    "lancer": "不变"
+  },
+  "train-0077": {
+    "shirou": "forest",
+    "saber": "不变"
+  },
+  "train-0078": {
+    "shirou": "cavern",
+    "lancer": "不变"
+  },
+  "train-0079": {
+    "shirou": "riverside",
+    "rin": "不变"
+  },
+  "train-0080": {
+    "shirou": "warehouse",
+    "lancer": "不变"
+  },
+  "train-0081": {
+    "shirou": "church",
+    "kotomine": "不变"
+  },
+  "train-0082": {
+    "shirou": "night_town",
+    "kotomine": "不变"
+  },
+  "train-0083": {
+    "shirou": "school_gate",
+    "saber": "不变"
+  },
+  "train-0084": {
+    "shirou": "shopping_street",
+    "saber": "不变"
+  },
+  "train-0085": {
+    "shirou": "church",
+    "saber": "不变"
+  },
+  "train-0086": {
+    "shirou": "church",
+    "kotomine": "不变"
+  },
+  "train-0087": {
+    "shirou": "outside",
+    "saber": "不变"
+  },
+  "train-0088": {
+    "shirou": "church",
+    "rin": "不变"
+  },
+  "train-0089": {
+    "shirou": "school_gate",
+    "lancer": "不变"
+  },
+  "train-0090": {
+    "shirou": "warehouse",
+    "rin": "不变"
+  },
+  "train-0091": {
+    "shirou": "warehouse",
+    "kotomine": "不变"
+  },
+  "train-0092": {
+    "shirou": "warehouse",
+    "rin": "不变"
+  },
+  "train-0093": {
+    "shirou": "shirou_house",
+    "kotomine": "不变"
+  },
+  "train-0094": {
+    "shirou": "shopping_street",
+    "kotomine": "不变"
+  },
+  "train-0095": {
+    "shirou": "riverside",
+    "saber": "不变"
+  },
+  "train-0096": {
+    "shirou": "forest",
+    "lancer": "不变"
+  },
+  "train-0097": {
+    "shirou": "shopping_street",
+    "saber": "不变"
+  },
+  "train-0098": {
+    "shirou": "forest",
+    "kotomine": "不变"
+  },
+  "train-0099": {
+    "shirou": "night_town",
+    "rin": "不变"
+  },
+  "train-0100": {
+    "shirou": "school_gate",
+    "kotomine": "不变"
+  },
+  "train-0101": {
+    "shirou": "forest",
+    "kotomine": "不变"
+  },
+  "train-0102": {
+    "shirou": "forest",
+    "lancer": "不变"
+  },
+  "train-0103": {
+    "shirou": "cavern",
+    "saber": "不变"
+  },
+  "train-0104": {
+    "shirou": "cavern",
+    "kotomine": "不变"
+  },
+  "train-0105": {
+    "shirou": "shirou_house",
+    "rin": "不变"
+  },
+  "train-0106": {
+    "shirou": "shopping_street",
+    "rin": "不变"
+  },
+  "train-0107": {
+    "shirou": "warehouse",
+    "lancer": "不变"
+  },
+  "train-0108": {
+    "shirou": "night_town",
+    "rin": "不变"
+  },
+  "train-0109": {
+    "shirou": "night_town",
+    "saber": "不变"
+  },
+  "train-0110": {
+    "shirou": "school_gate",
+    "saber": "不变"
+  },
+  "train-0111": {
+    "shirou": "shirou_house",
+    "kotomine": "不变"
+  },
+  "train-0112": {
+    "shirou": "shirou_house",
+    "saber": "不变"
+  },
+  "train-0113": {
+    "shirou": "shirou_house",
+    "rin": "不变"
+  },
+  "train-0114": {
+    "shirou": "warehouse",
+    "lancer": "不变"
+  },
+  "train-0115": {
+    "shirou": "shirou_house",
+    "rin": "不变"
+  },
+  "train-0116": {
+    "shirou": "night_town",
+    "kotomine": "不变"
+  },
+  "train-0117": {
+    "shirou": "riverside",
+    "rin": "不变"
+  },
+  "train-0118": {
+    "shirou": "shopping_street",
+    "rin": "不变"
+  },
+  "train-0119": {
+    "shirou": "outside",
+    "rin": "不变"
+  },
+  "train-0120": {
+    "shirou": "outside",
+    "rin": "outside",
+    "lancer": "不变"
+  },
+  "train-0121": {
+    "shirou": "warehouse",
+    "lancer": "warehouse",
+    "rin": "不变"
+  },
+  "train-0122": {
+    "shirou": "cavern",
+    "kotomine": "cavern",
+    "saber": "不变"
+  },
+  "train-0123": {
+    "shirou": "riverside",
+    "lancer": "riverside",
+    "saber": "不变"
+  },
+  "train-0124": {
+    "shirou": "shirou_house",
+    "rin": "shirou_house",
+    "saber": "不变"
+  },
+  "train-0125": {
+    "shirou": "shopping_street",
+    "lancer": "shopping_street",
+    "saber": "不变"
+  },
+  "train-0126": {
+    "shirou": "church",
+    "rin": "church",
+    "saber": "不变"
+  },
+  "train-0127": {
+    "shirou": "outside",
+    "saber": "outside",
+    "kotomine": "不变"
+  },
+  "train-0128": {
+    "shirou": "warehouse",
+    "lancer": "warehouse",
+    "kotomine": "不变"
+  },
+  "train-0129": {
+    "shirou": "warehouse",
+    "rin": "warehouse",
+    "lancer": "不变"
+  },
+  "train-0130": {
+    "shirou": "forest",
+    "lancer": "forest",
+    "rin": "不变"
+  },
+  "train-0131": {
+    "shirou": "forest",
+    "saber": "forest",
+    "lancer": "不变"
+  },
+  "train-0132": {
+    "shirou": "shopping_street",
+    "saber": "shopping_street",
+    "lancer": "不变"
+  },
+  "train-0133": {
+    "shirou": "school_gate",
+    "kotomine": "school_gate",
+    "saber": "不变"
+  },
+  "train-0134": {
+    "shirou": "church",
+    "rin": "church",
+    "lancer": "不变"
+  },
+  "train-0135": {
+    "shirou": "church",
+    "kotomine": "church",
+    "lancer": "不变"
+  },
+  "train-0136": {
+    "shirou": "forest",
+    "saber": "forest",
+    "rin": "不变"
+  },
+  "train-0137": {
+    "shirou": "cavern",
+    "rin": "cavern",
+    "lancer": "不变"
+  },
+  "train-0138": {
+    "shirou": "night_town",
+    "rin": "night_town",
+    "saber": "不变"
+  },
+  "train-0139": {
+    "shirou": "riverside",
+    "kotomine": "riverside",
+    "lancer": "不变"
+  },
+  "train-0140": {
+    "shirou": "riverside",
+    "rin": "riverside",
+    "kotomine": "不变"
+  },
+  "train-0141": {
+    "shirou": "riverside",
+    "kotomine": "riverside",
+    "saber": "不变"
+  },
+  "train-0142": {
+    "shirou": "warehouse",
+    "kotomine": "warehouse",
+    "rin": "不变"
+  },
+  "train-0143": {
+    "shirou": "shopping_street",
+    "kotomine": "shopping_street",
+    "lancer": "不变"
+  },
+  "train-0144": {
+    "shirou": "shopping_street",
+    "kotomine": "shopping_street",
+    "lancer": "不变"
+  },
+  "train-0145": {
+    "shirou": "riverside",
+    "saber": "riverside",
+    "lancer": "不变"
+  },
+  "train-0146": {
+    "shirou": "cavern",
+    "rin": "cavern",
+    "lancer": "不变"
+  },
+  "train-0147": {
+    "shirou": "school_gate",
+    "saber": "school_gate",
+    "rin": "不变"
+  },
+  "train-0148": {
+    "shirou": "church",
+    "saber": "church",
+    "rin": "不变"
+  },
+  "train-0149": {
+    "shirou": "church",
+    "kotomine": "church",
+    "rin": "不变"
+  },
+  "train-0150": {
+    "shirou": "warehouse",
+    "lancer": "warehouse",
+    "rin": "不变"
+  },
+  "train-0151": {
+    "shirou": "warehouse",
+    "kotomine": "warehouse",
+    "lancer": "不变"
+  },
+  "train-0152": {
+    "shirou": "shirou_house",
+    "lancer": "shirou_house",
+    "saber": "不变"
+  },
+  "train-0153": {
+    "shirou": "cavern",
+    "saber": "cavern",
+    "kotomine": "不变"
+  },
+  "train-0154": {
+    "shirou": "cavern",
+    "saber": "cavern",
+    "kotomine": "不变"
+  },
+  "train-0155": {
+    "shirou": "riverside",
+    "saber": "riverside",
+    "lancer": "不变"
+  },
+  "train-0156": {
+    "shirou": "church",
+    "saber": "church",
+    "kotomine": "不变"
+  },
+  "train-0157": {
+    "shirou": "shirou_house",
+    "lancer": "shirou_house",
+    "saber": "不变"
+  },
+  "train-0158": {
+    "shirou": "cavern",
+    "saber": "cavern",
+    "rin": "不变"
+  },
+  "train-0159": {
+    "shirou": "outside",
+    "saber": "outside",
+    "kotomine": "不变"
+  },
+  "train-0160": {
+    "shirou": "night_town",
+    "rin": "night_town",
+    "lancer": "不变"
+  },
+  "train-0161": {
+    "shirou": "night_town",
+    "kotomine": "night_town",
+    "rin": "不变"
+  },
+  "train-0162": {
+    "shirou": "night_town",
+    "rin": "night_town",
+    "kotomine": "不变"
+  },
+  "train-0163": {
+    "shirou": "school_gate",
+    "rin": "school_gate",
+    "lancer": "不变"
+  },
+  "train-0164": {
+    "shirou": "shopping_street",
+    "lancer": "shopping_street",
+    "rin": "不变"
+  },
+  "train-0165": {
+    "shirou": "shirou_house",
+    "lancer": "shirou_house",
+    "kotomine": "不变"
+  },
+  "train-0166": {
+    "shirou": "shopping_street",
+    "saber": "shopping_street",
+    "rin": "不变"
+  },
+  "train-0167": {
+    "shirou": "warehouse",
+    "saber": "warehouse",
+    "kotomine": "不变"
+  },
+  "train-0168": {
+    "shirou": "riverside",
+    "lancer": "riverside",
+    "kotomine": "不变"
+  },
+  "train-0169": {
+    "shirou": "outside",
+    "saber": "outside",
+    "kotomine": "不变"
+  },
+  "train-0170": {
+    "shirou": "riverside",
+    "lancer": "riverside",
+    "kotomine": "不变"
+  },
+  "train-0171": {
+    "shirou": "riverside",
+    "saber": "riverside",
+    "lancer": "不变"
+  },
+  "train-0172": {
+    "shirou": "shopping_street",
+    "rin": "shopping_street",
+    "kotomine": "不变"
+  },
+  "train-0173": {
+    "shirou": "shopping_street",
+    "saber": "shopping_street",
+    "rin": "不变"
+  },
+  "train-0174": {
+    "shirou": "shirou_house",
+    "saber": "shirou_house",
+    "kotomine": "不变"
+  },
+  "train-0175": {
+    "shirou": "riverside",
+    "lancer": "riverside",
+    "kotomine": "不变"
+  },
+  "train-0176": {
+    "shirou": "cavern",
+    "saber": "cavern",
+    "rin": "不变"
+  },
+  "train-0177": {
+    "shirou": "school_gate",
+    "kotomine": "school_gate",
+    "lancer": "不变"
+  },
+  "train-0178": {
+    "shirou": "cavern",
+    "lancer": "cavern",
+    "kotomine": "不变"
+  },
+  "train-0179": {
+    "shirou": "forest",
+    "lancer": "forest",
+    "rin": "不变"
+  },
+  "train-0180": {
+    "shirou": "church",
+    "rin": "church",
+    "saber": "不变"
+  },
+  "train-0181": {
+    "shirou": "warehouse",
+    "lancer": "warehouse",
+    "rin": "不变"
+  },
+  "train-0182": {
+    "shirou": "cavern",
+    "kotomine": "cavern",
+    "rin": "不变"
+  },
+  "train-0183": {
+    "shirou": "shirou_house",
+    "saber": "shirou_house",
+    "rin": "不变"
+  },
+  "train-0184": {
+    "shirou": "shirou_house",
+    "lancer": "shirou_house",
+    "saber": "不变"
+  },
+  "train-0185": {
+    "shirou": "warehouse",
+    "kotomine": "warehouse",
+    "rin": "不变"
+  },
+  "train-0186": {
+    "shirou": "cavern",
+    "saber": "cavern",
+    "rin": "不变"
+  },
+  "train-0187": {
+    "shirou": "forest",
+    "kotomine": "forest",
+    "rin": "不变"
+  },
+  "train-0188": {
+    "shirou": "riverside",
+    "saber": "riverside",
+    "kotomine": "不变"
+  },
+  "train-0189": {
+    "shirou": "school_gate",
+    "lancer": "school_gate",
+    "saber": "不变"
+  },
+  "train-0190": {
+    "shirou": "warehouse",
+    "saber": "warehouse",
+    "kotomine": "不变"
+  },
+  "train-0191": {
+    "shirou": "shirou_house",
+    "rin": "shirou_house",
+    "saber": "不变"
+  },
+  "train-0192": {
+    "shirou": "church",
+    "saber": "church",
+    "rin": "不变"
+  },
+  "train-0193": {
+    "shirou": "school_gate",
+    "saber": "school_gate",
+    "lancer": "不变"
+  },
+  "train-0194": {
+    "shirou": "school_gate",
+    "saber": "school_gate",
+    "lancer": "不变"
+  },
+  "train-0195": {
+    "shirou": "shopping_street",
+    "saber": "shopping_street",
+    "lancer": "不变"
+  },
+  "train-0196": {
+    "shirou": "warehouse",
+    "rin": "warehouse",
+    "saber": "不变"
+  },
+  "train-0197": {
+    "shirou": "shirou_house",
+    "rin": "shirou_house",
+    "kotomine": "不变"
+  },
+  "train-0198": {
+    "shirou": "church",
+    "lancer": "church",
+    "rin": "不变"
+  },
+  "train-0199": {
+    "shirou": "school_gate",
+    "saber": "school_gate",
+    "rin": "不变"
+  },
+  "train-0200": {
+    "shirou": "cavern",
+    "lancer": "cavern",
+    "rin": "不变"
+  },
+  "train-0201": {
+    "shirou": "night_town",
+    "saber": "night_town",
+    "rin": "不变"
+  },
+  "train-0202": {
+    "shirou": "forest",
+    "lancer": "forest",
+    "kotomine": "不变"
+  },
+  "train-0203": {
+    "shirou": "cavern",
+    "lancer": "cavern",
+    "saber": "不变"
+  },
+  "train-0204": {
+    "shirou": "school_gate",
+    "kotomine": "school_gate",
+    "lancer": "不变"
+  },
+  "train-0205": {
+    "shirou": "riverside",
+    "kotomine": "riverside",
+    "rin": "不变"
+  },
+  "train-0206": {
+    "shirou": "riverside",
+    "rin": "riverside",
+    "kotomine": "不变"
+  },
+  "train-0207": {
+    "shirou": "school_gate",
+    "saber": "school_gate",
+    "rin": "不变"
+  },
+  "train-0208": {
+    "shirou": "warehouse",
+    "rin": "warehouse",
+    "lancer": "不变"
+  },
+  "train-0209": {
+    "shirou": "shirou_house",
+    "saber": "shirou_house",
+    "rin": "不变"
+  },
+  "train-0210": {
+    "shirou": "night_town",
+    "kotomine": "school_gate"
+  },
+  "train-0211": {
+    "shirou": "forest",
+    "lancer": "shopping_street"
+  },
+  "train-0212": {
+    "shirou": "night_town",
+    "saber": "outside"
+  },
+  "train-0213": {
+    "shirou": "riverside",
+    "saber": "school_gate"
+  },
+  "train-0214": {
+    "shirou": "church",
+    "kotomine": "shirou_house"
+  },
+  "train-0215": {
+    "shirou": "night_town",
+    "saber": "shopping_street"
+  },
+  "train-0216": {
+    "shirou": "church",
+    "rin": "night_town"
+  },
+  "train-0217": {
+    "shirou": "church",
+    "lancer": "warehouse"
+  },
+  "train-0218": {
+    "shirou": "school_gate",
+    "saber": "warehouse"
+  },
+  "train-0219": {
+    "shirou": "night_town",
+    "rin": "forest"
+  },
+  "train-0220": {
+    "shirou": "night_town",
+    "kotomine": "church"
+  },
+  "train-0221": {
+    "shirou": "school_gate",
+    "lancer": "forest"
+  },
+  "train-0222": {
+    "shirou": "warehouse",
+    "lancer": "church"
+  },
+  "train-0223": {
+    "shirou": "shirou_house",
+    "rin": "school_gate"
+  },
+  "train-0224": {
+    "shirou": "church",
+    "kotomine": "forest"
+  },
+  "train-0225": {
+    "shirou": "church",
+    "kotomine": "riverside"
+  },
+  "train-0226": {
+    "shirou": "shirou_house",
+    "kotomine": "warehouse"
+  },
+  "train-0227": {
+    "shirou": "church",
+    "rin": "shirou_house"
+  },
+  "train-0228": {
+    "shirou": "warehouse",
+    "kotomine": "cavern"
+  },
+  "train-0229": {
+    "shirou": "riverside",
+    "rin": "outside"
+  },
+  "train-0230": {
+    "shirou": "shirou_house",
+    "rin": "riverside"
+  },
+  "train-0231": {
+    "shirou": "shirou_house",
+    "kotomine": "outside"
+  },
+  "train-0232": {
+    "shirou": "forest",
+    "saber": "shirou_house"
+  },
+  "train-0233": {
+    "shirou": "night_town",
+    "rin": "riverside"
+  },
+  "train-0234": {
+    "shirou": "night_town",
+    "saber": "forest"
+  },
+  "train-0235": {
+    "shirou": "shirou_house",
+    "saber": "riverside"
+  },
+  "train-0236": {
+    "shirou": "school_gate",
+    "lancer": "shirou_house"
+  },
+  "train-0237": {
+    "shirou": "school_gate",
+    "rin": "outside"
+  },
+  "train-0238": {
+    "shirou": "cavern",
+    "lancer": "riverside"
+  },
+  "train-0239": {
+    "shirou": "outside",
+    "rin": "church"
+  },
+  "train-0240": {
+    "shirou": "church",
+    "rin": "forest"
+  },
+  "train-0241": {
+    "shirou": "night_town",
+    "kotomine": "outside"
+  },
+  "train-0242": {
+    "shirou": "forest",
+    "saber": "shirou_house"
+  },
+  "train-0243": {
+    "shirou": "cavern",
+    "kotomine": "church"
+  },
+  "train-0244": {
+    "shirou": "shirou_house",
+    "kotomine": "shopping_street"
+  },
+  "train-0245": {
+    "shirou": "night_town",
+    "lancer": "forest"
+  },
+  "train-0246": {
+    "shirou": "forest",
+    "saber": "shopping_street"
+  },
+  "train-0247": {
+    "shirou": "riverside",
+    "saber": "night_town"
+  },
+  "train-0248": {
+    "shirou": "night_town",
+    "rin": "riverside"
+  },
+  "train-0249": {
+    "shirou": "riverside",
+    "lancer": "forest"
+  },
+  "train-0250": {
+    "shirou": "cavern",
+    "saber": "warehouse"
+  },
+  "train-0251": {
+    "shirou": "church",
+    "rin": "forest"
+  },
+  "train-0252": {
+    "shirou": "warehouse",
+    "rin": "riverside"
+  },
+  "train-0253": {
+    "shirou": "riverside",
+    "lancer": "cavern"
+  },
+  "train-0254": {
+    "shirou": "riverside",
+    "lancer": "night_town"
+  },
+  "train-0255": {
+    "shirou": "night_town",
+    "rin": "warehouse"
+  },
+  "train-0256": {
+    "shirou": "night_town",
+    "saber": "outside"
+  },
+  "train-0257": {
+    "shirou": "shirou_house",
+    "kotomine": "school_gate"
+  },
+  "train-0258": {
+    "shirou": "riverside",
+    "lancer": "shirou_house"
+  },
+  "train-0259": {
+    "shirou": "cavern",
+    "saber": "shopping_street"
+  },
+  "train-0260": {
+    "shirou": "riverside",
+    "kotomine": "school_gate"
+  },
+  "train-0261": {
+    "shirou": "warehouse",
+    "lancer": "outside"
+  },
+  "train-0262": {
+    "shirou": "church",
+    "rin": "riverside"
+  },
+  "train-0263": {
+    "shirou": "cavern",
+    "kotomine": "church"
+  },
+  "train-0264": {
+    "shirou": "outside",
+    "rin": "riverside"
+  },
+  "train-0265": {
+    "shirou": "night_town",
+    "lancer": "forest"
+  },
+  "train-0266": {
+    "shirou": "shirou_house",
+    "saber": "shopping_street"
+  },
+  "train-0267": {
+    "shirou": "warehouse",
+    "saber": "church"
+  },
+  "train-0268": {
+    "shirou": "forest",
+    "rin": "outside"
+  },
+  "train-0269": {
+    "shirou": "night_town",
+    "rin": "shopping_street"
+  },
+  "train-0270": {
+    "shirou": "outside",
+    "rin": "outside"
+  },
+  "train-0271": {
+    "shirou": "outside",
+    "saber": "outside"
+  },
+  "train-0272": {
+    "shirou": "church"
+  },
+  "train-0273": {
+    "shirou": "outside"
+  },
+  "train-0274": {
+    "shirou": "church",
+    "saber": "church"
+  },
+  "train-0275": {
+    "shirou": "cavern",
+    "saber": "cavern"
+  },
+  "train-0276": {
+    "shirou": "riverside"
+  },
+  "train-0277": {
+    "shirou": "riverside"
+  },
+  "train-0278": {
+    "shirou": "cavern"
+  },
+  "train-0279": {
+    "shirou": "shirou_house"
+  },
+  "train-0280": {
+    "shirou": "outside"
+  },
+  "train-0281": {
+    "shirou": "church"
+  },
+  "train-0282": {
+    "shirou": "outside",
+    "rin": "outside"
+  },
+  "train-0283": {
+    "shirou": "outside",
+    "saber": "outside"
+  },
+  "train-0284": {
+    "shirou": "cavern",
+    "kotomine": "cavern"
+  },
+  "train-0285": {
+    "shirou": "cavern"
+  },
+  "train-0286": {
+    "shirou": "riverside"
+  },
+  "train-0287": {
+    "shirou": "warehouse"
+  },
+  "train-0288": {
+    "shirou": "outside"
+  },
+  "train-0289": {
+    "shirou": "shopping_street"
+  },
+  "train-0290": {
+    "shirou": "forest"
+  },
+  "train-0291": {
+    "shirou": "night_town"
+  },
+  "train-0292": {
+    "shirou": "shopping_street",
+    "saber": "shopping_street"
+  },
+  "train-0293": {
+    "shirou": "forest"
+  },
+  "train-0294": {
+    "shirou": "warehouse"
+  },
+  "train-0295": {
+    "shirou": "night_town"
+  },
+  "train-0296": {
+    "shirou": "night_town"
+  },
+  "train-0297": {
+    "shirou": "church"
+  },
+  "train-0298": {
+    "shirou": "shirou_house"
+  },
+  "train-0299": {
+    "shirou": "forest"
+  },
+  "train-0300": {
+    "shirou": "outside",
+    "rin": "outside"
+  },
+  "train-0301": {
+    "shirou": "shirou_house",
+    "kotomine": "shirou_house"
+  },
+  "train-0302": {
+    "shirou": "church"
+  },
+  "train-0303": {
+    "shirou": "outside"
+  },
+  "train-0304": {
+    "shirou": "forest",
+    "lancer": "forest"
+  },
+  "train-0305": {
+    "shirou": "riverside",
+    "rin": "riverside"
+  },
+  "train-0306": {
+    "shirou": "school_gate"
+  },
+  "train-0307": {
+    "shirou": "church"
+  },
+  "train-0308": {
+    "shirou": "cavern"
+  },
+  "train-0309": {
+    "shirou": "night_town"
+  },
+  "train-0310": {
+    "shirou": "shopping_street",
+    "lancer": "shopping_street"
+  },
+  "train-0311": {
+    "shirou": "warehouse"
+  },
+  "train-0312": {
+    "shirou": "shopping_street",
+    "saber": "shopping_street"
+  },
+  "train-0313": {
+    "shirou": "school_gate",
+    "saber": "school_gate"
+  },
+  "train-0314": {
+    "shirou": "school_gate"
+  },
+  "train-0315": {
+    "shirou": "forest"
+  },
+  "train-0316": {
+    "shirou": "shopping_street",
+    "kotomine": "shopping_street"
+  },
+  "train-0317": {
+    "shirou": "outside"
+  },
+  "train-0318": {
+    "shirou": "night_town"
+  },
+  "train-0319": {
+    "shirou": "church"
+  },
+  "train-0320": {
+    "shirou": "school_gate",
+    "lancer": "school_gate"
+  },
+  "train-0321": {
+    "shirou": "outside"
+  },
+  "train-0322": {
+    "shirou": "cavern"
+  },
+  "train-0323": {
+    "shirou": "shopping_street",
+    "lancer": "shopping_street"
+  },
+  "train-0324": {
+    "shirou": "shirou_house"
+  },
+  "train-0325": {
+    "shirou": "forest",
+    "lancer": "forest"
+  },
+  "train-0326": {
+    "shirou": "cavern"
+  },
+  "train-0327": {
+    "shirou": "shirou_house",
+    "lancer": "shirou_house"
+  },
+  "train-0328": {
+    "shirou": "cavern",
+    "lancer": "cavern"
+  },
+  "train-0329": {
+    "shirou": "school_gate",
+    "rin": "school_gate"
+  },
+  "train-0330": {
+    "shirou": "school_gate"
+  },
+  "train-0331": {
+    "shirou": "night_town",
+    "kotomine": "night_town"
+  },
+  "train-0332": {
+    "shirou": "forest"
+  },
+  "train-0333": {
+    "shirou": "church",
+    "kotomine": "church"
+  },
+  "train-0334": {
+    "shirou": "shopping_street",
+    "lancer": "shopping_street"
+  },
+  "train-0335": {
+    "shirou": "school_gate"
+  },
+  "train-0336": {
+    "shirou": "night_town",
+    "rin": "night_town"
+  },
+  "train-0337": {
+    "shirou": "school_gate",
+    "saber": "school_gate"
+  },
+  "train-0338": {
+    "shirou": "shirou_house"
+  },
+  "train-0339": {
+    "shirou": "riverside"
+  },
+  "train-0340": {
+    "shirou": "shopping_street"
+  },
+  "train-0341": {
+    "shirou": "shopping_street"
+  },
+  "train-0342": {
+    "shirou": "riverside"
+  },
+  "train-0343": {
+    "shirou": "night_town",
+    "lancer": "night_town"
+  },
+  "train-0344": {
+    "shirou": "cavern"
+  },
+  "train-0345": {
+    "shirou": "forest",
+    "saber": "forest"
+  },
+  "train-0346": {
+    "shirou": "cavern"
+  },
+  "train-0347": {
+    "shirou": "night_town",
+    "lancer": "night_town"
+  },
+  "train-0348": {
+    "shirou": "shirou_house"
+  },
+  "train-0349": {
+    "shirou": "shirou_house"
+  },
+  "train-0350": {
+    "shirou": "riverside",
+    "rin": "riverside"
+  },
+  "train-0351": {
+    "shirou": "shirou_house",
+    "saber": "shirou_house"
+  },
+  "train-0352": {
+    "shirou": "outside",
+    "lancer": "outside"
+  },
+  "train-0353": {
+    "shirou": "church",
+    "kotomine": "church"
+  },
+  "train-0354": {
+    "shirou": "forest"
+  },
+  "train-0355": {
+    "shirou": "forest",
+    "lancer": "forest"
+  },
+  "train-0356": {
+    "shirou": "church",
+    "rin": "church"
+  },
+  "train-0357": {
+    "shirou": "warehouse"
+  },
+  "train-0358": {
+    "shirou": "cavern",
+    "lancer": "cavern"
+  },
+  "train-0359": {
+    "shirou": "shopping_street",
+    "rin": "shopping_street"
+  },
+  "train-0360": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0361": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0362": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0363": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0364": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0365": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0366": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0367": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0368": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0369": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0370": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0371": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0372": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0373": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0374": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0375": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0376": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0377": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0378": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0379": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0380": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0381": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0382": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0383": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0384": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0385": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0386": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0387": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0388": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0389": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0390": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0391": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0392": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0393": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0394": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0395": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0396": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0397": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0398": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0399": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0400": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0401": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0402": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0403": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0404": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0405": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0406": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0407": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0408": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0409": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0410": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0411": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0412": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0413": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0414": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0415": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0416": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0417": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0418": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0419": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0420": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0421": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0422": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0423": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0424": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0425": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0426": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0427": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0428": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0429": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0430": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0431": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0432": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0433": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0434": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0435": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0436": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0437": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0438": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0439": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0440": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0441": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0442": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0443": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0444": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0445": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0446": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0447": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0448": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0449": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0450": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0451": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0452": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0453": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0454": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0455": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0456": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0457": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0458": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0459": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0460": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0461": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0462": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0463": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0464": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0465": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0466": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0467": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0468": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0469": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0470": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0471": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0472": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0473": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0474": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0475": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0476": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0477": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0478": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0479": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0480": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0481": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0482": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0483": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0484": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0485": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0486": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0487": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0488": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0489": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0490": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0491": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0492": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0493": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0494": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0495": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0496": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0497": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0498": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0499": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0500": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0501": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0502": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0503": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0504": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0505": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0506": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0507": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0508": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0509": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0510": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0511": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0512": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0513": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0514": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0515": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0516": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0517": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0518": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0519": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0520": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0521": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0522": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0523": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0524": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0525": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0526": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0527": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0528": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0529": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0530": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0531": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0532": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0533": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0534": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0535": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0536": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0537": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0538": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0539": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0540": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0541": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0542": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0543": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0544": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0545": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0546": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0547": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0548": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0549": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0550": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0551": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0552": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0553": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0554": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0555": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0556": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0557": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0558": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0559": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0560": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0561": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0562": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0563": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0564": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0565": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0566": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0567": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0568": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0569": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0570": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0571": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0572": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0573": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0574": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0575": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0576": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0577": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0578": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0579": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0580": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0581": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0582": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0583": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0584": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0585": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0586": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "train-0587": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0588": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0589": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0590": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0591": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0592": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0593": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0594": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0595": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0596": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "train-0597": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "train-0598": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "train-0599": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0000": {
+    "shirou": "school_gate",
+    "rin": "不变"
+  },
+  "hold-0001": {
+    "shirou": "outside",
+    "saber": "不变"
+  },
+  "hold-0002": {
+    "shirou": "shopping_street",
+    "saber": "不变"
+  },
+  "hold-0003": {
+    "shirou": "church",
+    "saber": "不变"
+  },
+  "hold-0004": {
+    "shirou": "church",
+    "kotomine": "不变"
+  },
+  "hold-0005": {
+    "shirou": "shirou_house",
+    "saber": "不变"
+  },
+  "hold-0006": {
+    "shirou": "shirou_house",
+    "saber": "不变"
+  },
+  "hold-0007": {
+    "shirou": "forest",
+    "kotomine": "不变"
+  },
+  "hold-0008": {
+    "shirou": "forest",
+    "lancer": "不变"
+  },
+  "hold-0009": {
+    "shirou": "shirou_house",
+    "kotomine": "不变"
+  },
+  "hold-0010": {
+    "shirou": "forest",
+    "kotomine": "不变"
+  },
+  "hold-0011": {
+    "shirou": "forest",
+    "saber": "不变"
+  },
+  "hold-0012": {
+    "shirou": "school_gate",
+    "rin": "不变"
+  },
+  "hold-0013": {
+    "shirou": "school_gate",
+    "rin": "不变"
+  },
+  "hold-0014": {
+    "shirou": "outside",
+    "rin": "不变"
+  },
+  "hold-0015": {
+    "shirou": "night_town",
+    "rin": "不变"
+  },
+  "hold-0016": {
+    "shirou": "riverside",
+    "kotomine": "不变"
+  },
+  "hold-0017": {
+    "shirou": "shirou_house",
+    "kotomine": "不变"
+  },
+  "hold-0018": {
+    "shirou": "church",
+    "rin": "不变"
+  },
+  "hold-0019": {
+    "shirou": "shirou_house",
+    "rin": "不变"
+  },
+  "hold-0020": {
+    "shirou": "shopping_street",
+    "kotomine": "不变"
+  },
+  "hold-0021": {
+    "shirou": "cavern",
+    "lancer": "不变"
+  },
+  "hold-0022": {
+    "shirou": "outside",
+    "saber": "不变"
+  },
+  "hold-0023": {
+    "shirou": "church",
+    "rin": "不变"
+  },
+  "hold-0024": {
+    "shirou": "night_town",
+    "kotomine": "不变"
+  },
+  "hold-0025": {
+    "shirou": "riverside",
+    "saber": "不变"
+  },
+  "hold-0026": {
+    "shirou": "warehouse",
+    "saber": "不变"
+  },
+  "hold-0027": {
+    "shirou": "cavern",
+    "lancer": "不变"
+  },
+  "hold-0028": {
+    "shirou": "shopping_street",
+    "saber": "不变"
+  },
+  "hold-0029": {
+    "shirou": "night_town",
+    "saber": "不变"
+  },
+  "hold-0030": {
+    "shirou": "warehouse",
+    "lancer": "不变"
+  },
+  "hold-0031": {
+    "shirou": "outside",
+    "rin": "不变"
+  },
+  "hold-0032": {
+    "shirou": "riverside",
+    "lancer": "不变"
+  },
+  "hold-0033": {
+    "shirou": "shopping_street",
+    "rin": "不变"
+  },
+  "hold-0034": {
+    "shirou": "riverside",
+    "saber": "不变"
+  },
+  "hold-0035": {
+    "shirou": "forest",
+    "saber": "不变"
+  },
+  "hold-0036": {
+    "shirou": "warehouse",
+    "saber": "不变"
+  },
+  "hold-0037": {
+    "shirou": "church",
+    "lancer": "不变"
+  },
+  "hold-0038": {
+    "shirou": "cavern",
+    "kotomine": "不变"
+  },
+  "hold-0039": {
+    "shirou": "shirou_house",
+    "lancer": "不变"
+  },
+  "hold-0040": {
+    "shirou": "church",
+    "lancer": "不变"
+  },
+  "hold-0041": {
+    "shirou": "cavern",
+    "saber": "不变"
+  },
+  "hold-0042": {
+    "shirou": "forest",
+    "saber": "不变"
+  },
+  "hold-0043": {
+    "shirou": "outside",
+    "kotomine": "不变"
+  },
+  "hold-0044": {
+    "shirou": "riverside",
+    "kotomine": "不变"
+  },
+  "hold-0045": {
+    "shirou": "night_town",
+    "kotomine": "不变"
+  },
+  "hold-0046": {
+    "shirou": "shirou_house",
+    "saber": "不变"
+  },
+  "hold-0047": {
+    "shirou": "riverside",
+    "saber": "不变"
+  },
+  "hold-0048": {
+    "shirou": "outside",
+    "rin": "不变"
+  },
+  "hold-0049": {
+    "shirou": "shopping_street",
+    "kotomine": "不变"
+  },
+  "hold-0050": {
+    "shirou": "cavern",
+    "lancer": "cavern",
+    "kotomine": "不变"
+  },
+  "hold-0051": {
+    "shirou": "shopping_street",
+    "kotomine": "shopping_street",
+    "rin": "不变"
+  },
+  "hold-0052": {
+    "shirou": "shirou_house",
+    "lancer": "shirou_house",
+    "kotomine": "不变"
+  },
+  "hold-0053": {
+    "shirou": "warehouse",
+    "rin": "warehouse",
+    "lancer": "不变"
+  },
+  "hold-0054": {
+    "shirou": "warehouse",
+    "saber": "warehouse",
+    "lancer": "不变"
+  },
+  "hold-0055": {
+    "shirou": "school_gate",
+    "rin": "school_gate",
+    "saber": "不变"
+  },
+  "hold-0056": {
+    "shirou": "school_gate",
+    "rin": "school_gate",
+    "kotomine": "不变"
+  },
+  "hold-0057": {
+    "shirou": "shopping_street",
+    "rin": "shopping_street",
+    "kotomine": "不变"
+  },
+  "hold-0058": {
+    "shirou": "shopping_street",
+    "saber": "shopping_street",
+    "rin": "不变"
+  },
+  "hold-0059": {
+    "shirou": "warehouse",
+    "rin": "warehouse",
+    "kotomine": "不变"
+  },
+  "hold-0060": {
+    "shirou": "school_gate",
+    "saber": "school_gate",
+    "lancer": "不变"
+  },
+  "hold-0061": {
+    "shirou": "cavern",
+    "lancer": "cavern",
+    "rin": "不变"
+  },
+  "hold-0062": {
+    "shirou": "forest",
+    "kotomine": "forest",
+    "rin": "不变"
+  },
+  "hold-0063": {
+    "shirou": "outside",
+    "kotomine": "outside",
+    "saber": "不变"
+  },
+  "hold-0064": {
+    "shirou": "night_town",
+    "saber": "night_town",
+    "kotomine": "不变"
+  },
+  "hold-0065": {
+    "shirou": "warehouse",
+    "rin": "warehouse",
+    "kotomine": "不变"
+  },
+  "hold-0066": {
+    "shirou": "outside",
+    "rin": "outside",
+    "saber": "不变"
+  },
+  "hold-0067": {
+    "shirou": "night_town",
+    "rin": "night_town",
+    "kotomine": "不变"
+  },
+  "hold-0068": {
+    "shirou": "outside",
+    "lancer": "outside",
+    "rin": "不变"
+  },
+  "hold-0069": {
+    "shirou": "shirou_house",
+    "lancer": "shirou_house",
+    "saber": "不变"
+  },
+  "hold-0070": {
+    "shirou": "warehouse",
+    "rin": "warehouse",
+    "kotomine": "不变"
+  },
+  "hold-0071": {
+    "shirou": "church",
+    "kotomine": "church",
+    "lancer": "不变"
+  },
+  "hold-0072": {
+    "shirou": "riverside",
+    "saber": "riverside",
+    "rin": "不变"
+  },
+  "hold-0073": {
+    "shirou": "night_town",
+    "rin": "night_town",
+    "saber": "不变"
+  },
+  "hold-0074": {
+    "shirou": "riverside",
+    "kotomine": "riverside",
+    "rin": "不变"
+  },
+  "hold-0075": {
+    "shirou": "church",
+    "rin": "church",
+    "kotomine": "不变"
+  },
+  "hold-0076": {
+    "shirou": "shopping_street",
+    "lancer": "shopping_street",
+    "kotomine": "不变"
+  },
+  "hold-0077": {
+    "shirou": "school_gate",
+    "saber": "school_gate",
+    "lancer": "不变"
+  },
+  "hold-0078": {
+    "shirou": "night_town",
+    "saber": "night_town",
+    "kotomine": "不变"
+  },
+  "hold-0079": {
+    "shirou": "church",
+    "lancer": "church",
+    "saber": "不变"
+  },
+  "hold-0080": {
+    "shirou": "night_town",
+    "kotomine": "night_town",
+    "rin": "不变"
+  },
+  "hold-0081": {
+    "shirou": "church",
+    "kotomine": "church",
+    "saber": "不变"
+  },
+  "hold-0082": {
+    "shirou": "church",
+    "rin": "church",
+    "saber": "不变"
+  },
+  "hold-0083": {
+    "shirou": "night_town",
+    "lancer": "night_town",
+    "rin": "不变"
+  },
+  "hold-0084": {
+    "shirou": "forest",
+    "kotomine": "forest",
+    "rin": "不变"
+  },
+  "hold-0085": {
+    "shirou": "shirou_house",
+    "rin": "shirou_house",
+    "saber": "不变"
+  },
+  "hold-0086": {
+    "shirou": "warehouse",
+    "rin": "warehouse",
+    "kotomine": "不变"
+  },
+  "hold-0087": {
+    "shirou": "outside",
+    "saber": "warehouse"
+  },
+  "hold-0088": {
+    "shirou": "riverside",
+    "saber": "cavern"
+  },
+  "hold-0089": {
+    "shirou": "night_town",
+    "kotomine": "school_gate"
+  },
+  "hold-0090": {
+    "shirou": "riverside",
+    "lancer": "cavern"
+  },
+  "hold-0091": {
+    "shirou": "forest",
+    "rin": "night_town"
+  },
+  "hold-0092": {
+    "shirou": "riverside",
+    "rin": "warehouse"
+  },
+  "hold-0093": {
+    "shirou": "forest",
+    "kotomine": "shopping_street"
+  },
+  "hold-0094": {
+    "shirou": "cavern",
+    "lancer": "school_gate"
+  },
+  "hold-0095": {
+    "shirou": "riverside",
+    "rin": "outside"
+  },
+  "hold-0096": {
+    "shirou": "school_gate",
+    "lancer": "shopping_street"
+  },
+  "hold-0097": {
+    "shirou": "forest",
+    "rin": "warehouse"
+  },
+  "hold-0098": {
+    "shirou": "shirou_house",
+    "lancer": "church"
+  },
+  "hold-0099": {
+    "shirou": "outside",
+    "rin": "night_town"
+  },
+  "hold-0100": {
+    "shirou": "shopping_street",
+    "lancer": "forest"
+  },
+  "hold-0101": {
+    "shirou": "shirou_house",
+    "kotomine": "night_town"
+  },
+  "hold-0102": {
+    "shirou": "outside",
+    "rin": "night_town"
+  },
+  "hold-0103": {
+    "shirou": "night_town",
+    "rin": "church"
+  },
+  "hold-0104": {
+    "shirou": "school_gate",
+    "lancer": "shirou_house"
+  },
+  "hold-0105": {
+    "shirou": "cavern",
+    "rin": "warehouse"
+  },
+  "hold-0106": {
+    "shirou": "school_gate",
+    "kotomine": "shopping_street"
+  },
+  "hold-0107": {
+    "shirou": "outside",
+    "saber": "shirou_house"
+  },
+  "hold-0108": {
+    "shirou": "school_gate",
+    "saber": "church"
+  },
+  "hold-0109": {
+    "shirou": "night_town",
+    "saber": "forest"
+  },
+  "hold-0110": {
+    "shirou": "shirou_house",
+    "saber": "riverside"
+  },
+  "hold-0111": {
+    "shirou": "night_town",
+    "kotomine": "shopping_street"
+  },
+  "hold-0112": {
+    "shirou": "cavern",
+    "kotomine": "cavern"
+  },
+  "hold-0113": {
+    "shirou": "night_town",
+    "saber": "night_town"
+  },
+  "hold-0114": {
+    "shirou": "cavern"
+  },
+  "hold-0115": {
+    "shirou": "riverside"
+  },
+  "hold-0116": {
+    "shirou": "school_gate",
+    "lancer": "school_gate"
+  },
+  "hold-0117": {
+    "shirou": "warehouse"
+  },
+  "hold-0118": {
+    "shirou": "shirou_house",
+    "rin": "shirou_house"
+  },
+  "hold-0119": {
+    "shirou": "riverside"
+  },
+  "hold-0120": {
+    "shirou": "school_gate",
+    "kotomine": "school_gate"
+  },
+  "hold-0121": {
+    "shirou": "school_gate",
+    "rin": "school_gate"
+  },
+  "hold-0122": {
+    "shirou": "warehouse"
+  },
+  "hold-0123": {
+    "shirou": "shopping_street",
+    "rin": "shopping_street"
+  },
+  "hold-0124": {
+    "shirou": "shirou_house",
+    "rin": "shirou_house"
+  },
+  "hold-0125": {
+    "shirou": "warehouse",
+    "rin": "warehouse"
+  },
+  "hold-0126": {
+    "shirou": "cavern",
+    "kotomine": "cavern"
+  },
+  "hold-0127": {
+    "shirou": "school_gate",
+    "lancer": "school_gate"
+  },
+  "hold-0128": {
+    "shirou": "riverside",
+    "saber": "riverside"
+  },
+  "hold-0129": {
+    "shirou": "outside"
+  },
+  "hold-0130": {
+    "shirou": "shopping_street",
+    "kotomine": "shopping_street"
+  },
+  "hold-0131": {
+    "shirou": "church",
+    "lancer": "church"
+  },
+  "hold-0132": {
+    "shirou": "riverside"
+  },
+  "hold-0133": {
+    "shirou": "forest"
+  },
+  "hold-0134": {
+    "shirou": "riverside",
+    "saber": "riverside"
+  },
+  "hold-0135": {
+    "shirou": "school_gate",
+    "saber": "school_gate"
+  },
+  "hold-0136": {
+    "shirou": "night_town",
+    "lancer": "night_town"
+  },
+  "hold-0137": {
+    "shirou": "outside",
+    "rin": "outside"
+  },
+  "hold-0138": {
+    "shirou": "forest",
+    "kotomine": "forest"
+  },
+  "hold-0139": {
+    "shirou": "church",
+    "lancer": "church"
+  },
+  "hold-0140": {
+    "shirou": "warehouse",
+    "saber": "warehouse"
+  },
+  "hold-0141": {
+    "shirou": "outside",
+    "kotomine": "outside"
+  },
+  "hold-0142": {
+    "shirou": "riverside",
+    "lancer": "riverside"
+  },
+  "hold-0143": {
+    "shirou": "school_gate",
+    "kotomine": "school_gate"
+  },
+  "hold-0144": {
+    "shirou": "forest",
+    "kotomine": "forest"
+  },
+  "hold-0145": {
+    "shirou": "shopping_street",
+    "rin": "shopping_street"
+  },
+  "hold-0146": {
+    "shirou": "night_town",
+    "saber": "night_town"
+  },
+  "hold-0147": {
+    "shirou": "shopping_street",
+    "rin": "shopping_street"
+  },
+  "hold-0148": {
+    "shirou": "school_gate",
+    "rin": "school_gate"
+  },
+  "hold-0149": {
+    "shirou": "outside"
+  },
+  "hold-0150": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0151": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0152": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0153": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0154": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0155": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0156": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0157": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0158": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0159": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0160": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0161": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0162": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0163": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0164": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0165": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0166": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0167": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0168": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0169": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0170": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0171": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0172": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0173": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0174": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0175": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0176": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0177": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0178": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0179": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0180": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0181": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0182": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0183": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0184": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0185": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0186": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0187": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0188": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0189": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0190": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0191": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0192": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0193": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0194": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0195": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0196": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0197": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0198": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0199": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0200": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0201": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0202": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0203": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0204": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0205": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0206": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0207": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0208": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0209": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0210": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0211": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0212": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0213": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0214": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0215": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0216": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0217": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0218": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0219": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0220": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0221": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0222": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0223": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0224": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0225": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0226": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0227": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0228": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0229": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0230": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0231": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0232": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0233": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0234": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0235": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0236": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0237": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0238": {
+    "shirou": "不变",
+    "lancer": "不变"
+  },
+  "hold-0239": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0240": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0241": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0242": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0243": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  },
+  "hold-0244": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0245": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0246": {
+    "shirou": "不变",
+    "rin": "不变"
+  },
+  "hold-0247": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0248": {
+    "shirou": "不变",
+    "saber": "不变"
+  },
+  "hold-0249": {
+    "shirou": "不变",
+    "kotomine": "不变"
+  }
+}

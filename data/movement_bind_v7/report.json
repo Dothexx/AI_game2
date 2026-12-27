@@ -1,0 +1,23 @@
+{
+  "kept": 1474,
+  "labeled": 1500,
+  "disagreed": 26,
+  "disagreement": 0.017333333333333333,
+  "train": 1177,
+  "hold": 297,
+  "quotas": {
+    "beats": 1474,
+    "split_dest": 0.2544097693351425,
+    "stay_first": 0.40637720488466755,
+    "leave": 0.30529172320217096,
+    "single_stay": 0.20352781546811397,
+    "distractor": 0.20352781546811397,
+    "arrive_cap": 0.12556869881710647,
+    "stay_cap": 0.1668520578420467,
+    "arrive_kinds": 8,
+    "stay_kinds": 6,
+    "dest_floor": 0.09852476290832456,
+    "church_dest": 0.10063224446786091,
+    "aside_overlap": 0
+  }
+}

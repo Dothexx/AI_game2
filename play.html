@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>凌晨的便利店</title>
+<style>
+  :root {
+    --bg: #14120f;
+    --fg: #f3ecdf;
+    --muted: #a89880;
+    --line: #3a332b;
+    --panel: #1d1a16;
+    --floor: #231e19;
+    --ok: #d7c4a3;
+    --bad: #e07a4c;
+    --a: #e2b657;
+    --b: #8eb8c9;
+    --c: #c9a28e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  header, main { max-width: 1080px; margin: 0 auto; padding: 22px 22px 0; }
+  header { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: flex-end; justify-content: space-between; }
+  h1 { font-size: 22px; font-weight: 600; margin: 0; letter-spacing: 0.04em; }
+  .sub { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+  .tools { display: flex; gap: 8px; align-items: center; }
+  input, button { font: inherit; color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+  input { width: 88px; padding: 7px 10px; }
+  button { padding: 7px 12px; cursor: pointer; }
+  button:hover { border-color: var(--ok); }
+  button:disabled { opacity: 0.45; cursor: default; }
+  .floor {
+    margin-top: 18px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    min-height: 240px;
+  }
+  .place {
+    background: var(--floor);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .place h2 { margin: 0; font-size: 13px; font-weight: 600; color: var(--muted); letter-spacing: 0.08em; }
+  .person {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left-width: 3px;
+    border-radius: 6px;
+    padding: 8px 10px;
+  }
+  .person[data-who="A"] { border-left-color: var(--a); }
+  .person[data-who="B"] { border-left-color: var(--b); }
+  .person[data-who="C"] { border-left-color: var(--c); }
+  .person b { font-weight: 600; }
+  .person .role, .person .meta { color: var(--muted); font-size: 12px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .chip {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .chip.on { color: var(--fg); border-color: var(--ok); }
+  h3 { font-size: 13px; font-weight: 600; margin: 22px 0 8px; color: var(--muted); letter-spacing: 0.06em; }
+  .choices { display: flex; flex-direction: column; gap: 8px; }
+  .choice {
+    text-align: left;
+    padding: 10px 12px;
+    line-height: 1.45;
+  }
+  .choice .tag { color: var(--muted); font-size: 12px; margin-right: 8px; }
+  details { margin: 8px 0 18px; color: var(--muted); font-size: 13px; }
+  details ul { margin: 8px 0 0; padding-left: 18px; }
+  .log { display: flex; flex-direction: column; gap: 10px; padding-bottom: 40px; }
+  .beat {
+    border-top: 1px solid var(--line);
+    padding-top: 10px;
+  }
+  .beat .when { color: var(--muted); font-size: 12px; }
+  table { border-collapse: collapse; margin-top: 6px; font-size: 13px; }
+  th, td { text-align: left; padding: 3px 12px 3px 0; color: var(--muted); font-weight: 400; }
+  td.now { color: var(--fg); }
+  tr.bad td.now, tr.bad td.script { color: var(--bad); }
+  .err { color: var(--bad); min-height: 1.2em; }
+  @media (max-width: 800px) {
+    .floor { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>凌晨的便利店</h1>
+    <p class="sub">点一句台词，更新网络改状态。和剧本效果不一致的键标成橙色。</p>
+  </div>
+  <div class="tools">
+    <a href="/tavern/" style="color:var(--ok)">工会酒馆</a>
+    <input id="seed" type="number" value="0" aria-label="种子">
+    <button id="restart" type="button">开局</button>
+    <button id="auto" type="button">按策略走一步</button>
+  </div>
+</header>
+<main>
+  <p class="err" id="err"></p>
+  <section class="floor" id="floor"></section>
+  <section class="facts" id="facts"></section>
+  <h3>现在能说的</h3>
+  <section class="choices" id="choices"></section>
+  <details>
+    <summary>现在不能说的</summary>
+    <ul id="blocked"></ul>
+  </details>
+  <h3>已经发生的</h3>
+  <section class="log" id="log"></section>
+</main>
+<script>
+const floor = document.getElementById("floor");
+const facts = document.getElementById("facts");
+const choices = document.getElementById("choices");
+const blocked = document.getElementById("blocked");
+const log = document.getElementById("log");
+const err = document.getElementById("err");
+const auto = document.getElementById("auto");
+
+function peopleById(view) {
+  const map = {};
+  for (const person of view.people) map[person.id] = person;
+  return map;
+}
+
+function render(view) {
+  err.textContent = "";
+  const who = peopleById(view);
+  floor.innerHTML = "";
+  for (const place of view.places) {
+    const box = document.createElement("section");
+    box.className = "place";
+    const title = document.createElement("h2");
+    title.textContent = place.label;
+    box.appendChild(title);
+    for (const id of place.people) {
+      const person = who[id];
+      const card = document.createElement("article");
+      card.className = "person";
+      card.dataset.who = person.id;
+      card.innerHTML = "<b></b> <span class='role'></span><div class='meta'></div>";
+      card.querySelector("b").textContent = person.name;
+      card.querySelector(".role").textContent = person.role;
+      card.querySelector(".meta").textContent = "目标 " + person.goal + " · 信任 " + person.trust;
+      box.appendChild(card);
+    }
+    floor.appendChild(box);
+  }
+
+  facts.innerHTML = "";
+  const clock = document.createElement("span");
+  clock.className = "chip on";
+  clock.textContent = "第 " + view.clock + " 拍";
+  facts.appendChild(clock);
+  const key = document.createElement("span");
+  key.className = "chip" + (view.key === "已经找到" ? " on" : "");
+  key.textContent = "钥匙" + view.key;
+  facts.appendChild(key);
+  for (const flag of view.flags) {
+    const chip = document.createElement("span");
+    chip.className = "chip" + (flag.on ? " on" : "");
+    chip.textContent = flag.label;
+    facts.appendChild(chip);
+  }
+
+  choices.innerHTML = "";
+  const stopped = view.ended || view.full || view.choices.length === 0;
+  auto.disabled = stopped;
+  if (view.ended) {
+    const note = document.createElement("p");
+    note.className = "sub";
+    note.textContent = "这一局收到了结局。";
+    choices.appendChild(note);
+  } else if (view.full) {
+    const note = document.createElement("p");
+    note.className = "sub";
+    note.textContent = "已经走了 28 拍。";
+    choices.appendChild(note);
+  } else if (view.choices.length === 0) {
+    const note = document.createElement("p");
+    note.className = "sub";
+    note.textContent = "没有可说的句子。";
+    choices.appendChild(note);
+  }
+  for (const choice of view.choices) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "choice";
+    if (choice.ending) {
+      const tag = document.createElement("span");
+      tag.className = "tag";
+      tag.textContent = "结局";
+      button.appendChild(tag);
+    }
+    button.appendChild(document.createTextNode(choice.text));
+    button.addEventListener("click", () => step({id: choice.id}));
+    choices.appendChild(button);
+  }
+
+  blocked.innerHTML = "";
+  for (const item of view.blocked) {
+    const li = document.createElement("li");
+    li.textContent = item.text + " — " + item.why;
+    blocked.appendChild(li);
+  }
+
+  log.innerHTML = "";
+  for (let i = view.log.length - 1; i >= 0; i--) {
+    const beat = view.log[i];
+    const box = document.createElement("article");
+    box.className = "beat";
+    const when = document.createElement("div");
+    when.className = "when";
+    when.textContent = "第 " + beat.clock + " 拍";
+    box.appendChild(when);
+    const line = document.createElement("div");
+    line.textContent = beat.text;
+    box.appendChild(line);
+    if (beat.rows.length) {
+      const table = document.createElement("table");
+      const head = document.createElement("tr");
+      for (const name of ["", "原来", "网络", "剧本"]) {
+        const th = document.createElement("th");
+        th.textContent = name;
+        head.appendChild(th);
+      }
+      table.appendChild(head);
+      for (const row of beat.rows) {
+        const tr = document.createElement("tr");
+        if (!row.ok) tr.className = "bad";
+        for (const value of [row.label, row.before, row.after, row.script]) {
+          const td = document.createElement("td");
+          td.textContent = value;
+          tr.appendChild(td);
+        }
+        tr.children[2].className = "now";
+        tr.children[3].className = "script";
+        table.appendChild(tr);
+      }
+      box.appendChild(table);
+    } else {
+      const quiet = document.createElement("div");
+      quiet.className = "when";
+      quiet.textContent = "状态没有变化";
+      box.appendChild(quiet);
+    }
+    log.appendChild(box);
+  }
+}
+
+async function load(url, options) {
+  const response = await fetch(url, options);
+  const body = await response.json();
+  if (!response.ok) throw new Error(body.error || "请求失败");
+  render(body);
+}
+
+async function step(payload) {
+  err.textContent = "";
+  try {
+    await load("/api/step", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify(payload),
+    });
+  } catch (exc) {
+    err.textContent = exc.message;
+  }
+}
+
+document.getElementById("restart").addEventListener("click", async () => {
+  const seed = document.getElementById("seed").value || "0";
+  try {
+    await load("/api/new?seed=" + encodeURIComponent(seed));
+  } catch (exc) {
+    err.textContent = exc.message;
+  }
+});
+auto.addEventListener("click", () => step({auto: true}));
+load("/api/state").catch((exc) => { err.textContent = exc.message; });
+</script>
+</body>
+</html>

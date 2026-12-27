@@ -1,0 +1,44 @@
+{
+  "model": "claude-sonnet-5-5",
+  "beats": [
+    {
+      "text": "Saber察觉到森林深处有魔力波动，准备连夜赶过去。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "凛从校门口打来电话，劝她先去河岸会合再说。",
+      "moves": [],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "warehouse",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    },
+    {
+      "text": "挂断凛的电话后，还是朝森林奔去，天亮前已穿过林边那排老橡树。",
+      "moves": [
+        {
+          "who": "saber",
+          "to": "forest",
+          "evidence": "天亮前已穿过林边那排老橡树"
+        }
+      ],
+      "positions": {
+        "shirou": "warehouse",
+        "saber": "forest",
+        "lancer": "night_town",
+        "rin": "school_gate",
+        "kotomine": "church"
+      }
+    }
+  ]
+}
